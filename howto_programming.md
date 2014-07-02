@@ -1,1 +1,3 @@
-* [[Update an EditPart when a belonging model property changes]]
+* [[new_props_to_props_viewer|Add new properties to the property viewer]]
+* [[update_editpart_on_property_change|Update an EditPart when a belonging model property changes]]
+* ...
