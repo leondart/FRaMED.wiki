@@ -1,0 +1,1 @@
+* [[Update an EditPart when a belonging model property changes]]
