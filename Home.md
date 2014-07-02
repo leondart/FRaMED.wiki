@@ -1,3 +1,3 @@
 Welcome to the FRaMED wiki!
 
-Programmers Guide for GEF: http://help.eclipse.org/kepler/index.jsp?topic=/org.eclipse.gef.doc.isv/guide/guide.html
+![](https://github.com/leondart/FRaMED/wiki/img/ORMEditor_1.png)
