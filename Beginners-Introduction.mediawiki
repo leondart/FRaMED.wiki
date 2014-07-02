@@ -1,0 +1,5 @@
+This page is for the programmers who are new to FRaMED. A beginning programmer should find here some advices when he wants to program FRaMED.
+
+* [[structure_framed|Structure of FRaMED]]
+* [[gef_tutorials|GEF Tutorials]]
+* [[emf_tutorials|EMF Tutorials]]
