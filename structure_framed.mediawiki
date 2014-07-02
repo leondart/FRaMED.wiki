@@ -2,5 +2,6 @@
 
 * EMF-Model + GEF = ORMEditor
 * TODO: draw a small component/module sketch here which shows the relation between EMF and GEF
+* TODO: package structure
 
 === Structure of the viewable editor ===
