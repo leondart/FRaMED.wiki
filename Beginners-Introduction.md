@@ -1,0 +1,1 @@
+This page is for the programmers who are new to FRaMED. A beginning programmer should find here some advices when he wants to program FRaMED.
