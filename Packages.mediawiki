@@ -21,9 +21,12 @@ Includes all things you can see
 [http://google.de Link to the docs here]
 
 * action
-All actions you can perform in the editor.
+** All actions you can perform in the editor.
 * command
+** All commands emitted by editor actions like StepIn, StepOut, editpart creation commands, etc.
 * editor
 * editPart
+** Everything you can see is an editPart :)
 * editPolicy
+** Constraints/rules how you can edit editParts
 
