@@ -19,3 +19,10 @@ The interface between eclipse and ORMEditor.
 Includes all things you can see
 
 [http://google.de Link to the docs here]
+
+* action
+* command
+* editor
+* editPart
+* editPolicy
+
