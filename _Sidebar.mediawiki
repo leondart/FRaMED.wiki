@@ -2,5 +2,6 @@
 *[[programmers|For Programmers]]
 **[[Beginners Introduction]]
 **[[Docs]]
+**[[Packages]]
 *[[users|For Users]]
 **[[First Steps]]
