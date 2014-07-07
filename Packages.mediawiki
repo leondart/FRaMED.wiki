@@ -2,14 +2,20 @@
 
 Includes the EMF-Model and its Java-representation
 
+[http://google.de Link to the docs here]
+
 === org.framed.orm.edit ===
 
-
+[http://google.de Link to the docs here]
 
 === org.framed.orm.editor ===
 
 The interface between eclipse and ORMEditor.
 
+[http://google.de Link to the docs here]
+
 === org.framed.orm.ui ===
 
 Includes all things you can see
+
+[http://google.de Link to the docs here]
