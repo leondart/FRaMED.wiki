@@ -21,6 +21,7 @@ Includes all things you can see
 [http://google.de Link to the docs here]
 
 * action
+All actions you can perform in the editor.
 * command
 * editor
 * editPart
