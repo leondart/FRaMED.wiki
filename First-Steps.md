@@ -16,3 +16,5 @@ Starting the ORM Editor is easy: Just make a right-click on the "org.framed.orm.
  2. "New" -> "Other..." -> "Example EMF Model Creation Wizards" -> "Orm Model" -> Next
 ![](https://github.com/leondart/FRaMED/wiki/img/CreateORM.png)
  3. Choose a filename and click on Finish
+
+Now the editor will be opened and you can start creating you role model.
