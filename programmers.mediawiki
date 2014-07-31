@@ -1,3 +1,0 @@
-== Wiki for programmers of FRaMED ==
-
-* [[Beginners Introduction]]
