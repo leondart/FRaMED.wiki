@@ -7,4 +7,4 @@ Starting the ORM Editor is easy: Just make a right-click on the "org.framed.orm.
 ## Create a new role model
 
 1. Create an empty project: 
-1. sas
+   1. sas
