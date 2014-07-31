@@ -7,4 +7,8 @@ Starting the ORM Editor is easy: Just make a right-click on the "org.framed.orm.
 ## Create a new role model
 
 1. Create an empty project: 
- 1. sas
+ 1. Right click in the project manager
+ 2. "New" -> "Project..."
+ 3. Choose the preselected general project
+ 4. Type in a project name and finish the wizard. A new project should appear in you rproject manager.
+2.
