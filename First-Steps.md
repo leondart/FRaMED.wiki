@@ -10,7 +10,7 @@ Starting the ORM Editor is easy: Just make a right-click on the "org.framed.orm.
  1. Right click in the project manager
  2. "New" -> "Project..."
  3. Choose the preselected general project
- 4. Type in a project name and finish the wizard. A new project should appear in you rproject manager.
+ 4. Type in a project name and finish the wizard. A new project should appear in your project manager.
 2. Create the Role Model
  1. Right click on the new created projetc in the project manager
  2. "New" -> "Other..." -> "Example EMF Model Creation Wizards" -> "Orm Model" -> Next
