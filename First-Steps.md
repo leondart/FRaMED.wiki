@@ -17,4 +17,4 @@ Starting the ORM Editor is easy: Just make a right-click on the "org.framed.orm.
 ![](https://github.com/leondart/FRaMED/wiki/img/CreateORM.png)
  3. Choose a filename and click on Finish
 
-Now the editor will be opened and you can start creating you role model.
+Now the editor will be opened and you can start creating your role model.
