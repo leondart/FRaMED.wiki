@@ -6,7 +6,7 @@ We decided to continue developing the existing implementation of FRaMED instead 
 ## Tasks for the next week
 * [Kay] Branching FRaMED to a "development branch" that can be merged to the master later on (just because the branch will consist of errors and the master should be kept stable and executable)
 * [Kay] Integration of the new CROM model into FRaMED (which will initially cause errors that should be resolved step by step later on)
-* [Team] Update and completion of the documentation of the existing FRaMED implementation
+* [Team] Update and completion of the documentation of the existing FRaMED implementation, i.e. creating easy to read and understand diagrams for describing the FRaMED structure and behavior.
 
 ## Next Meeting
 Mo. Nov-03 2014, 14:50, INF/2078
