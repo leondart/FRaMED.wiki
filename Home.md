@@ -6,15 +6,19 @@ Welcome to the *FRaMED* wiki! This place is the central source of information fo
 
 ## Overview
 
-<table align="center" width="90%">
- <thead><tr>
-  <th width="50%">[[Users|users]]</th>
-  <th width="50%">[[Developers|developers]]</th>
- </tr></thead>
+<table align="center">
+  <thead><tr>
+    <th width="50%">[[Users]]</th>
+    <th width="50%">[[Developers]]</th>
+  </tr></thead>
   <tr>
-   <td width="50%>The starting point if you want to use *FRaMED* for object-role modeling.</td>
-   <td width="50%>Set-up guide and technical documentation for developers.</td>
+    <td width="50%" align="center">[[img/users.png | width=96px]]</td>
+    <td width="50%" align="center">[[img/developers.png | width=96px]]</td>
   </tr>
+  <tr>
+    <td width="50%">The starting point if you want to use <em>FRaMED</em> for object-role modeling.</td>
+    <td width="50%">Set-up guide and technical documentation for developers.</td>
+  </tr>  
 </table>
 
 ## License
