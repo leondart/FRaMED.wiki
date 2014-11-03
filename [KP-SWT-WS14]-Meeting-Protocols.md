@@ -1,5 +1,16 @@
 This page helps to keep everyone up to date according to the development process done during the complex lab _Software Technology/FRaMED_ this winter term 2014/2015. Every meeting protocol should be uploaded here.
 
+# Mo. Nov-3 2014
+We mainly decided today that we will separate the semantic and editor model in our implementation. This leads to consistency issues that shall get resolved by introducing a consistency layer - a bidirectional mapping between the two models.
+
+## Assigned Tasks
+* [David] Evaluate yED + Doclet in terms of automatic diagram generation out of the existing 1.0 code base
+* [Johannes+Kay] Implement the initial Editor Model
+* [Tobias+Balint+David] Identify solutions of how to modify the EditParts
+
+## Next Meeting
+Tu. Nov-11 2014, 13:00, INF/2078
+
 # Mo. Oct-27 2014
 We decided to continue developing the existing implementation of FRaMED instead of a complete re-implementation from scratch. This decision may change during the next few weeks, as it is hard to evaluate the efford objectively and correctly and if the changes to be made are overwhelmingly much so that a re-implementation becomes more sensible.
 
