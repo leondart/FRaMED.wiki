@@ -3,7 +3,7 @@ This page helps to keep everyone up to date according to the development process
 # Mo. Nov-3 2014
 We mainly decided today that we will separate the semantic and editor model in our implementation. This leads to consistency issues that shall get resolved by introducing a consistency layer - a bidirectional mapping between the two models.
 
-![Bord Shot Editor Model and 1-2-Model Comparison](http://img5.fotos-hochladen.net/uploads/scan03112014b98ykpxvdw.jpg)
+![Bord Shot Editor Model and 1-2-Model Comparison](https://github.com/leondart/FRaMED/wiki/img/20141103meeting.jpg)
 
 ## Assigned Tasks
 * [David] Evaluate yED + Doclet in terms of automatic diagram generation out of the existing 1.0 code base
