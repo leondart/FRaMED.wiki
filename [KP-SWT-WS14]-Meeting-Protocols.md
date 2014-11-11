@@ -1,5 +1,17 @@
 This page helps to keep everyone up to date according to the development process done during the complex lab _Software Technology/FRaMED_ this winter term 2014/2015. Every meeting protocol should be uploaded here.
 
+# Tu. Nov-11 2014
+
+## Assigned Tasks
+* [Kay]
+* [David]
+* [Balint]
+* [Tobias]
+* [Johannes]
+
+## Next Meeting
+Mo. Nov-?? 2014, 14:50, INF/2078
+
 # Mo. Nov-3 2014
 We mainly decided today that we will separate the semantic and editor model in our implementation. This leads to consistency issues that shall get resolved by introducing a consistency layer - a bidirectional mapping between the two models.
 
