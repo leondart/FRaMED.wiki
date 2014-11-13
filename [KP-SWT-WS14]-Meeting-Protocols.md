@@ -6,6 +6,7 @@ We already decided to separate the graphical model from the semantic model. An o
 We want to make sure that there is no manual modification in the generated code.
 
 We identified 4 steps to go through next:
+
 1. Create the graphical model (this week)
 2. Make the Editor run again (apprx. 2 weeks)
 3. Develop a transformation algorithm (in parallel to step 2, but needs more time)
