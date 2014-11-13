@@ -1,16 +1,24 @@
 This page helps to keep everyone up to date according to the development process done during the complex lab _Software Technology/FRaMED_ this winter term 2014/2015. Every meeting protocol should be uploaded here.
 
 # Tu. Nov-11 2014
+We already decided to separate the graphical model from the semantic model. An open question was, whether the sync between these models should be made instantly (with each change in the graph. model) or on demand (with a single transformation algorithm). We decided to implement the single transformation algorithm.
+
+We want to make sure that there is no manual modification in the generated code.
+
+We identified 4 steps to go through next:
+1. Create the graphical model (this week)
+2. Make the Editor run again (apprx. 2 weeks)
+3. Develop a transformation algorithm (in parallel to step 2, but needs more time)
+4. Testing, Bug Fixing, Stabilization
 
 ## Assigned Tasks
-* [Kay]
-* [David]
-* [Balint]
-* [Tobias]
-* [Johannes]
+* [all] We want to assign task responsibilities to each team member. To do this during the next meeting, everyone should make up his mind about which kind of task would fit to him. And: Think about Ecore model transformation, SWT testing and jUnit testing.
+* [Kay+Johannes] are now responsible for the graphical model.
+* [David] will generate class diagrams for documentation purposes.
+* [Balint+Tobias] will upload the generated JavaDoc and continue the documentation.
 
 ## Next Meeting
-Mo. Nov-?? 2014, 14:50, INF/2078
+Mo. Nov-17 2014, 14:00, INF/2078
 
 # Mo. Nov-3 2014
 We mainly decided today that we will separate the semantic and editor model in our implementation. This leads to consistency issues that shall get resolved by introducing a consistency layer - a bidirectional mapping between the two models.
