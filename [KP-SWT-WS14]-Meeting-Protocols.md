@@ -1,5 +1,12 @@
 This page helps to keep everyone up to date according to the development process done during the complex lab _Software Technology/FRaMED_ this winter term 2014/2015. Every meeting protocol should be uploaded here.
 
+# Mo. Nov-17 2014
+
+## Assigned Tasks
+
+## Next Meeting
+Mo. Nov-24 2014, 14:50, INF/2078
+
 # Tu. Nov-11 2014
 We already decided to separate the graphical model from the semantic model. An open question was, whether the sync between these models should be made instantly (with each change in the graph. model) or on demand (with a single transformation algorithm). We decided to implement the single transformation algorithm.
 
