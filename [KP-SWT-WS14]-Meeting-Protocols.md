@@ -1,11 +1,26 @@
 This page helps to keep everyone up to date according to the development process done during the complex lab _Software Technology/FRaMED_ this winter term 2014/2015. Every meeting protocol should be uploaded here.
 
 # Mo. Nov-17 2014
+We elaborated a work plan for the next two weeks (as can be seen in the assigned tasks section below) and fixed some project responsibilities as follows.
+* Kay - contact person regarding the graphical model
+* Johannes - test supervisor
+* Tobias - documentation responsibility
+* David - project and team structuring
+* Team "Editor" (Balint+Kay+David) - responsible to renovate the graphical editor
+* Team "Transformation" (Johannes+Tobias) - responsible to develop the transformation algorithm
+
+Furthermore, we decided to communicate more flexible by means of Skype to become more flexible.
 
 ## Assigned Tasks
+* [all] Send Skype user name to David
+* [David] Distribute all Skype user names among the team
+* [David] Import diagrams into project wiki
+* [Johannes+Kay] Finalize the new graphical model and distribute a presentation on this model among the team
+* [Balint+Kay+David] Renovate the editor based on the new graphical model
+* [Tobias+Johannes] Elaborate a transformation algorithm for getting from a graphical notation to a semantic model
 
 ## Next Meeting
-Mo. Nov-24 2014, 14:50, INF/2078
+Mo. Dec-01 2014, 14:00, INF/2078
 
 # Tu. Nov-11 2014
 We already decided to separate the graphical model from the semantic model. An open question was, whether the sync between these models should be made instantly (with each change in the graph. model) or on demand (with a single transformation algorithm). We decided to implement the single transformation algorithm.
