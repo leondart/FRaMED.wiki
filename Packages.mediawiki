@@ -6,11 +6,19 @@ Includes the EMF-Model and its Java representation
 
 === org.framed.orm.model.edit ===
 
+[[img/diagrams/org.framed.orm.model.edit.png]]
+
 === org.framed.orm.model.editor ===
+
+[[img/diagrams/org.framed.orm.model.editor.png]]
 
 === org.framed.orm.model.tests ===
 
+[[img/diagrams/org.framed.orm.model.tests.png]]
+
 === org.framed.orm.testsuite ===
+
+[[img/diagrams/org.framed.orm.testsuite.png]]
 
 === org.framed.orm.ui ===
 
@@ -27,3 +35,7 @@ Includes all things you can see
 ** Constraints/rules how you can edit editParts
 
 === org.framed.orm.ui.tests ===
+
+[[img/diagrams/org.framed.orm.ui.tests.png]]
+
+[[img/diagrams/org.framed.orm.ui.tests.swtbot.png]]
