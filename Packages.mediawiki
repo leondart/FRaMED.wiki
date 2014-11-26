@@ -1,3 +1,5 @@
+Please open the UML diagrams in a new tab or window to look at them in full size.
+
 === org.framed.orm.model ===
 
 Includes the EMF-Model and its Java representation
@@ -33,6 +35,48 @@ Includes all things you can see
 ** Everything you can see is an editPart :)
 * editPolicy
 ** Constraints/rules how you can edit editParts
+
+==== org.framed.orm.ui.action ====
+[[img/diagrams/org.framed.orm.ui.action.png]]
+
+==== org.framed.orm.ui.command ====
+[[img/diagrams/org.framed.orm.ui.command.png]]
+
+==== org.framed.orm.ui.command.AttributeMethodCommands ====
+[[img/diagrams/org.framed.orm.ui.command.AttributeMethodCommands.png]]
+
+==== org.framed.orm.ui.command.connectionkinds ====
+[[img/diagrams/org.framed.orm.ui.command.connectionkinds.png]]
+
+==== org.framed.orm.ui.command.nodes ====
+[[img/diagrams/org.framed.orm.ui.command.nodes.png]]
+
+==== org.framed.orm.ui.editor ====
+[[img/diagrams/org.framed.orm.ui.editor.png]]
+
+==== org.framed.orm.ui.editPart ====
+[[img/diagrams/org.framed.orm.ui.editPart.png]]
+
+==== org.framed.orm.ui.editPart.connectionkinds ====
+[[img/diagrams/org.framed.orm.ui.editPart.connectionkinds.png]]
+
+==== org.framed.orm.ui.editPart.types ====
+[[img/diagrams/org.framed.orm.ui.editPart.types.png]]
+
+==== org.framed.orm.ui.editPolicy ====
+[[img/diagrams/org.framed.orm.ui.editPolicy.png]]
+
+==== org.framed.orm.ui.factory ====
+[[img/diagrams/org.framed.orm.ui.factory.png]]
+
+==== org.framed.orm.ui.figure ====
+[[img/diagrams/org.framed.orm.ui.figure.png]]
+
+==== org.framed.orm.ui.tool ====
+[[img/diagrams/org.framed.orm.ui.tool.png]]
+
+==== org.framed.orm.ui.utilities ====
+[[img/diagrams/org.framed.orm.ui.utilities.png]]
 
 === org.framed.orm.ui.tests ===
 
