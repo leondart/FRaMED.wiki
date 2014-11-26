@@ -1,24 +1,20 @@
 === org.framed.orm.model ===
 
-Includes the EMF-Model and its Java-representation
+Includes the EMF-Model and its Java representation
 
-[http://google.de Link to the docs here]
+[[File:img/diagrams/org.framed.orm.model.png|thumb|left|alt=UML model of org.framed.orm.model package.|UML model of org.framed.orm.model.]]
 
-=== org.framed.orm.edit ===
+=== org.framed.orm.model.edit ===
 
-[http://google.de Link to the docs here]
+=== org.framed.orm.model.editor ===
 
-=== org.framed.orm.editor ===
+=== org.framed.orm.model.tests ===
 
-The interface between eclipse and ORMEditor.
-
-[http://google.de Link to the docs here]
+=== org.framed.orm.testsuite ===
 
 === org.framed.orm.ui ===
 
 Includes all things you can see
-
-[http://google.de Link to the docs here]
 
 * action
 ** All actions you can perform in the editor.
@@ -30,3 +26,4 @@ Includes all things you can see
 * editPolicy
 ** Constraints/rules how you can edit editParts
 
+=== org.framed.orm.ui.tests ===
