@@ -2,7 +2,7 @@
 
 Includes the EMF-Model and its Java representation
 
-[[File:img/diagrams/org.framed.orm.model.png|thumb|left|alt=UML model of org.framed.orm.model package.|UML model of org.framed.orm.model.]]
+[[img/diagrams/org.framed.orm.model.png]]
 
 === org.framed.orm.model.edit ===
 
