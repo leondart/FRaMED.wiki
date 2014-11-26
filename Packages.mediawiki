@@ -37,5 +37,5 @@ Includes all things you can see
 === org.framed.orm.ui.tests ===
 
 [[img/diagrams/org.framed.orm.ui.tests.png]]
-
+==== org.framed.orm.ui.tests.swtbot ====
 [[img/diagrams/org.framed.orm.ui.tests.swtbot.png]]
