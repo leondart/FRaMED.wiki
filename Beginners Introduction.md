@@ -9,8 +9,8 @@ The architectural structure of *FRaMED* is based on the Eclipse Plug-in structur
 
 ## Underlying Frameworks and Technologies
 We are using the [Eclipse Modeling Framework (EMF)](http://www.eclipse.org/modeling/emf/) and the [Graphical Editing Framework (GEF)](http://www.eclipse.org/gef/) for implementing the ORM editor. 
-* [[GEF Tutorials|gef_tutorials]]
-* [[EMF Tutorials|emf_tutorials]]
+* [GEF Documentation](https://eclipse.org/gef/documentation.php) and [GEF Programmer's Guide](http://help.eclipse.org/kepler/index.jsp?topic=/org.eclipse.gef.doc.isv/guide/guide.html)
+* [EMF Documentation](http://eclipse.org/modeling/emf/docs/)
 
 ## Setup Guide
 * [[Setup Guide|howto_programming]]
