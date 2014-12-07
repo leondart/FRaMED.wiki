@@ -1,5 +1,11 @@
 This page helps to keep everyone up to date according to the development process done during the complex lab _Software Technology/FRaMED_ this winter term 2014/2015. Every meeting protocol should be uploaded here.
 
+# Mo. Dec-8 2014
+_to add_
+
+## Next Meeting
+Mo. Dec-15 2014, 14:00, INF/2078
+
 # Mo. Dec-1 2014
 We met to give us a brief status report. The editor needs further implementation effort, but generally the project including the editor is executable. There are no new task assignments as the work can be continued as usual. The version numbering should be corrected, so that the master branch gets version 1.0 and the develop branch gets version 2.0.
 
