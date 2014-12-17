@@ -1,5 +1,11 @@
 This page helps to keep everyone up to date according to the development process done during the complex lab _Software Technology/FRaMED_ this winter term 2014/2015. Every meeting protocol should be uploaded here.
 
+# We. Dec-17 2014
+We met to talk about the current state of the project. There are no new tasks to assign. Just one remark: The shape related tasks will be fulfilled by Kay now.
+
+## Next Meeting
+Tu. Jan-6 2015, 14:00, INF/2078
+
 # Mo. Dec-8 2014
 We met to give us a brief status report and planned the creation of a time schedule. The schedule will be elaborated until the next meeting based on the end of January as major goal to finalize the project. Ultimate goal will be the end of February as after that date not all team members are available in Dresden anymore for this winter term.
 
@@ -13,7 +19,7 @@ One design decision that has been done by the transformation team: The transform
 * [Kay] Create tests for the editor (+ documentation work)
 
 ## Next Meeting
-Mo. Dec-17 2014, 13:30, INF/2078
+We. Dec-17 2014, 13:30, INF/2078
 
 # Mo. Dec-1 2014
 We met to give us a brief status report. The editor needs further implementation effort, but generally the project including the editor is executable. There are no new task assignments as the work can be continued as usual. The version numbering should be corrected, so that the master branch gets version 1.0 and the develop branch gets version 2.0.
