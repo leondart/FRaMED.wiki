@@ -1,11 +1,22 @@
-The FRaMED editor works with now with a separate model. This ensures the simplicity of the original CROM-Model and more over it provides the FRaMED developers with more flexibility and freedom. ;)
+The FRaMED editor works with a separate model. This ensures the simplicity of the original CROM-Model. Moreover, it provides developers with more flexibility and freedom.
 
-To close the gap between the FRaMED model and the CROM one a model to model transformation is implemented. This is done by using the Epsilon Transformation Language.
+To close the gap between the two models of FRaMED and CROM, a model-to-model transformation is implemented. This is done by using the *Epsilon Transformation Language*.
   
-## Transformation process
-This part will contain some architecture documentation about the the Transformation and its working process.
+# Transformation process
+This part will contain some architecture documentation about the the transformation and its working process.
 
-## Testing
+## Assumptions and Prerequisites
+The transformation requires some labels, i.e., `NamedElement`s, to follow specific syntactic rules. This is necessary in order to be able to parse the given strings accordingly to their meaning in the graphical model. The assumed syntax is briefly defined in the following (using an EBNF-like notation).
+
+``` Operation := <name> "(" {Parameter} ")" ":" <type> ```
+
+``` Attribute := <name> ":" <type> ```
+
+``` Parameter := Attribute ```
+
+Additional white spaces are ignored. `<name>` and `<type>` both stand for valid Java identifiers. The graphical front-end is responsible for assuring the correct format.
+
+# Testing
 To ensure variety in all of our tests without setting up separate models by hand in every one we implemented a parameterized test which loads test cases out of the **testcases** directory inside the **org.framed.transformation.test** plugin. To serialize those test cases a little emf model was build which consists of the **TestCase** case with the following attributes:
 - title
 - description
