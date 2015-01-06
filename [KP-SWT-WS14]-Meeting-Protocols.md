@@ -1,5 +1,13 @@
 This page helps to keep everyone up to date according to the development process done during the complex lab _Software Technology/FRaMED_ this winter term 2014/2015. Every meeting protocol should be uploaded here.
 
+# Tu. Jan-6 2015
+
+## Assigned Tasks
+* ...
+
+## Next Meeting
+Tu. Jan-xx 2015, 14:00, INF/2078
+
 # We. Dec-17 2014
 We met to talk about the current state of the project. There are no new tasks to assign. Just one remark: The shape related tasks will be fulfilled by Kay now.
 
