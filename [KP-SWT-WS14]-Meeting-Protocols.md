@@ -10,6 +10,7 @@ Goal should be a major finalization of the project implementation itself till en
 * Finalize editor (David and Kay)
 * Finalize transformation (Tobias and Johannes)
 * Looking for Maven project transformation possibilities (Thomas)
+* When Maven is set up, the Maven support should be enabled in each Eclipse environment in use (all)
 
 ## Next Meeting
 Mo. Jan-12 2015, 14:00, INF/2078
