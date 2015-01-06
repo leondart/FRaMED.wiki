@@ -2,11 +2,17 @@ This page helps to keep everyone up to date according to the development process
 
 # Tu. Jan-6 2015
 
+We met to communicate the current state of the project, especially with the presence of Thomas. The editor has to be finalized as soon as possible which should be discussed with Kay during the next week. Tests according to the editor have to be written, too. The transformation part is going forward as planned. For better building purposes, the project should be transformed to Maven managed projects. This allows a proper building automatization respecting the dependencies.
+
+Goal should be a major finalization of the project implementation itself till end of January (better: Jan-25).
+
 ## Assigned Tasks
-* ...
+* Finalize editor (David and Kay)
+* Finalize transformation (Tobias and Johannes)
+* Looking for Maven project transformation possibilities (Thomas)
 
 ## Next Meeting
-Tu. Jan-xx 2015, 14:00, INF/2078
+Mo. Jan-12 2015, 14:00, INF/2078
 
 # We. Dec-17 2014
 We met to talk about the current state of the project. There are no new tasks to assign. Just one remark: The shape related tasks will be fulfilled by Kay now.
