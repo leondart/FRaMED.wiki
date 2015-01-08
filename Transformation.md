@@ -14,6 +14,8 @@ The transformation requires some labels, i.e., `NamedElement`s, to follow specif
 
 ``` Parameter := Attribute ```
 
+``` Cardinality := (<integer> | "*") [".." (<integer> | "*")] ```
+
 Additional white spaces are ignored. `<name>` and `<type>` both stand for valid Java identifiers. The graphical front-end is responsible for assuring the correct format.
 
 ## Transformation Table
