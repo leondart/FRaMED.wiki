@@ -2,6 +2,8 @@ This page helps to keep everyone up to date according to the development process
 
 # Mo. Jan-12 2015
 
+We met today to update ourselves about the current state of the project and re-assign some tasks to keep up the schedule properly.
+
 ## Assigned Tasks
 
 ## Next Meeting
