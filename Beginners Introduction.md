@@ -13,4 +13,4 @@ We are using the [Eclipse Modeling Framework (EMF)](http://www.eclipse.org/model
 * [EMF Documentation](http://eclipse.org/modeling/emf/docs/)
 
 ## Setup Guide
-* [[Setup Guide|howto_programming]]
+The [[Setup Guide|setup_guide]] describes which Eclipse plug-ins are required and where you can get them.
