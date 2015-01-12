@@ -1,5 +1,12 @@
 This page helps to keep everyone up to date according to the development process done during the complex lab _Software Technology/FRaMED_ this winter term 2014/2015. Every meeting protocol should be uploaded here.
 
+# Mo. Jan-12 2015
+
+## Assigned Tasks
+
+## Next Meeting
+Mo. Jan-19 2015, 14:00, INF/2078
+
 # Tu. Jan-6 2015
 
 We met to communicate the current state of the project, especially with the presence of Thomas. The editor has to be finalized as soon as possible which should be discussed with Kay during the next week. Tests according to the editor have to be written, too. The transformation part is going forward as planned. For better building purposes, the project should be transformed to Maven managed projects. This allows a proper building automatization respecting the dependencies.
