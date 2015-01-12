@@ -1,6 +1,8 @@
+[[USERS]] > [[FIRST STEPS]]
+
 ## Start the Editor
 
-Starting the ORM Editor is easy: Just make a right-click on the "org.framed.orm.model.editor" in the project manager and select in the context menu "Run As" -> "Eclipse Application". A new eclipse instance will be opened with the ORM Editor.
+Starting the ORM Editor is easy after you have set up the project (using the [[Setup Guide]]): just make a right-click on the `org.framed.orm.model.editor` project in the project manager and select _"Run As" -> "Eclipse Application"_ in the context menu. A new Eclipse instance will be opened with the ORM Editor.
 
 ![](https://github.com/leondart/FRaMED/wiki/img/StartORMEditor.png)
 
