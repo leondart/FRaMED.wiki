@@ -7,7 +7,7 @@ This section provides detailed information about the *FRaMED* editor, its struct
 The [[Beginners Introduction]] page contains useful links for understanding *FRaMED*'s architecture. 
 
 ## Setup Guide
-Setting up the Eclipse IDE for the development of *FRaMED* is quite easy, although there are some points you have to take care of. Our [[Setup Guide|howto_programming]] will help you to get everything right.
+Setting up the Eclipse IDE for the development of *FRaMED* is quite easy, although there are some points you have to take care of. Our [[Setup Guide|setup_guide]] will help you to get everything right.
 
 ## Code Style
 The Java source code should adhere to the [Google Java Style Guide](https://google-styleguide.googlecode.com/svn/trunk/javaguide.html). An Eclipse formatter configuration conforming to the style guide can be found under [<tt>codestyle/framed-java-formatter.xml</tt>](https://github.com/leondart/FRaMED/blob/master/codestyle/framed-java-formatter.xml).
