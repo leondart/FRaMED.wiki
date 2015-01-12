@@ -1,3 +1,5 @@
+[[HOME]] > [[DEVELOPERS]] > [[SETUP GUIDE]]
+
 This page explains which Eclipse plug-ins and extensions are required for developing FRaMED and how they can be installed. 
 
 For each of the entries of the following list, the latest version from the Eclipse marketplace or the corresponding update site should be used. 
