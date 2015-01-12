@@ -2,9 +2,13 @@ This page helps to keep everyone up to date according to the development process
 
 # Mo. Jan-12 2015
 
-We met today to update ourselves about the current state of the project and re-assign some tasks to keep up the schedule properly.
+We met today to update ourselves about the current state of the project and re-assign some tasks to keep up the schedule properly. Nothing fundamental has changed. ;-) The project should be ready to start working within the next two weeks, and the next meeting shall be the first with a running editor.
 
 ## Assigned Tasks
+* Finalize transformation (as before) [Johannes+Tobias]
+* Work in Relations [Kay]
+* Test Relations [David]
+* Input validation for entered Strings (i.e. Attributes) [David]
 
 ## Next Meeting
 Mo. Jan-19 2015, 14:00, INF/2078
