@@ -1,6 +1,7 @@
 *[[Home]]
 *[[developers|For Developers]]
 **[[Beginners Introduction]]
+**[[Setup Guide]]
 **[[Packages]]
 **[[Transformation]]
 **[[[KP SWT WS14] Meeting Protocols|Team Meeting Protocols]]
