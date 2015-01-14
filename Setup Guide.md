@@ -9,4 +9,4 @@ For each of the entries of the following list, the latest version from the Eclip
 * __EMFCompare__ - [Marketplace](http://marketplace.eclipse.org/content/emf-compare-model-comparison-and-merge)
 * __SWTBot__ - [Marketplace](http://marketplace.eclipse.org/content/swtbot)
 
-Furthermore, in order for the transformation to work, an instance of [CROM](https://github.com/Eden-06/CROM).
+Furthermore, in order for the transformation to work, an instance of [CROM](https://github.com/Eden-06/CROM) is needed.
