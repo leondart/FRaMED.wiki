@@ -10,6 +10,8 @@ The graphical model is separated from the semantic model given by *CROM*. This k
 
 The graphical model is very general and only knows about `Shape`s (basically any box for types, groups, etc.) and `Relation`s (all connections between model elements). Each `ModelElement` has a type, by which it can be identified. Moreover, the model contains some geometric constructs in order to display the models correctly. The diagram below shows the graphical model without the geometrical aspects.
 
+[[ img/architecture/graphical_model.png | align=center]]
+
 ## Editor UI
 <img align="left" width="256px" src="img/architecture/framed_ui.png"/>
 The editor's UI is decoupled from model and semantic transformation. The UI module contains all classes responsible for *FRaMED*'s behavior, i.e., actions, commands, and editing policies. It builds on top of GEF.
