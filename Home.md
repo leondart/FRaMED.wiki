@@ -12,8 +12,8 @@ Welcome to the *FRaMED* wiki! This place is the central source of information fo
     <th width="50%">[[Developers]]</th>
   </tr></thead>
   <tr>
-    <td width="50%" align="center">[[img/users.png | width=96px]]</td>
-    <td width="50%" align="center">[[img/developers.png | width=96px]]</td>
+    <td width="50%" align="center">[[img/icons/users.png | width=96px]]</td>
+    <td width="50%" align="center">[[img/icons/developers.png | width=96px]]</td>
   </tr>
   <tr>
     <td width="50%">The starting point if you want to use <em>FRaMED</em> for object-role modeling.</td>
