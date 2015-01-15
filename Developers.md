@@ -1,6 +1,6 @@
 [[HOME]] > [[DEVELOPERS]]
 
-<img align="left" width="96px" src="img/developers.png"/>
+<img align="left" width="96px" src="img/icons/developers.png"/>
 This section provides detailed information about the *FRaMED* editor, its structure and the used technologies and frameworks. In order to understand how *FRaMED* works we advice you to get familiar with ORM, EMF and GEF. The setup guide helps you with the first steps of compiling and running *FRaMED* from within Eclipse IDE.
 
 ## Introduction
