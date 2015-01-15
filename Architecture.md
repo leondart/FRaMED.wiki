@@ -2,7 +2,7 @@
 
 This page provides additional information about *FRaMED*'s architecture and its different parts. Below, the different modules of the editor are shown. Basically, the editor consists of three parts: the __Graphical Model__, the __Editor UI__, and the __Transformation__. Each of these parts may be composed of more fine-grained packages, as can be seen by the graphical model. In the graphic, the foundational dependencies for each module are highlighted in green.
 
-[[ img/architecture/framed_structue_detailed.png | align=center]]
+[[ img/architecture/framed_structure_detailed.png | align=center]]
 
 ## Graphical Model
 <img align="left" width="256px" src="img/architecture/framed_model.png"/>
