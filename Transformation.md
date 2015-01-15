@@ -106,12 +106,13 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
 ### Groups
 <table align="center">
   <thead><tr>
-    <th width="20%">Graphical Element</th>
-    <th width="40%">Graphical Model</th>
-    <th width="40%">Semantic Model</th>
+    <th width="40%">Graphical Element</th>
+    <th width="60%">Transformation</th>
   </tr></thead>
   <tr>
-    <td align="center"></td>
+    <td align="center" rowspan="2">
+      [[img/transformation/group.png]]  
+    </td>
     <td>
       A <code>Shape</code> with type <code>Group</code>, which contains
       <ul>
@@ -119,6 +120,8 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
         <li>a reference to a child model, which can contain arbitrary model elements.</li>
       </ul>
     </td>
+  </tr>
+  <tr>
     <td>
       A <code>Group</code> with respective name, and a correctly transformed child model. The child model's elements are contained in the group.
     </td>
