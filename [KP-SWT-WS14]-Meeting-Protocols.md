@@ -7,12 +7,12 @@ We met today to discuss the final steps of the project. According to our schedul
 ## Assigned Tasks
 * [all] Write and improve JavaDoc (documentation)
 * [all] Update Wiki, i.e. presentation slides (documentation)
-* [Tobias+Johannes] Renaming of ORM to (G)CROM when saving a role model
-* [Tobias+Johannes] Show transformation errors to the user (w/o Message Boxes)
+* [Tobias+Johannes] Change `.orm` file extension to `.crom_dia`
+* [Tobias+Johannes] Provide the bank example in the user section of the wiki
 * [David] Relations testing (Edit policies and public methods)
 * [David] Finalize input validation
 * [Kay] Realize RelationshipImplication (Optional)
-* Merge project into master branch and create a release "FRaMED 2"
+* Merge project into `master` branch, update versions, and create release "FRaMED v2"
 
 ## Next Meeting
 Mo. Jan-26 2015, 14:00, INF/2078
