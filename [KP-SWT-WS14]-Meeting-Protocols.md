@@ -2,6 +2,22 @@ This page helps to keep everyone up to date according to the development process
 
 # Mo. Jan-12 2015
 
+We met today to discuss the final steps of the project. According to our schedule, there are two weeks left for finalizing the project. We seem to surpass that goal.
+
+## Assigned Tasks
+* [all] Write and improve JavaDoc (documentation)
+* [all] Update Wiki, i.e. presentation slides (documentation)
+* [Tobias+Johannes] Renaming of ORM to (G)CROM when saving a role model
+* [Tobias+Johannes] Show transformation errors to the user (w/o Message Boxes)
+* [David] Relations testing (Edit policies and public methods)
+* [David] Finalize input validation
+* [Kay] Realize RelationshipImplication (Optional)
+
+## Next Meeting
+Mo. Jan-26 2015, 14:00, INF/2078
+
+# Mo. Jan-12 2015
+
 We met today to update ourselves about the current state of the project and re-assign some tasks to keep up the schedule properly. Nothing fundamental has changed. ;-) The project should be ready to start working within the next two weeks, and the next meeting shall be the first with a running editor.
 
 ## Assigned Tasks
