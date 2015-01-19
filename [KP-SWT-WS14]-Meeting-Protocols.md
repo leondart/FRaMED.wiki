@@ -12,6 +12,7 @@ We met today to discuss the final steps of the project. According to our schedul
 * [David] Relations testing (Edit policies and public methods)
 * [David] Finalize input validation
 * [Kay] Realize RelationshipImplication (Optional)
+* Merge project into master branch and create a release "FRaMED 2"
 
 ## Next Meeting
 Mo. Jan-26 2015, 14:00, INF/2078
