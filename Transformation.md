@@ -42,7 +42,7 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
       [[img/transformation/natural_type.png]]
     </td>
     <td>
-    	A <code>Shape</code> with type <code>NaturalType</code>, which contains
+    	A <code>Shape</code> with type <code>NATURAL_TYPE</code>, which contains
     	<ul>
       	<li> a <code>NamedElement</code> for the type's name,</li>
       	<li> a segment (first segment) containing zero or more <code>NamedElement</code>s as attributes,</li>
@@ -61,7 +61,7 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
       [[img/transformation/compartment_type.png]]
     </td>
     <td>
-    	A <code>Shape</code> with type <code>CompartmentType</code>, which contains
+    	A <code>Shape</code> with type <code>COMPARTMENT_TYPE</code>, which contains
     	<ul>
       	<li> a <code>NamedElement</code> for the type's name,</li>
       	<li> a segment (first segment) containing zero or more <code>NamedElement</code>s as attributes,</li>
@@ -81,7 +81,7 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
       [[img/transformation/data_type.png]]
     </td>
     <td>
-    	A <code>Shape</code> with type <code>DataType</code>, which contains
+    	A <code>Shape</code> with type <code>DATA_TYPE</code>, which contains
     	<ul>
       	<li> 
           a <code>NamedElement</code> for the type's name,
@@ -113,7 +113,7 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
       [[img/transformation/group.png]]  
     </td>
     <td>
-      A <code>Shape</code> with type <code>Group</code>, which contains
+      A <code>Shape</code> with type <code>GROUP</code>, which contains
       <ul>
         <li> a <code>NamedElement</code> for the group's name,</li>
         <li>a reference to a child model, which can contain arbitrary model elements.</li>
@@ -139,7 +139,7 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
       [[img/transformation/role_type.png]]
     </td>
     <td>
-      A <code>Shape</code> with type <code>RoleType</code>, which contains
+      A <code>Shape</code> with type <code>ROLE_TYPE</code>, which contains
       <ul>
         <li>
           a <code>NamedElement</code> for the type's name,
@@ -164,7 +164,7 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
       [[img/transformation/role_group.png]]  
     </td>
     <td>
-      A <code>Shape</code> with type <code>RoleGroup</code>, which contains
+      A <code>Shape</code> with type <code>ROLE_GROUP</code>, which contains
       <ul>
         <li> a <code>NamedElement</code> for the group's name which can contain a cardinality specification for the role group,</li>
         <li>a reference to a child model, which contains roles.</li>
@@ -231,7 +231,7 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
       [[img/transformation/inheritance.png]]
     </td>
     <td>
-      A <code>Relation</code> of type <code>Inheritance</code>. The inheritance relation connects two elements of the same type, i.e., it is one of the following:
+      A <code>Relation</code> of type <code>INHERITANCE</code>. The inheritance relation connects two elements of the same type, i.e., it is one of the following:
       <ul>
         <li><code>DataInheritance</code> between data types</li>
         <li><code>NaturalInheritance</code> between natural types</li>
@@ -250,7 +250,7 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
       [[img/transformation/relationship.png]]
     </td>
     <td>
-      A <code>Relation</code> of type <code>Relationship</code>, with
+      A <code>Relation</code> of type <code>RELATIONSHIP</code>, with
       <ul>
         <li>a name,</li>
         <li>source and target elements,</li>
@@ -277,7 +277,7 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
       [[img/transformation/relationship_constraints.png]]
     </td>
     <td>
-      A <code>Relation</code> with one of three types: <code>Total</code>, <code>Cyclic</code>, or <code>Irreflexive</code>.  
+      A <code>Relation</code> with one of three types: <code>TOTAL</code>, <code>CYCLIC</code>, or <code>IRREFLEXIVE</code>.  
     </td>
   </tr>
   <tr>
@@ -290,7 +290,7 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
       [[img/transformation/relationship_implication.png]]
     </td>
     <td>
-      A <code>Relation</code> of type <code>RelationshipImplication</code>. The implication has a source and target relationship.
+      A <code>Relation</code> of type <code>RELATIONSHIP_IMPLICATION</code>. The implication has a source and target relationship.
     </td>
   </tr>
   <tr>
