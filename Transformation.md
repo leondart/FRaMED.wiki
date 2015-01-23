@@ -31,13 +31,16 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
 
 ### Rigid and Anti-Rigid Types
 <table align="center">
+  <!-- Title ============================================================= -->
   <thead><tr>
-    <th width="20%">Graphical Element</th>
-    <th width="40%">Graphical Model</th>
-    <th width="40%">Semantic Model</th>
+    <th width="40%">Graphical Element</th>
+    <th width="60%">Transformation</th>
   </tr></thead>
+  <!-- Natural Type ====================================================== -->
   <tr>
-    <td align="center">[[img/transformation/natural_type.png]]</td>
+    <td align="center" rowspan="2">
+      [[img/transformation/natural_type.png]]
+    </td>
     <td>
     	A <code>Shape</code> with type <code>NaturalType</code>, which contains
     	<ul>
@@ -45,11 +48,18 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
       	<li> a segment (first segment) containing zero or more <code>NamedElement</code>s as attributes,</li>
       	<li> a segment (second segment) containing zero or more <code>NamedElement</code>s as operations.</li>
     	</ul>
-    </td>
-    <td>A <code>NaturalType</code> with respective name, attributes, and operations.</td>
+    </td>    
   </tr>
   <tr>
-    <td align="center">[[img/transformation/compartment_type.png]]</td>
+    <td>
+      A <code>NaturalType</code> with respective name, attributes, and operations.
+    </td>
+  </tr>
+  <!-- Compartment Type =================================================== -->
+  <tr>
+    <td align="center" rowspan="2">
+      [[img/transformation/compartment_type.png]]
+    </td>
     <td>
     	A <code>Shape</code> with type <code>CompartmentType</code>, which contains
     	<ul>
@@ -58,11 +68,18 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
       	<li> a segment (second segment) containing zero or more <code>NamedElement</code>s as operations,</li>
       	<li> a reference to a child model. The child model can contain parts with roles, relationships, and constraints.</li>
     	</ul>
-    </td>
-    <td>A <code>CompartmentType</code> with respective name, attributes, operations, and child reference.</td>
+    </td>    
   </tr>
   <tr>
-  	<td align="center">[[img/transformation/data_type.png]]</td>
+    <td>
+      A <code>CompartmentType</code> with respective name, attributes, operations, and child reference.
+    </td>
+  </tr>
+  <!-- Data Type ========================================================== -->
+  <tr>
+  	<td align="center" rowspan="2">
+      [[img/transformation/data_type.png]]
+    </td>
     <td>
     	A <code>Shape</code> with type <code>DataType</code>, which contains
     	<ul>
@@ -77,12 +94,17 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
         </li>
     	</ul>
     </td>
+  </tr>
+  <tr>
     <td>
       A <code>DataType</code> with respective name, attributes, and operations.
     </td>
   </tr>
+  <!-- Role Type ========================================================== -->
   <tr>
-    <td align="center">[[img/transformation/role_type.png]]</td>
+    <td align="center" rowspan="2">
+      [[img/transformation/role_type.png]]
+    </td>
     <td>
       A <code>Shape</code> with type <code>RoleType</code>, which contains
       <ul>
@@ -97,6 +119,8 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
         </li>
       </ul>
     </td>
+  </tr>
+  <tr>
     <td>
       A <code>RoleType</code> with respective name, attributes, and operations.
     </td>
@@ -131,12 +155,11 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
 ### Relations and Relationships
 <table align="center">
   <thead><tr>
-    <th width="20%">Graphical Element</th>
-    <th width="40%">Graphical Model</th>
-    <th width="40%">Semantic Model</th>
+    <th width="40%">Graphical Element</th>
+    <th width="60%">Transformation</th>
   </tr></thead>
   <tr>
-    <td align="center">
+    <td align="center" rowspan="2">
 
     </td>
     <td>
@@ -148,12 +171,14 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
         <li><code>RoleInheritance</code> between role types</li>
       </ul>      
     </td>
+  </tr>
+  <tr>
     <td>
       The corresponding, specific inheritance type with <code>super</code> and <code>sub</code> references. Furthermore, the relation is added to the outgoing relations of the source, and to the incoming relations of the target type.
     </td>
   </tr>
   <tr>
-    <td align="center">
+    <td align="center" rowspan="2">
       
     </td>
     <td>
@@ -165,6 +190,8 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
         <li>referenced relations which further describe the type of the relationship,</li>
       </ul>
     </td>
+  </tr>
+  <tr>
     <td>
       The corresponding <code>Relationship</code> with correct name. The connected role types are referenced via <code>Place</code>s, which also hold the cardinalities. 
     </td>
@@ -173,17 +200,18 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
 
 <table align="center">
   <thead><tr>
-    <th width="20%">Graphical Element</th>
-    <th width="40%">Graphical Model</th>
-    <th width="40%">Semantic Model</th>
+    <th width="40%">Graphical Element</th>
+    <th width="60%">Transformation</th>
   </tr></thead>
   <tr>
-    <td align="center">
+    <td align="center" rowspan="2">
       
     </td>
     <td>
       
     </td>
+  </tr>
+  <tr>
     <td>
       
     </td>
