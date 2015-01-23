@@ -160,7 +160,7 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
   </tr></thead>
   <tr>
     <td align="center" rowspan="2">
-
+      [[img/transformation/inheritance.png]]
     </td>
     <td>
       A <code>Relation</code> of type <code>Inheritance</code>. The inheritance relation connects two elements of the same type, i.e., it is one of the following:
@@ -179,7 +179,7 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
   </tr>
   <tr>
     <td align="center" rowspan="2">
-      
+      [[img/transformation/relationship.png]]
     </td>
     <td>
       A <code>Relation</code> of type <code>Relationship</code>, with
