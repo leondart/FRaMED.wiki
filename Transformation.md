@@ -283,7 +283,7 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
   </tr>
   <tr>
     <td align="center" rowspan="2">
-      [[img/trasformation/relationship_implication.png]]
+      [[img/transformation/relationship_implication.png]]
     </td>
     <td>
       A <code>Relation</code> of type <code>RelationshipImplication</code>. The implication has a source and target relationship.
