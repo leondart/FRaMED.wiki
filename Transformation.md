@@ -203,15 +203,19 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
   <!-- Fulfillment ======================================================== -->
   <tr>
     <td align="center" rowspan="2">
-      
+      [[img/transformation/fulfillment.png]]
     </td>
     <td>
-      
+      A <code>Relation</code> of type <code>FULFILLMENT</code>. The relation contains
+      <ul>
+        <li>a reference to a source shape (has to be a rigid type), and</li>
+        <li>a list of referenced roles.</li>
+      </ul>
     </td>
   </tr>
   <tr>
     <td>
-      
+      Transformed to a list of <code>Fulfillment</code>s, where for each referenced role a new fulfillment object with source as <code>filler</code> and the respective role as <code>filled</code> attribute.
     </td>
   </tr>
 </table>
