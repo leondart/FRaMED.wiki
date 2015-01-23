@@ -29,7 +29,7 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
 
 ## Transformation Table
 
-### Rigid and Anti-Rigid Types
+### Rigid Types
 <table align="center">
   <!-- Title ============================================================= -->
   <thead><tr>
@@ -100,6 +100,39 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
       A <code>DataType</code> with respective name, attributes, and operations.
     </td>
   </tr>
+</table>
+
+### Groups
+<table align="center">
+  <thead><tr>
+    <th width="40%">Graphical Element</th>
+    <th width="60%">Transformation</th>
+  </tr></thead>
+  <tr>
+    <td align="center" rowspan="2">
+      [[img/transformation/group.png]]  
+    </td>
+    <td>
+      A <code>Shape</code> with type <code>Group</code>, which contains
+      <ul>
+        <li> a <code>NamedElement</code> for the group's name,</li>
+        <li>a reference to a child model, which can contain arbitrary model elements.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      A <code>Group</code> with respective name, and a correctly transformed child model. The child model's elements are contained in the group.
+    </td>
+  </tr>
+</table>
+
+### Roles, Role Constraints & Fulfillment
+<table align="center">
+  <thead><tr>
+    <th width="40%">Graphical Element</th>
+    <th width="60%">Transformation</th>
+  </tr></thead>
   <!-- Role Type ========================================================== -->
   <tr>
     <td align="center" rowspan="2">
@@ -125,29 +158,60 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
       A <code>RoleType</code> with respective name, attributes, and operations.
     </td>
   </tr>
-</table>
-
-### Groups
-<table align="center">
-  <thead><tr>
-    <th width="40%">Graphical Element</th>
-    <th width="60%">Transformation</th>
-  </tr></thead>
+  <!-- Role Group ========================================================= -->
   <tr>
     <td align="center" rowspan="2">
-      [[img/transformation/group.png]]  
+      [[img/transformation/role_group.png]]  
     </td>
     <td>
-      A <code>Shape</code> with type <code>Group</code>, which contains
+      A <code>Shape</code> with type <code>RoleGroup</code>, which contains
       <ul>
-        <li> a <code>NamedElement</code> for the group's name,</li>
-        <li>a reference to a child model, which can contain arbitrary model elements.</li>
+        <li> a <code>NamedElement</code> for the group's name which can contain a cardinality specification for the role group,</li>
+        <li>a reference to a child model, which contains roles.</li>
       </ul>
     </td>
   </tr>
   <tr>
     <td>
-      A <code>Group</code> with respective name, and a correctly transformed child model. The child model's elements are contained in the group.
+      Transformed to a <code>RoleGroup</code> with respective name (without cardinality), and a correctly transformed child model. The child model's elements are contained in the group.
+    </td>
+  </tr>
+  <!-- Role Constraints =================================================== -->
+  <tr>
+    <td align="center" rowspan="2">
+      [[img/transformation/role_inheritance.png]]
+
+      [[img/transformation/role_prohibition.png]]
+
+      [[img/transformation/role_equivalence.png]]
+    </td>
+    <td>
+      A <code>Relation</code> with one of the following types:
+      <ul>
+         <li><code>RoleImplication</code></li>
+         <li><code>RoleProhibition</code></li>
+         <li><code>RoleEquivalence</code></li>
+       </ul>
+       The role constraint references to a source and target role.
+    </td>
+  </tr>
+  <tr>
+    <td>
+      Transformed to the respective role contraint, i.e., <code>RoleInheritance</code>, <code>RoleProhibition</code>, or <code>RoleEquivalence</code>. The referenced roles are stored in <code>first</code> (source) and <code>second</code> (target).
+    </td>
+  </tr>  
+  <!-- Fulfillment ======================================================== -->
+  <tr>
+    <td align="center" rowspan="2">
+      
+    </td>
+    <td>
+      
+    </td>
+  </tr>
+  <tr>
+    <td>
+      
     </td>
   </tr>
 </table>
@@ -187,17 +251,18 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
         <li>a name,</li>
         <li>source and target elements,</li>
         <li>source and target label, specifying the cardinalities,</li>
-        <li>referenced relations which further describe the type of the relationship,</li>
+        <li>referenced relation constraints which further describe the type of the relationship.</li>
       </ul>
     </td>
   </tr>
   <tr>
     <td>
-      The corresponding <code>Relationship</code> with correct name. The connected role types are referenced via <code>Place</code>s, which also hold the cardinalities. 
+      The corresponding <code>Relationship</code> with correct name. The connected role types are referenced via <code>Place</code>s, which also hold the cardinalities. A reference to the transformed relationship is added to each constraint.
     </td>
   </tr>
 </table>
 
+### Relationship Constraints
 <table align="center">
   <thead><tr>
     <th width="40%">Graphical Element</th>
@@ -205,20 +270,33 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
   </tr></thead>
   <tr>
     <td align="center" rowspan="2">
-      
+      [[img/transformation/relationship_constraints.png]]
     </td>
     <td>
-      
+      A <code>Relation</code> with one of three types: <code>Total</code>, <code>Cyclic</code>, or <code>Irreflexive</code>.  
     </td>
   </tr>
   <tr>
     <td>
-      
+      Transformed to <code>Cyclic</code> intra-relationship contraint. The reference to the relation it constraints is set in the transformation of the relationship itself.
+    </td>
+  </tr>
+  <tr>
+    <td align="center" rowspan="2">
+      [[img/trasformation/relationship_implication.png]]
+    </td>
+    <td>
+      A <code>Relation</code> of type <code>RelationshipImplication</code>. The implication has a source and target relationship.
+    </td>
+  </tr>
+  <tr>
+    <td>
+      Transformed to <code>RelationshipImplication</code> inter-relationship constraint. The relationship references <code>first</code> and <code>second</code> are set to source and target, respectively.
     </td>
   </tr>
 </table>
 
-### Constraints
+
 
 # Testing
 To ensure variety in all of our tests without setting up separate models by hand in every one we implemented a parameterized test which loads test cases out of the **testcases** directory inside the **org.framed.transformation.test** plug-in. To serialize those test cases a little emf model was build which consists of the **TestCase** case with the following attributes:
