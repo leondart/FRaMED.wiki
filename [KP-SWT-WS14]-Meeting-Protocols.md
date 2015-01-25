@@ -8,7 +8,7 @@ We met today to discuss the final steps of the project. According to our schedul
 - [ ] [all] Write and improve JavaDoc (documentation)
 - [ ] [all] Update Wiki, i.e. presentation slides (documentation)
 - [ ] [Tobias+Johannes] Change `.orm` file extension to `.crom_dia`
-- [ ] [Tobias+Johannes] Provide the bank example in the user section of the wiki
+- [x] [Tobias+Johannes] Provide the bank example in the user section of the wiki
 - [ ] [David] Relations testing (Edit policies and public methods)
 - [ ] [David] Finalize input validation
 - [ ] [Kay] Realize RelationshipImplication (Optional)
