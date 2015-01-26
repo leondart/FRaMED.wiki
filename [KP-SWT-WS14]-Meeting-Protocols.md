@@ -14,6 +14,7 @@ We met today to discuss the final steps of the project. According to our schedul
 - [ ] [Kay] Realize RelationshipImplication (Optional)
 - [x] Merge project into `master` branch, update versions
 - [ ] generate and push JavaDoc to gh-pages
+- [ ] review existing issues
 - [ ] release "FRaMED v2"
 
 ## Next Meeting
