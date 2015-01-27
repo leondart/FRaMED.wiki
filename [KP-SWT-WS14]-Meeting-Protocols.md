@@ -7,14 +7,14 @@ We met today to discuss the final steps of the project. According to our schedul
 ## Assigned Tasks
 - [ ] [all] Write and improve JavaDoc (documentation)
 - [x] [all] Update Wiki, i.e. presentation slides (documentation)
-- [ ] [Tobias+Johannes] Change `.orm` file extension to `.crom_dia`
+- [ ] [Johannes] Change `.orm` file extension to `.crom_dia`
 - [x] [Tobias+Johannes] Provide the bank example in the user section of the wiki
 - [ ] [David] Editor testing (Edit policies and public methods)
 - [ ] [David] Finalize input validation
-- [ ] [Kay] Realize RelationshipImplication (Optional)
+- [x] [Kay] Realize RelationshipImplication (Optional)
 - [x] Merge project into `master` branch, update versions
 - [ ] generate and push JavaDoc to gh-pages
-- [ ] review existing issues
+- [x] review existing issues
 - [ ] release "FRaMED v2"
 
 ## Next Meeting
