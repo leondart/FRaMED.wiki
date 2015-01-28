@@ -1,9 +1,9 @@
 This page helps to keep everyone up to date according to the development process done during the complex lab _Software Technology/FRaMED_ this winter term 2014/2015. Every meeting protocol should be uploaded here.
 
-# _(Mo. Feb-9 2015 - Final Meeting)
-## Assigned Tasks
-## Next Meeting
-none_
+# _(Mo. Feb-9 2015 - Final Meeting)_
+## _Assigned Tasks_
+## _Next Meeting_
+_none_
 
 # Mo. Feb-2 2015
 ## Assigned Tasks
