@@ -5,13 +5,25 @@ This page helps to keep everyone up to date according to the development process
 ## _Next Meeting_
 _none_
 
-# Mo. Feb-2 2015
-## Assigned Tasks
-## Next Meeting
-Mo. Feb-9 2015, 14:00, INF/2078
+# _(Mo. Feb-2 2015)_
+## _Assigned Tasks_
+## _Next Meeting_
+_Mo. Feb-9 2015, 14:00, INF/2078_
 
 # Mo. Jan-26 2015
+Me met the last time to state the current progress of the project and to discuss the final steps to take to finish up the project.
+
 ## Assigned Tasks
+- [] [Kay] Generate JavaDoc after final To-Master-Merge
+- [] [David] Fix Input Validation
+- [] [David] Editor testing
+- [] [Tobias] Final Merge and Release when all changes are made
+- [] [Kay] Close deprecated issues in the issue tracker
+- [] [Kay] Slightly update the former created presentation slides
+- [] [Johannes] Change ORM to CROM_DIA extension
+- [] [Kay] Implement Relationship name label
+- [] [David+Johannes+Kay] Notify Tobias once all changes on the project are done and the final merge+release can be performed.
+
 ## Next Meeting
 Mo. Feb-2 2015, 14:00, INF/2078
 
