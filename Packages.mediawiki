@@ -2,7 +2,7 @@ This page contains UML class diagrams for FRaMED's packages. Please open the dia
 
 The Javadoc for FRaMED version 1.0 can be found under the following link:
 
-[http://leondart.github.io/FRaMED/javadoc/framed_version_1.0/apidocs/index.html Documentation - FRaMED v1.0.0]
+[http://leondart.github.io/FRaMED/doc/v1.0.0/apidocs/index.html Documentation - FRaMED v1.0.0]
 
 === org.framed.orm.model ===
 
