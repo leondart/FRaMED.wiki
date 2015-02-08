@@ -5,13 +5,8 @@ This page helps to keep everyone up to date according to the development process
 ## _Next Meeting_
 _none_
 
-# _(Mo. Feb-2 2015)_
-## _Assigned Tasks_
-## _Next Meeting_
-_Mo. Feb-9 2015, 14:00, INF/2078_
-
 # Mo. Jan-26 2015
-Me met the last time to state the current progress of the project and to discuss the final steps to take to finish up the project.
+We met the last time to state the current progress of the project and to discuss the final steps to take to finish up the project.
 
 ## Assigned Tasks
 - [x] [Tobias] Generate JavaDoc after final To-Master-Merge
