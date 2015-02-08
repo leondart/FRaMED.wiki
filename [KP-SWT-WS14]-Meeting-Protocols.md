@@ -18,7 +18,7 @@ We met the last time to state the current progress of the project and to discuss
 - [ ] [David+Johannes+Kay] Notify Tobias once all changes on the project are done and the final merge+release can be performed.
 
 ## Next Meeting
-Mo. Feb-2 2015, 14:00, INF/2078
+Mo. Feb-9 2015, 14:00, INF/2078
 
 # Mo. Jan-12 2015
 We met today to discuss the final steps of the project. According to our schedule, there are two weeks left for finalizing the project. We seem to surpass that goal.
