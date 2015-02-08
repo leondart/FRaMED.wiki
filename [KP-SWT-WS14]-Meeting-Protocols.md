@@ -14,15 +14,15 @@ _Mo. Feb-9 2015, 14:00, INF/2078_
 Me met the last time to state the current progress of the project and to discuss the final steps to take to finish up the project.
 
 ## Assigned Tasks
-- [ ] [Kay oder Tobias] Generate JavaDoc after final To-Master-Merge
-- [ ] [David] Fix Input Validation
-- [ ] [David] Editor testing
-- [ ] [Tobias] Final Merge and Release when all changes are made
+- [x] [Tobias] Generate JavaDoc after final To-Master-Merge
+- [ ] ~~[David] Fix Input Validation~~
+- [ ] ~~[David] Editor testing~~
+- [x] [Tobias] Final Merge and Release when all changes are made
 - [x] [Kay] Close deprecated issues in the issue tracker
-- [ ] [Kay] Slightly update the former created presentation slides
-- [ ] [Johannes] Change ORM to CROM_DIA extension
+- [x] [Kay] Slightly update the former created presentation slides
+- [x] [Johannes] Change ORM to CROM_DIA extension
 - [x] [Kay] Implement Relationship name label
-- [ ] [David+Johannes+Kay] Notify Tobias once all changes on the project are done and the final merge+release can be performed.
+- [ ] ~~[David+Johannes+Kay] Notify Tobias once all changes on the project are done and the final merge+release can be performed.~~
 
 ## Next Meeting
 Mo. Feb-2 2015, 14:00, INF/2078
@@ -31,17 +31,17 @@ Mo. Feb-2 2015, 14:00, INF/2078
 We met today to discuss the final steps of the project. According to our schedule, there are two weeks left for finalizing the project. We seem to surpass that goal.
 
 ## Assigned Tasks
-- [ ] [all] Write and improve JavaDoc (documentation)
+- [x] [all] Write and improve JavaDoc (documentation)
 - [x] [all] Update Wiki, i.e. presentation slides (documentation)
-- [ ] [Johannes] Change `.orm` file extension to `.crom_dia`
+- [x] [Johannes] Change `.orm` file extension to `.crom_dia`
 - [x] [Tobias+Johannes] Provide the bank example in the user section of the wiki
 - [ ] [David] Editor testing (Edit policies and public methods)
 - [ ] [David] Finalize input validation
 - [x] [Kay] Realize RelationshipImplication (Optional)
 - [x] Merge project into `master` branch, update versions
-- [ ] generate and push JavaDoc to gh-pages
+- [x] generate and push JavaDoc to gh-pages
 - [x] review existing issues
-- [ ] release "FRaMED v2"
+- [x] release "FRaMED v2"
 
 ## Next Meeting
 Mo. Jan-26 2015, 14:00, INF/2078
