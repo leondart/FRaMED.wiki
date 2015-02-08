@@ -1,23 +1,21 @@
 This page helps to keep everyone up to date according to the development process done during the complex lab _Software Technology/FRaMED_ this winter term 2014/2015. Every meeting protocol should be uploaded here.
 
-# _(Mo. Feb-9 2015 - Final Meeting)_
-## _Assigned Tasks_
-## _Next Meeting_
-_none_
+# _Mo. Feb-9 2015 - Final Meeting_
+
 
 # Mo. Jan-26 2015
 We met the last time to state the current progress of the project and to discuss the final steps to take to finish up the project.
 
 ## Assigned Tasks
 - [x] [Tobias] Generate JavaDoc after final To-Master-Merge
-- [ ] ~~[David] Fix Input Validation~~
-- [ ] ~~[David] Editor testing~~
+- [X] [David] Fix Input Validation (has to be integrated later on)
+- [ ] [David] Editor testing
 - [x] [Tobias] Final Merge and Release when all changes are made
 - [x] [Kay] Close deprecated issues in the issue tracker
 - [x] [Kay] Slightly update the former created presentation slides
 - [x] [Johannes] Change ORM to CROM_DIA extension
 - [x] [Kay] Implement Relationship name label
-- [ ] ~~[David+Johannes+Kay] Notify Tobias once all changes on the project are done and the final merge+release can be performed.~~
+- [ ] [David+Johannes+Kay] Notify Tobias once all changes on the project are done and the final merge+release can be performed.
 
 ## Next Meeting
 Mo. Feb-2 2015, 14:00, INF/2078
