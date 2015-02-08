@@ -4,6 +4,10 @@ This page provides additional information about *FRaMED*'s architecture and its 
 
 [[ img/architecture/framed_structure_detailed.png | align=center]]
 
+The JavaDoc for the current version of *FRaMED* can be found under the following link:
+
+[Documentation - FRaMED v2.0.1](http://leondart.github.io/FRaMED/doc/v2.0.1/apidocs/index.html)
+
 ## Graphical Model
 <img align="left" width="256px" src="img/architecture/framed_model.png"/>
 The graphical model is separated from the semantic model given by *CROM*. This keeps the editor's graphical representation simple and allows for a more flexible handling of changes. The basic technology for the graphical model is EMF.
