@@ -15,7 +15,7 @@ We met the last time to state the current progress of the project and to discuss
 - [x] [Kay] Slightly update the former created presentation slides
 - [x] [Johannes] Change ORM to CROM_DIA extension
 - [x] [Kay] Implement Relationship name label
-- [ ] [David+Johannes+Kay] Notify Tobias once all changes on the project are done and the final merge+release can be performed.
+- [ ] [all] Notify Tobias once all changes on the project are done and the final merge+release can be performed.
 
 ## Next Meeting
 Mo. Feb-9 2015, 14:00, INF/2078
