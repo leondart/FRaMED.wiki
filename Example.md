@@ -9,4 +9,4 @@ Let's go over the shown elements bit-by-bit. **Person**, **Company**, and **Acco
 
 Note that all cardinalities (of relations, role groups, and compartment type child elements) are specified via simple `String`s and have to conform to the well-known UML style notation (e.g. `1..*` or `0..1`). 
 
-You can get the graphical model from our GitHub page: [`ORM/Example/Bank.orm`](https://github.com/leondart/FRaMED/blob/master/ORM/Example/Bank.orm).
+You can get the graphical model from our GitHub page: [`ORM/Example/Bank.crom_dia`](https://github.com/leondart/FRaMED/blob/master/ORM/Example/Bank.crom_dia).
