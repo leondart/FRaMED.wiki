@@ -1,7 +1,11 @@
 This page helps to keep everyone up to date according to the development process done during the complex lab _Software Technology/FRaMED_ this winter term 2014/2015. Every meeting protocol should be uploaded here.
 
 # _Mo. Feb-9 2015 - Final Meeting_
-
+Today, we finished up our project by stating that all due tasks were fulfilled yet. There are only minor changes to make:
+- [ ] Update Wiki images to show FRaMED 2
+- [ ] Correct Wiki link to Bank example (fix file extension)
+- [ ] Perform a final merge and create a release (mail Thomas when it's done)
+- [X] Push committed changes from David
 
 # Mo. Jan-26 2015
 We met the last time to state the current progress of the project and to discuss the final steps to take to finish up the project.
