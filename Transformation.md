@@ -25,6 +25,10 @@ The transformation requires some labels, i.e., `NamedElement`s, to follow specif
   Cardinality := (<integer> | "*") [".." (<integer> | "*")] 
 ```
 
+```
+  RoleGroupName := <name> "[" <Cardinality> "]"
+```
+
 Additional white spaces are ignored. `<name>` and `<type>` both stand for valid Java identifiers. The graphical front-end is responsible for assuring the correct format.
 
 ## Transformation Table
@@ -282,7 +286,7 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
   </tr>
   <tr>
     <td>
-      Transformed to <code>Cyclic</code> intra-relationship contraint. The reference to the relation it constraints is set in the transformation of the relationship itself.
+      Transformed to <code>Cyclic</code>,<code>Total</code>, or <code>Irreflexive</code> intra-relationship contraint, respectively. The reference to the relation it constraints is set in the transformation of the relationship itself.
     </td>
   </tr>
   <tr>
