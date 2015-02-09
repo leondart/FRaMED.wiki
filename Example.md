@@ -9,4 +9,14 @@ Let's go over the shown elements bit-by-bit. **Person**, **Company**, and **Acco
 
 Note that all cardinalities (of relations, role groups, and compartment type child elements) are specified via simple `String`s and have to conform to the well-known UML style notation (e.g. `1..*` or `0..1`). 
 
+Within the editor, some things look a bit different - but of course it does not matter in which angle relations are drawn. Instead of showing sub-models within the enclosing compartment type, the editor will only list the contained roles in the top-level view. 
+
+[[img/example/framed_bank_01.png]]
+
+In order to inspect the child models you need to _step into_ the compartment type (via the right click context menu). The following screenshots show the sub-models of the **Bank** and the **Transaction** compartment type.
+
+[[img/example/framed_bank_02.png]]
+
+[[img/example/framed_bank_03.png]]
+
 You can get the graphical model from our GitHub page: [`ORM/Example/Bank.crom_dia`](https://github.com/leondart/FRaMED/blob/master/ORM/Example/Bank.crom_dia).
