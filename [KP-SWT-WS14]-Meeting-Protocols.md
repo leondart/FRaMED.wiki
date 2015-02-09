@@ -9,7 +9,7 @@ We met the last time to state the current progress of the project and to discuss
 ## Assigned Tasks
 - [x] [Tobias] Generate JavaDoc after final To-Master-Merge
 - [X] [David] Fix Input Validation (has to be integrated later on)
-- [ ] [David] Editor testing
+- [X] [David] Editor testing
 - [x] [Tobias] Final Merge and Release when all changes are made
 - [x] [Kay] Close deprecated issues in the issue tracker
 - [x] [Kay] Slightly update the former created presentation slides
