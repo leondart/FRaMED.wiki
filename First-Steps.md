@@ -4,7 +4,7 @@
 
 Starting the ORM Editor is easy after you have set up the project (using the [[Setup Guide]]): just make a right-click on the `org.framed.orm.model.editor` project in the project manager and select _"Run As" -> "Eclipse Application"_ in the context menu. A new Eclipse instance will be opened with the ORM Editor.
 
-![](https://github.com/leondart/FRaMED/wiki/img/StartORMEditor.png)
+[[img/StartORMEditor.png]]
 
 ## Creating A New Role Model
 
@@ -15,8 +15,8 @@ Starting the ORM Editor is easy after you have set up the project (using the [[S
  4. Type in a project name and finish the wizard. A new project should appear in your project manager.
 2. Create the Role Model
  1. Right click on the new created project in the project manager
- 2. "New" -> "Other..." -> "Example EMF Model Creation Wizards" -> "Orm Model" -> Next
-![](https://github.com/leondart/FRaMED/wiki/img/CreateORM.png)
+ 2. "New" -> "Other..." -> "Graphical CROM" -> "Graphical CROM Model" -> Next
+    [[img/CreateCROMDia.png]]
  3. Choose a filename and click on Finish
 
 Now the editor will be opened and you can start creating your role model.
