@@ -1,4 +1,8 @@
-[[HOME]] > [[DEVELOPERS]] > [[STEP BY STEP INSTALLATION]]
+[[HOME]] > [[USERS]] > [[STEP BY STEP INSTALLATION]]
+
+Here, each step of the installation process is presented.
+
+## Installation
 
 1. Download, install, and start "Eclipse Modeling Tools" (version Luna) [\[here\]](http://www.eclipse.org/downloads/packages/eclipse-modeling-tools/lunasr2).
 2. Select "File" -> "Import" to open the import wizard, select "Projects from Git" and hit "Next>".
