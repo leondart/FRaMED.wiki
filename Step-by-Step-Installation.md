@@ -1,3 +1,5 @@
+[[HOME]] > [[DEVELOPERS]] > [[Step by Step Installation]]
+
 1. Download, install, and start "Eclipse Modeling Tools" (version Luna).
 2. Select "File" -> "Import" to open the import wizard, select "Projects from Git" and hit "Next>".
 3. Enter **https://github.com/leondart/FRaMED.git** into the URI field and hit "Next>"
