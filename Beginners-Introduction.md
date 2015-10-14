@@ -2,8 +2,8 @@
 
 This section is intended as a guideline and starting point for novice *FRaMED* developers and contributors. Here you will find useful information about *FRaMED*'s architecture and the underlying technologies and frameworks.
 
-## Setup Guide
-The [[Setup Guide|setup_guide]] describes which Eclipse plug-ins are required and where you can get them.
+## Installation
+The [[Step-by-Step installation|setup_guide]] describes how to install *FRaMED* in the first place.
 
 ## Structure of *FRaMED*
 The architectural structure of *FRaMED* is based on the Eclipse Plug-in structure and (loosely) on the Model-View-Controller (MVC) pattern. The graphical representation of underlying EMF models is implemented using the GEF framework. 
