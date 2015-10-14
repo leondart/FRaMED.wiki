@@ -1,4 +1,4 @@
-[[HOME]] > [[DEVELOPERS]] > [[Step by Step Installation]]
+[[HOME]] > [[DEVELOPERS]] > [[STEP BY STEP INSTALLATION]]
 
 1. Download, install, and start "Eclipse Modeling Tools" (version Luna).
 2. Select "File" -> "Import" to open the import wizard, select "Projects from Git" and hit "Next>".
