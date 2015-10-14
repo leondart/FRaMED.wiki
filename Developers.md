@@ -7,7 +7,8 @@ This section provides detailed information about the *FRaMED* editor, its struct
 The [[Beginners Introduction]] page contains useful links for understanding *FRaMED*'s architecture. Under [[Architecture]], a more detailed explanation of *FRaMED*'s components can be found.
 
 ## Setup Guide
-Setting up the Eclipse IDE for the development of *FRaMED* is quite easy, although there are some points you have to take care of. Our [[Setup Guide|setup_guide]] will help you to get everything right.
+Setting up the Eclipse IDE for the development of *FRaMED* is quite easy, although there are some points you have to take care of. Our [[Setup Guide|setup_guide]] will help experienced developers,
+whereas the [[Step by Step Installation]] will help novice programmers to get everything right.
 
 ## Release
 A release of a new version consists of several steps you'll need to take.
