@@ -2,6 +2,7 @@
 *[[developers|For Developers]]
 **[[Beginners Introduction]]
 **[[Setup Guide]]
+**[[Step-by-Step Installation]]
 **[[Architecture]]
 **[[Transformation]]
 **[[Packages]]
