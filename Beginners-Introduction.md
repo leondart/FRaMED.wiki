@@ -1,4 +1,4 @@
-[[HOME]] > [[DEVELOPERS]] > [[BEGINNERS INTRODUCTION]]
+[[HOME]] > [[USERS]] > [[BEGINNERS INTRODUCTION]]
 
 This section is intended as a guideline and starting point for novice *FRaMED* developers and contributors. Here you will find useful information about *FRaMED*'s architecture and the underlying technologies and frameworks.
 
