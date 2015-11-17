@@ -1,5 +1,34 @@
 This page helps to keep everyone up to date according to the development process done during the complex lab _Software Technology/FRaMED_ this winter term 2014/2015. Every meeting protocol should be uploaded here.
 
+
+# Wed. Nov-11 2015
+After first steps we are starting to get into FRaMED. For that we are getting specific tasks.
+
+## Assigned Tasks
+- [] Investigate ConstraintDialog Bugs
+- [] Update Wiki and Meetings Protocols
+- [] Change Type.getConstraints to Type.getRelationshipConstraints
+- [] Add RelationshipExclusion to FRaMED
+- [] Add tests for the transformation of Reflexive, Acyclic and
+RelationshipExclusion in "transformation.test"
+- [] Study /org.framed.orm.ui/src/org/framed/orm/ui/editPolicy
+- [] move implemented method getConstraints() in class Type
+
+## Next Meeting
+Fri. Nov-20 2015, 14:00, INF/2094
+
+# Wed. Oct-21 2015 - First Meeting
+In this first meeting we met each other to talk in general about the project. We came up with several introductory tasks.
+
+## Assigned Tasks
+- [X] incorporation of FRaMED, GEF etc.
+- [X] add constraints (Acyclic, Reflexive) to graphical model
+- [X] implement handling of added constraints in editor
+- [X] extend transformations with added constraints
+
+## Next Meeting
+Wed. Nov-11 2015, 14:00, INF/2094
+
 # _Mo. Feb-9 2015 - Final Meeting_
 Today, we finished up our project by stating that all due tasks were fulfilled yet. There are only minor changes to make:
 - [ ] Update Wiki images to show FRaMED 2
