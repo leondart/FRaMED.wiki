@@ -281,12 +281,12 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
       [[img/transformation/relationship_constraints.png]]
     </td>
     <td>
-      A <code>Relation</code> with one of three types: <code>TOTAL</code>, <code>CYCLIC</code>, or <code>IRREFLEXIVE</code>.  
+      A <code>Relation</code> with one of five types: <code>TOTAL</code>, <code>CYCLIC</code>, <code>ACYCLIC</code>, <code>REFLEXIVE</code> or <code>IRREFLEXIVE</code>.  
     </td>
   </tr>
   <tr>
     <td>
-      Transformed to <code>Cyclic</code>,<code>Total</code>, or <code>Irreflexive</code> intra-relationship contraint, respectively. The reference to the relation it constraints is set in the transformation of the relationship itself.
+      Transformed to <code>Total</code>, <code>Cyclic</code>, <code>Acyclic</code>, <code>Reflexive</code> or <code>Irreflexive</code> intra-relationship contraint, respectively. The reference to the relation it constraints is set in the transformation of the relationship itself.
     </td>
   </tr>
   <tr>
