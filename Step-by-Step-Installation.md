@@ -15,5 +15,5 @@ Here, each step of the installation process is presented.
 7. Open the Update Manage "Help" -> "Eclipse Marketplace"
     * Install the "Epsilon" Tool (Version 1.2)
     * Install the "SWTBot"
-8. Afterwards run *FRaMED* by right-clicking on the **org.framed.orm.model.editor** project and select *"Run As" -> "Eclipse Application"* in the context menu.
+8. Afterwards run *FRaMED* by right-clicking on the **org.framed.orm.model.ui** project and select *"Run As" -> "Eclipse Application"* in the context menu.
 9. Continue with [[First Steps]]
