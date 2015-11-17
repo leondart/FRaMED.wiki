@@ -5,14 +5,14 @@ This page helps to keep everyone up to date according to the development process
 After first steps we are starting to get into FRaMED. For that we are getting specific tasks.
 
 ## Assigned Tasks
-- [] Investigate ConstraintDialog Bugs
-- [] Update Wiki and Meetings Protocols
-- [] Change Type.getConstraints to Type.getRelationshipConstraints
-- [] Add RelationshipExclusion to FRaMED
-- [] Add tests for the transformation of Reflexive, Acyclic and
+- [ ] Investigate ConstraintDialog Bugs
+- [ ] Update Wiki and Meetings Protocols
+- [ ] Change Type.getConstraints to Type.getRelationshipConstraints
+- [ ] Add RelationshipExclusion to FRaMED
+- [ ] Add tests for the transformation of Reflexive, Acyclic and
 RelationshipExclusion in "transformation.test"
-- [] Study /org.framed.orm.ui/src/org/framed/orm/ui/editPolicy
-- [] move implemented method getConstraints() in class Type
+- [ ] Study /org.framed.orm.ui/src/org/framed/orm/ui/editPolicy
+- [ ] move implemented method getConstraints() in class Type
 
 ## Next Meeting
 Fri. Nov-20 2015, 14:00, INF/2094
