@@ -6,7 +6,7 @@ After first steps we are starting to get into FRaMED. For that we are getting sp
 
 ## Assigned Tasks
 - [ ] Investigate ConstraintDialog Bugs
-- [ ] Update Wiki and Meetings Protocols
+- [X] Update Wiki and Meetings Protocols
 - [ ] Change Type.getConstraints to Type.getRelationshipConstraints
 - [ ] Add RelationshipExclusion to FRaMED
 - [ ] Add tests for the transformation of Reflexive, Acyclic and
