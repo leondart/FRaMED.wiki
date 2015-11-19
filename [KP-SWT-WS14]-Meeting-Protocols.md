@@ -11,7 +11,7 @@ After first steps we are starting to get into FRaMED. For that we are getting sp
 - [X] Add RelationshipExclusion to FRaMED
 - [X] Add tests for the transformation of Reflexive, Acyclic and
 RelationshipExclusion in "transformation.test"
-- [ ] Study /org.framed.orm.ui/src/org/framed/orm/ui/editPolicy
+- [X] Study /org.framed.orm.ui/src/org/framed/orm/ui/editPolicy
 
 
 ## Next Meeting
