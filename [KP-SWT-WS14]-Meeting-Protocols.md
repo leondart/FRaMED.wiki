@@ -1,5 +1,16 @@
 This page helps to keep everyone up to date according to the development process done during the complex lab _Software Technology/FRaMED_ this winter term 2014/2015. Every meeting protocol should be uploaded here.
 
+# Fr. Dec-10 2015
+After taking a break last week, we finally managed to start working on FRaMed.
+
+## Assigned Tasks
+- [X] Update Wiki and Meetings Protocols
+- [X] Move getRelationshipConstraints to Util
+- [X] Change order of connections in ORMGraphicalEditorPalette
+- [X] Add new icons for connections
+- [X] Add rest of RelationshipExclusion Implementation
+- [ ] Study GEF Notation
+
 
 # Wed. Nov-11 2015
 After first steps we are starting to get into FRaMED. For that we are getting specific tasks.
