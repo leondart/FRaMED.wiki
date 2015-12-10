@@ -302,6 +302,19 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
       Transformed to <code>RelationshipImplication</code> inter-relationship constraint. The relationship references <code>first</code> and <code>second</code> are set to source and target, respectively.
     </td>
   </tr>
+<tr>
+    <td align="center" rowspan="2">
+      [[img/transformation/relationship_implication.png]]
+    </td>
+    <td>
+      A <code>Relation</code> of type <code>RELATIONSHIP_EXCLUSION</code>. The implication has a source and target relationship.
+    </td>
+  </tr>
+  <tr>
+    <td>
+      Transformed to <code>RelationshipExclusion</code> inter-relationship constraint. The relationship references <code>first</code> and <code>second</code> are set to source and target, respectively.
+    </td>
+  </tr>
 </table>
 
 
