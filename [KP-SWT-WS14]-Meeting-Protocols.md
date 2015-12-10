@@ -9,7 +9,9 @@ After taking a break last week, we finally managed to start working on FRaMed.
 - [X] Change order of connections in ORMGraphicalEditorPalette
 - [X] Add new icons for connections
 - [X] Add rest of RelationshipExclusion Implementation
+- [X] Add RelationshipExclusion to Wiki (NEED TO UPDATE IMAGE!!!)
 - [ ] Study GEF Notation
+- [ ] Rework EditPolicy for dynamical usage
 
 
 # Wed. Nov-11 2015
