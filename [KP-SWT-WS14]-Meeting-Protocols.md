@@ -1,7 +1,6 @@
 This page helps to keep everyone up to date according to the development process done during the complex lab _Software Technology/FRaMED_ this winter term 2014/2015. Every meeting protocol should be uploaded here.
 
-# Fr. Dec-10 2015
-After taking a break last week, we finally managed to start working on FRaMed.
+# Fr. Nov-20 2015
 
 ## Assigned Tasks
 - [X] Update Wiki and Meetings Protocols
@@ -13,6 +12,8 @@ After taking a break last week, we finally managed to start working on FRaMed.
 - [ ] Study GEF Notation
 - [ ] Rework EditPolicy for dynamical usage
 
+## Next Meeting
+Fr. Dec-11 2015, 12:30, INF/2078
 
 # Wed. Nov-11 2015
 After first steps we are starting to get into FRaMED. For that we are getting specific tasks.
