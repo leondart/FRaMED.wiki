@@ -4,7 +4,7 @@ This page helps to keep everyone up to date according to the development process
 
 ## Assigned Tasks
 - [X] Update Wiki and Meetings Protocols
-- [ ] Study GEF Notation
+- [X] Study GEF Notation
 - [ ] Investigate EditPolicies for dynamic usage
 - [ ] Check where and when patterns (Editor.ORMDDirectEditManager) are used and how to rework
 
