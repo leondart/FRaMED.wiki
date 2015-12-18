@@ -5,8 +5,8 @@ This page helps to keep everyone up to date according to the development process
 ## Assigned Tasks
 - [X] Update Wiki and Meetings Protocols
 - [X] Study GEF Notation
-- [ ] Investigate EditPolicies for dynamic usage
-- [ ] Check where and when patterns (Editor.ORMDDirectEditManager) are used and how to rework
+- [X] Investigate EditPolicies for dynamic usage
+- [X] Check where and when patterns (Editor.ORMDDirectEditManager) are used and how to rework
 
 ## Next Meeting
 Fr. Dec-18 2015, 10:00, INF/2078
