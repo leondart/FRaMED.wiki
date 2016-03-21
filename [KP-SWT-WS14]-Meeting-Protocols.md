@@ -1,5 +1,25 @@
 This page helps to keep everyone up to date according to the development process done during the complex lab _Software Technology/FRaMED_ this winter term 2014/2015. Every meeting protocol should be uploaded here.
 
+# Tue. Mar-22 2016
+
+## Assigned Tasks
+- [X] Add constraint label to relationships
+- [X] Create multiple line for relationship description
+- [X] Add drag and drop for constraints
+- [X] Add drag and drop for figures
+- [ ] Create rule for adding multiple relations
+- [ ] Standalone release
+
+## Next Meeting
+-
+
+# Fr. Mar-10 2016
+
+After a break, we met each other to discuss our further approach.
+
+## Next Meeting
+Mo. Mar-22 2016, 10:00, INF/2078
+
 # Fr. Dec-11 2015
 
 ## Assigned Tasks
