@@ -1,17 +1,39 @@
 This page helps to keep everyone up to date according to the development process done during the complex lab _Software Technology/FRaMED_ this winter term 2014/2015. Every meeting protocol should be uploaded here.
 
-# Tue. Mar-22 2016
+# Tue. Apr-12 2016
+## Assigned Tasks
+- [ ] Manual transformation test
+- [ ] Create testcases for multiple relationships
+- [ ] Create testcases of multiple relationships with constraints
+- [ ] Adapt palette: Adding constraints by selection in palette
+
+## Next Meeting
+-
+
+# Tue. Apr-05 2016
 
 ## Assigned Tasks
 - [X] Add constraint label to relationships
+- [X] Adapt create constraint dialog for relationships connection (multiple polyline)
+- [X] Solve mupltiple polyline bug
+- [X] Adapt relationship/constraint handling for creating/deleting
+- [X] Disable drawing additional constraint connection line
+- [X] Enable multiple relationships between same compartments
+
+## Next Meeting
+Tue. Apr-12 2016, 09:30, INF/2078
+
+# Tue. Mar-22 2016
+## Assigned Tasks
+- [ ] Add constraint label to relationships
 - [X] Create multiple line for relationship description
-- [X] Add drag and drop for constraints
+- [ ] Add drag and drop for constraints
 - [X] Add drag and drop for figures
 - [ ] Create rule for adding multiple relations
 - [ ] Standalone release
 
 ## Next Meeting
--
+Tue. Apr-05 2016, 10:00, INF/2078
 
 # Fr. Mar-10 2016
 
