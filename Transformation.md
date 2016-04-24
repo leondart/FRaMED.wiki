@@ -327,3 +327,6 @@ To ensure variety in all of our tests without setting up separate models by hand
 - crom model (the expected one which is used for comparing purposes)
 
 So we just need to create a new file by using the default EMF-Editor implementation or FRaMED itself (for the framed model) to provide new tests.
+
+## Test generator
+For cover all possibilities for (n)-relationships and therefor the combinations of all constraints per relationship, we create a test generator. It is written in python and needs to be called through cmd/terminal. Its output is a new folder with all possible testcases.
