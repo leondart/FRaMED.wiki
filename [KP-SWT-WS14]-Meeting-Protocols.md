@@ -2,7 +2,7 @@ This page helps to keep everyone up to date according to the development process
 
 # Tue. Apr-19 2016
 ## Assigned Tasks
-- [X] GitHub update (Meeting protocol, Doku, push to developer branch)
+- [X] GitHub update (Meeting protocol, Doku, push to developer branch, Transformations)
 - [X] Create TestcaseGenerator (Generate testcases for Relationships and RelationshipConstraints)
 - [X] Add comments to past implemented code
 - [X] Adapt palette: Adding constraints by selection in palette
