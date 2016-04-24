@@ -1,14 +1,24 @@
 This page helps to keep everyone up to date according to the development process done during the complex lab _Software Technology/FRaMED_ this winter term 2014/2015. Every meeting protocol should be uploaded here.
 
+# Tue. Apr-19 2016
+## Assigned Tasks
+- [X] GitHub update (Meeting protocol, Doku, push to developer branch)
+- [X] Create TestcaseGenerator - Generate testcases for Relationships and RelationshipConstraints
+- [X] Add comments to past implemented code
+- [X] Adapt palette: Adding constraints by selection in palette
+
+## Next Meeting
+Tue. Apr-26 2016, 09:30, INF/2078
+
 # Tue. Apr-12 2016
 ## Assigned Tasks
-- [ ] Manual transformation test
-- [ ] Create testcases for multiple relationships
-- [ ] Create testcases of multiple relationships with constraints
+- [X] Manual transformation test
+- [X] Create testcases for multiple relationships
+- [X] Create testcases of multiple relationships with constraints
 - [ ] Adapt palette: Adding constraints by selection in palette
 
 ## Next Meeting
--
+Tue. Apr-19 2016, 09:30, INF/2078
 
 # Tue. Apr-05 2016
 
@@ -62,7 +72,7 @@ Fr. Dec-18 2015, 10:00, INF/2078
 - [X] Add new icons for connections
 - [X] Add rest of RelationshipExclusion Implementation
 - [X] Add RelationshipExclusion to Wiki (NEED TO UPDATE IMAGE!!!)
-- [ ] Study GEF Notation
+- [X] Study GEF Notation
 - [ ] Rework EditPolicy for dynamical usage
 
 ## Next Meeting
