@@ -1,5 +1,27 @@
 This page helps to keep everyone up to date according to the development process done during the complex lab _Software Technology/FRaMED_ this winter term 2014/2015. Every meeting protocol should be uploaded here.
 
+# Tue. Apr-26 2016
+
+##Assigned Tasks
+
+### Duc
+* Fix RelationshipConstraint Bug
+* Test the Editor, e.g. RelationshipConstraints
+* Gray out RelationshipConstraints, if no Relationship is selected (Optional)
+
+### Marc
+* Fix icons
+* [Fix file save](https://github.com/leondart/FRaMED/issues/79)
+* Install [RoSI_CROM](https://github.com/Eden-06/RoSI_CROM)
+* Inspect [Feature Model](model.xml) and [Feature Mapping](DeltaEcore.mapping)
+* Identify the features used in the mapping
+* Create your own feature model only including the above features
+* Think about how a configuration (*.config) can be stored within FRaMED
+
+## Next Meeting
+
+* Mon. May-2 2016, 9:00, APB/2094
+
 # Tue. Apr-19 2016
 ## Assigned Tasks
 - [X] GitHub update (Meeting protocol, Doku, push to developer branch, Transformations)
