@@ -4,7 +4,7 @@ This page helps to keep everyone up to date according to the development process
 
 ##Assigned Tasks
 
-### Duc
+### Dung
 - [ ] Fix RelationshipConstraint Bug
 - [ ] Test the Editor, e.g. RelationshipConstraints
 - [ ] Gray out RelationshipConstraints, if no Relationship is selected (Optional)
