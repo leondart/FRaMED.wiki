@@ -8,7 +8,7 @@ This page helps to keep everyone up to date according to the development process
 - [X] Fix RelationshipConstraint Bug
 - [X] Test the Editor, e.g. RelationshipConstraints
 - [X] Create/delete constraint onClick palette entry
-- [-] Gray out RelationshipConstraints, if no Relationship is selected (Optional)
+- [ ] Gray out RelationshipConstraints, if no Relationship is selected (Optional)
 
 ### Marc
 - [ ] Fix icons
