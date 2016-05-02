@@ -16,7 +16,7 @@ This page helps to keep everyone up to date according to the development process
 - [X] Install [RoSI_CROM](https://github.com/Eden-06/RoSI_CROM)
 - [X] Inspect [Feature Model](model.xml) and [Feature Mapping](DeltaEcore.mapping)
 - [X] Identify the features used in the mapping
-- [X] Create your own feature model only including the above features
+- [ ] Create your own feature model only including the above features
 - [ ] Think about how a configuration (*.config) can be stored within FRaMED
 
 ## Next Meeting
