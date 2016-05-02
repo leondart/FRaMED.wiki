@@ -11,12 +11,12 @@ This page helps to keep everyone up to date according to the development process
 - [ ] Gray out RelationshipConstraints, if no Relationship is selected (Optional)
 
 ### Marc
-- [ ] Fix icons
-- [ ] [Fix file save](https://github.com/leondart/FRaMED/issues/79)
-- [ ] Install [RoSI_CROM](https://github.com/Eden-06/RoSI_CROM)
-- [ ] Inspect [Feature Model](model.xml) and [Feature Mapping](DeltaEcore.mapping)
-- [ ] Identify the features used in the mapping
-- [ ] Create your own feature model only including the above features
+- [X] Fix icons
+- [X] [Fix file save](https://github.com/leondart/FRaMED/issues/79)
+- [X] Install [RoSI_CROM](https://github.com/Eden-06/RoSI_CROM)
+- [X] Inspect [Feature Model](model.xml) and [Feature Mapping](DeltaEcore.mapping)
+- [X] Identify the features used in the mapping
+- [X] Create your own feature model only including the above features
 - [ ] Think about how a configuration (*.config) can be stored within FRaMED
 
 ## Next Meeting
