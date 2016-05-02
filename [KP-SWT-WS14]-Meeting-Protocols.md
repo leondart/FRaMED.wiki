@@ -7,8 +7,8 @@ This page helps to keep everyone up to date according to the development process
 ### Duc
 
 * [ ] Create issues for each unimplemented Feature
-** Gray out RelationshipConstraints, if no Relationship is selected (Improvement)
-** It is possible to create unjustifiable constraints (e.g., reflexive and irreflexive) (Bug)
+    * Gray out RelationshipConstraints, if no Relationship is selected (Improvement)
+    * It is possible to create unjustifiable constraints (e.g., reflexive and irreflexive) (Bug)
 * [ ] Make release v2.0.3 ([hints](https://github.com/leondart/FRaMED/wiki/Developers#release))
 * [ ] Check release on a clean Eclipse instance
 
@@ -19,6 +19,10 @@ This page helps to keep everyone up to date according to the development process
 * [ ] Export to Eclipse-Product
 * [ ] Create your own feature model only including the above features
 * [ ] Think about how a configuration (*.config) can be stored within FRaMED
+
+## Next Meeting
+
+* Mon. May-19 2016, 9:30, APB/2094
 
 # Tue. Apr-26 2016
 
