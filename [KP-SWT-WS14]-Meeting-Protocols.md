@@ -1,5 +1,25 @@
 This page helps to keep everyone up to date according to the development process done during the complex lab _Software Technology/FRaMED_ this winter term 2014/2015. Every meeting protocol should be uploaded here.
 
+# Mon. May-02 2016
+
+##Assigned Tasks
+
+### Duc
+
+* [ ] Create issues for each unimplemented Feature
+** Gray out RelationshipConstraints, if no Relationship is selected (Improvement)
+** It is possible to create unjustifiable constraints (e.g., reflexive and irreflexive) (Bug)
+* [ ] Make release v2.0.3 ([hints](https://github.com/leondart/FRaMED/wiki/Developers#release))
+* [ ] Check release on a clean Eclipse instance
+
+### Marc
+
+* [ ] Check javadoc completeness
+* [ ] Generate corresponding javadoc for the version (v2.0.3) in gh-pages
+* [ ] Export to Eclipse-Product
+* [ ] Create your own feature model only including the above features
+* [ ] Think about how a configuration (*.config) can be stored within FRaMED
+
 # Tue. Apr-26 2016
 
 ##Assigned Tasks
@@ -8,7 +28,7 @@ This page helps to keep everyone up to date according to the development process
 - [X] Fix RelationshipConstraint Bug
 - [X] Test the Editor, e.g. RelationshipConstraints
 - [X] Create/delete constraint onClick palette entry
-- [ ] Gray out RelationshipConstraints, if no Relationship is selected (Optional)
+
 
 ### Marc
 - [X] Fix icons
