@@ -1,5 +1,17 @@
 This page helps to keep everyone up to date according to the development process done during the complex lab _Software Technology/FRaMED_. Every meeting protocol should be uploaded here.
 
+# Fr. May-05 2016
+
+##Assigned Tasks
+
+### Marc
+
+* [ ] Export to Eclipse-Product
+* [ ] Create new plugin-Project for feature model
+* [ ] Think about how a configuration (*.config) can be stored within FRaMED
+    * Make a list of pros and cons
+
+
 # Mon. May-02 2016
 
 ##Assigned Tasks
@@ -14,11 +26,9 @@ This page helps to keep everyone up to date according to the development process
 
 ### Marc
 
-* [ ] Check javadoc completeness
-* [ ] Generate corresponding javadoc for the version (v2.0.3) in gh-pages
-* [ ] Export to Eclipse-Product
-* [ ] Create your own feature model only including the above features
-* [ ] Think about how a configuration (*.config) can be stored within FRaMED
+* [X] Check javadoc completeness
+* [X] Generate corresponding javadoc for the version (v2.0.3) in gh-pages
+* [X] Create your own feature model only including the above features
 
 ## Next Meeting
 
