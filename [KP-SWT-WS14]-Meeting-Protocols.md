@@ -4,9 +4,12 @@ This page helps to keep everyone up to date according to the development process
 
 ##Assigned Tasks
 
-### Marc
+### Dung
 
 * [ ] Export to Eclipse-Product
+
+### Marc
+
 * [ ] Create new plugin-Project for feature model
 * [ ] Think about how a configuration (*.config) can be stored within FRaMED
     * Make a list of pros and cons
