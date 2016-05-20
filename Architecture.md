@@ -6,7 +6,7 @@ This page provides additional information about *FRaMED*'s architecture and its 
 
 The JavaDoc for the current version of *FRaMED* can be found under the following link:
 
-[Documentation - FRaMED v2.0.2](http://leondart.github.io/FRaMED/doc/v2.0.2/apidocs/index.html)
+[Documentation - FRaMED v2.0.3](http://leondart.github.io/FRaMED/doc/v2.0.3/apidocs/index.html)
 
 ## Graphical Model
 <img align="left" width="256px" src="img/architecture/framed_model.png"/>
