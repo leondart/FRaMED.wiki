@@ -1,5 +1,16 @@
 This page helps to keep everyone up to date according to the development process done during the complex lab _Software Technology/FRaMED_. Every meeting protocol should be uploaded here.
 
+# Fr. May-20 2016
+
+### Marc
+
+* [ ] Create prototype feature-selection page
+* [ ] Find out how to create singleton elements in delta file
+* [ ] Play around!
+
+Next meeting: 31.05.16 10:00 am
+
+##Assigned Tasks
 # Fr. May-05 2016
 
 ##Assigned Tasks
