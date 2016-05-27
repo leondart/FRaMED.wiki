@@ -2,6 +2,7 @@ This page helps to keep everyone up to date according to the development process
 
 # Fr. May-20 2016
 
+##Assigned Tasks
 ### Marc
 
 * [ ] Create prototype feature-selection page
@@ -10,7 +11,6 @@ This page helps to keep everyone up to date according to the development process
 
 Next meeting: 31.05.16 10:00 am
 
-##Assigned Tasks
 # Fr. May-05 2016
 
 ##Assigned Tasks
