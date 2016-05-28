@@ -8,6 +8,7 @@ This page helps to keep everyone up to date according to the development process
 * [ ] Create prototype feature-selection page
 * [ ] Find out how to create singleton elements in delta file
 * [ ] Create new plugin-Project for feature model
+* [ ] Read-only page for crom and crom_dia
 * [ ] Play around!
 
 Next meeting: 31.05.16 10:00 am
