@@ -6,12 +6,13 @@ This page helps to keep everyone up to date according to the development process
 ### Marc
 
 * [ ] Create prototype feature-selection page
-* [ ] Find out how to create singleton elements in delta file
+* [ ] Try to integrate FeatureIDE functionality into FRaMED
+* [ ] Find out how to create singleton elements in ecore file
 * [ ] Create new plugin-Project for feature model
 * [ ] Read-only page for crom and crom_dia
 * [ ] Play around!
 
-Next meeting: 31.05.16 10:00 am
+Next meeting: 07.06.16 10:00 am
 
 # Fr. May-05 2016
 
