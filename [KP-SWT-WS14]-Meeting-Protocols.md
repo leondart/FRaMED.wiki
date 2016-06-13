@@ -1,5 +1,18 @@
 This page helps to keep everyone up to date according to the development process done during the complex lab _Software Technology/FRaMED_. Every meeting protocol should be uploaded here.
 
+# Fr. June-07 2016
+
+##Assigned Tasks
+### Marc
+
+* [x] Create prototype feature-selection page
+* [x] Try to integrate FeatureIDE functionality into FRaMED
+* [ ] Find out how to create singleton elements in ecore file
+* [ ] Read-only page for crom and crom_dia
+
+Next meeting: 14.06.16 10:00 am
+
+
 # Fr. May-20 2016
 
 ##Assigned Tasks
@@ -8,9 +21,9 @@ This page helps to keep everyone up to date according to the development process
 * [ ] Create prototype feature-selection page
 * [ ] Try to integrate FeatureIDE functionality into FRaMED
 * [ ] Find out how to create singleton elements in ecore file
-* [ ] Create new plugin-Project for feature model
+* [x] Create new plugin-Project for feature model
 * [ ] Read-only page for crom and crom_dia
-* [ ] Play around!
+* [x] Play around!
 
 Next meeting: 07.06.16 10:00 am
 
