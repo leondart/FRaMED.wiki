@@ -22,8 +22,9 @@ Next meeting: 28.06.16 10:00 am
 
 * [x] Create prototype feature-selection page
 * [x] Try to integrate FeatureIDE functionality into FRaMED
-~~* [ ] Find out how to create singleton elements in ecore file~~
 * [ ] Read-only page for crom and crom_dia
+
+* [ ] ~~Find out how to create singleton elements in ecore file~~
 
 Next meeting: 14.06.16 10:00 am
 
