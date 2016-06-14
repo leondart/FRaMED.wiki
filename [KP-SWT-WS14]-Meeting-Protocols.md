@@ -1,5 +1,20 @@
 This page helps to keep everyone up to date according to the development process done during the complex lab _Software Technology/FRaMED_. Every meeting protocol should be uploaded here.
 
+# Fr. June-14 2016
+
+##Assigned Tasks
+### Marc
+
+* [ ] Introduce a label showing the current status (valid/invalid) of the configuration
+* [ ] Implement Load&Store functionality for the crom_dia file with embedded feature list
+* [ ] Find out if there are exclusion-constraints in the feature model
+* [ ] Refactor
+* [ ] Ask FeatureIDE Dev on how to integrated the FeatureIDE Update site into Travis/Maven
+* [ ] Adjust Feature attributes in the Ecore file  (selected/automated)
+* [ ] Read-only page for crom and crom_dia
+
+Next meeting: 28.06.16 10:00 am
+
 # Fr. June-07 2016
 
 ##Assigned Tasks
@@ -7,7 +22,7 @@ This page helps to keep everyone up to date according to the development process
 
 * [x] Create prototype feature-selection page
 * [x] Try to integrate FeatureIDE functionality into FRaMED
-* [ ] Find out how to create singleton elements in ecore file
+* ~~[ ] Find out how to create singleton elements in ecore file~~
 * [ ] Read-only page for crom and crom_dia
 
 Next meeting: 14.06.16 10:00 am
