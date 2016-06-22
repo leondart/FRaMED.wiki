@@ -15,7 +15,7 @@ Starting the ORM Editor is easy after you have set up the project (using the [[S
  4. Type in a project name and finish the wizard. A new project should appear in your project manager.
 2. Create the Role Model
  1. Right click on the new created project in the project manager
- 2. "New" -> "Other..." -> "Graphical CROM" -> "Graphical CROM Model" -> Next
+ 2. "New" -> "Other..." -> "Role Modeling" -> "CROM Role Model" -> Next
     [[img/CreateCROMDia.png]]
  3. Choose a filename and click on Finish
 
