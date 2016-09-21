@@ -4,6 +4,7 @@
 **[[Architecture]]
 **[[Transformation]]
 **[[Packages]]
+**[[Feature Expression to Palette Entry Mapping]]
 **[[[KP FRaMED] Meeting Protocols|Team Meeting Protocols]]
 *[[users|For Users]]
 **[[Beginners Introduction]]
