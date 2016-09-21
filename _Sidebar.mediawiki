@@ -4,7 +4,7 @@
 **[[Architecture]]
 **[[Transformation]]
 **[[Packages]]
-**[[[KP SWT WS14] Meeting Protocols|Team Meeting Protocols]]
+**[[[KP FRaMED] Meeting Protocols|Team Meeting Protocols]]
 *[[users|For Users]]
 **[[Beginners Introduction]]
 **[[Installation via Updatesite]]
