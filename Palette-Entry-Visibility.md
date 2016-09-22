@@ -34,29 +34,29 @@ To be read as: Palette Entry X is visible if Feature Expression Y can be evaluat
 Each row contains the name of a Palette Entry, while columns contain Feature Expressions.  
 To be read as: Palette Entry X is visible if Feature Expression Y can be evaluated to true.
 
-|Palette Entry (Step-IN)| Always | Never | `Group_Constraints` | `Role_Implication` | `Inter_Relationship_Constraints` |`Role_Equivalence` | `Role_Prohibition` | `Relationships` | `Intra_Relationship_Constraints` | ~~`Contains_Compartments`~~ | `(Role_Behavior OR Compartment_Behavior)` | `(Role_Properties OR Compartment_Properties)` |`(Role_Inheritance OR (Compartment_Inheritance`~~`AND Contains_Compartments)`~~`)` |
-|:---------------------:|:------:|:-----:|:-------------------:|:------------------:|:--------------------------------:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+|Palette Entry (Step-IN)| Always | Never | `Group_Constraints`              | `Role_Implication` | `Inter_Relationship_Constraints` |`Role_Equivalence` | `Role_Prohibition` | `Relationships` | `Intra_Relationship_Constraints` | ~~`Contains_Compartments`~~ | `(Role_Behavior OR Compartment_Behavior)` | `(Role_Properties OR Compartment_Properties)` |`(Role_Inheritance OR (Compartment_Inheritance`~~`AND Contains_Compartments)`~~`)` |
+|:---------------------:|:------:|:-----:|:-------------------:|
 | Role Type             | **X**  |       |
-| Role Group            |        |       |        **X**        |
-| Role Implication      |        |       |                     |       **X**        |
-|Relationship Implication|       |       |                     |                    |               **X**              |
-| Relationship Exclusion|        |       |                     |                    |               **X**              |
-| Role Equivalence      |        |       |                     |                    |                                  |**X**          |
-| Role Prohibition      |        |       |                     |                    |                                  |                  |       **X**        |
-| Relationship          |        |       |                     |                    |                                  |          |                    |       **X**     |
-| Reflexive             |        |       |                     |                    |                                  |                   |                    |                 |             **X**             |
-| Irreflexive           |        |       |                     |                    |                                  |                   |                    |                 |             **X**             |
-| Total                 |        |       |                     |                    |                                  |                   |                    |                 |             **X**             |
-| Cyclic                |        |       |                     |                    |                                  |                   |                    |                 |             **X**             |
-| Acyclic               |        |       |                     |                    |                                  |                   |                    |                 |             **X**             |
-| Compartment           |        |  (X)  |                     |                    |                                  |                   |                    |                 |                               |             Not Available Yet              |
-| Natural Type          |        | **X** |
-| Data Type             |        | **X** | 
-| Group                 |        | **X** |
-| Fulfillment           |        | **X** |
-| Operation             |        |       |                     |                    |                                  |                   |                    |                 |                              |                             |         **X**         |
-| Attribute             |        |       |                     |                    |                                  |                   |                    |                 |                              |                             |                      |             **X**              |
-| Inheritance           |        |       |                     |                    |                                  |                   |                    |                 |                              |                             |                      |                                |  **X**|
+| Role Group            |        |       |          `Group_Constraints`     |
+| Role Implication      |        |       |          `Role_Implication`      |
+|Relationship Implication|       |       | `Inter_Relationship_Constraints` |
+| Relationship Exclusion|        |       | `Inter_Relationship_Constraints` |
+| Role Equivalence      |        |       |       `Role_Equivalence`         |
+| Role Prohibition      |        |       |       `Role_Prohibition`         | 
+| Relationship          |        |       |         `Relationships`          |
+| Reflexive             |        |       | `Intra_Relationship_Constraints` |
+| Irreflexive           |        |       | `Intra_Relationship_Constraints` |
+| Total                 |        |       | `Intra_Relationship_Constraints` |
+| Cyclic                |        |       | `Intra_Relationship_Constraints` |
+| Acyclic               |        |       | `Intra_Relationship_Constraints` |
+| Compartment           |        |  (X)  |  ~~`Contains_Compartments`~~ (Not Available Yet)|
+| Natural Type          |        | **X** |                                  |
+| Data Type             |        | **X** |                                  |
+| Group                 |        | **X** |                                  |
+| Fulfillment           |        | **X** |                                  |
+| Operation             |        |       |`(Role_Behavior OR Compartment_Behavior)`|
+| Attribute             |        |       |`(Role_Properties OR Compartment_Properties)`|
+| Inheritance           |        |       |`(Role_Inheritance OR (Compartment_Inheritance`~~`AND Contains_Compartments)`~~`)`|
 
 # Features Without Impact on Palette Entry Visibility
 
