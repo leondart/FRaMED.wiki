@@ -6,8 +6,8 @@ Please note that we have the options **Always** and **Never**, which symbolize t
 Each row contains the name of a Palette Entry, while columns contain Feature Expressions.  
 To be read as: Palette Entry X is visible if Feature Expression Y can be evaluated to true.
 
-|Palette Entry (Step-OUT)| Always  | Never | `Compartment_Types` | `Data_Types` |
-|:----------------------:|:-------:|:-----:|:-------------------:|:------------:|
+|Palette Entry (Step-OUT)| Always  | Never | Feature Expression  |
+|:----------------------:|:-------:|:-----:|:-------------------:|
 | Role Type              |         | **X** |
 | Role Group             |         | **X** |
 | Role Implication       |         | **X** |
@@ -21,9 +21,9 @@ To be read as: Palette Entry X is visible if Feature Expression Y can be evaluat
 | Total                  |         | **X** |
 | Cyclic                 |         | **X** |
 | Acyclic                |         | **X** |
-| Compartment            |         |       |       **X**        |
+| Compartment            |         |       | `Compartment_Types`|
 | Natural Type           |  **X**  |       |
-| Data Type              |         |       |                    |**X**|
+| Data Type              |         |       | `Data_Types`       |
 | Group                  |  **X**  |       |
 | Fulfillment            |  **X**  |       |
 | Operation              |  **X**  |       |
