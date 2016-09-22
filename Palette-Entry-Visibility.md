@@ -4,7 +4,7 @@ Please note that we have the options **Always** and **Never**, which symbolize t
 
 # Step-Out Table (normal view/top-level view)
 Each row starts with the name of a Palette Entry. The comlumns symbolize that the named Palette Entry is either **Always** or **Never** visible, or visible if the expression stated in the column **Feature Expression** is true.    
-To be read as: Palette Entry X is ((always|never) visible|visible if the provided Feature Expression can be evaluated to true.
+To be read as: Palette Entry X is ((**always**|**never**) *visible*|*visible if* the provided Feature Expression can be evaluated to true).
 
 |Palette Entry (Step-OUT)| Always  | Never | Feature Expression  |
 |:----------------------:|:-------:|:-----:|:-------------------:|
@@ -32,7 +32,7 @@ To be read as: Palette Entry X is ((always|never) visible|visible if the provide
 
 # Step-In Table
 Each row starts with the name of a Palette Entry. The comlumns symbolize that the named Palette Entry is either **Always** or **Never** visible, or visible if the expression stated in the column **Feature Expression** is true.    
-To be read as: Palette Entry X is ((always|never) visible|visible if the provided Feature Expression can be evaluated to true.
+To be read as: Palette Entry X is ((**always**|**never**) *visible*|*visible if* the provided Feature Expression can be evaluated to true).
 
 |Palette Entry (Step-IN)| Always | Never |       Feature Expression         |
 |:---------------------:|:------:|:-----:|:--------------------------------:|
