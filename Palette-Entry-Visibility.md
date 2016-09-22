@@ -1,5 +1,6 @@
 The following tables display which Palette Entry is influenced (i.e. made visible) by which Feature Expression.
-For each status of the editor (Step-In / Step-Out) exists one table, as there are notable differences.
+For each status of the editor (Step-In / Step-Out) exists one table, as there are notable differences. The third table simply lists all Features, which have no impact on the Palette Entry visibility.  
+Please note that we have the options **Always** and **Never**, which symbolize that the respective Palette Entry is not related to the selected Configuration (i.e. the selected Features). Furthermore, a palette entry can only be dependent on a single Feature, in which case the relevant Feature Expression is just a single literal.
 
 # Step-Out Table (normal view/top-level view)
 Each row contains the name of a Palette Entry, while columns contain Feature Expressions.  
