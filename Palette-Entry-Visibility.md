@@ -34,9 +34,9 @@ To be read as: Palette Entry X is visible if Feature Expression Y can be evaluat
 Each row contains the name of a Palette Entry, while columns contain Feature Expressions.  
 To be read as: Palette Entry X is visible if Feature Expression Y can be evaluated to true.
 
-|Palette Entry (Step-IN)| Always | Never | `Group_Constraints`              | `Role_Implication` | `Inter_Relationship_Constraints` |`Role_Equivalence` | `Role_Prohibition` | `Relationships` | `Intra_Relationship_Constraints` | ~~`Contains_Compartments`~~ | `(Role_Behavior OR Compartment_Behavior)` | `(Role_Properties OR Compartment_Properties)` |`(Role_Inheritance OR (Compartment_Inheritance`~~`AND Contains_Compartments)`~~`)` |
-|:---------------------:|:------:|:-----:|:-------------------:|
-| Role Type             | **X**  |       |
+|Palette Entry (Step-IN)| Always | Never |       Feature Expression         |
+|:---------------------:|:------:|:-----:|:--------------------------------:|
+| Role Type             | **X**  |       |                                  |
 | Role Group            |        |       |          `Group_Constraints`     |
 | Role Implication      |        |       |          `Role_Implication`      |
 |Relationship Implication|       |       | `Inter_Relationship_Constraints` |
