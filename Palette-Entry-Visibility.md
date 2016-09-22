@@ -3,8 +3,8 @@ For each status of the editor (Step-In / Step-Out) exists one table, as there ar
 Please note that we have the options **Always** and **Never**, which symbolize that the respective Palette Entry is not related to the selected Configuration (i.e. the selected Features). Furthermore, a Palette Entry can only be dependent on a single Feature, in which case the relevant Feature Expression is just a single literal.
 
 # Step-Out Table (normal view/top-level view)
-Each row contains the name of a Palette Entry, while columns contain Feature Expressions.  
-To be read as: Palette Entry X is visible if Feature Expression Y can be evaluated to true.
+Each row starts with the name of a Palette Entry. The comlumns symbolize that the named Palette Entry is either **Always** or **Never** visible, or visible if the expression stated in the column **Feature Expression** is true.    
+To be read as: Palette Entry X is ((always|never) visible|visible if the provided Feature Expression can be evaluated to true.
 
 |Palette Entry (Step-OUT)| Always  | Never | Feature Expression  |
 |:----------------------:|:-------:|:-----:|:-------------------:|
@@ -31,8 +31,8 @@ To be read as: Palette Entry X is visible if Feature Expression Y can be evaluat
 | Inheritance            |  **X**  |       |
 
 # Step-In Table
-Each row contains the name of a Palette Entry, while columns contain Feature Expressions.  
-To be read as: Palette Entry X is visible if Feature Expression Y can be evaluated to true.
+Each row starts with the name of a Palette Entry. The comlumns symbolize that the named Palette Entry is either **Always** or **Never** visible, or visible if the expression stated in the column **Feature Expression** is true.    
+To be read as: Palette Entry X is ((always|never) visible|visible if the provided Feature Expression can be evaluated to true.
 
 |Palette Entry (Step-IN)| Always | Never |       Feature Expression         |
 |:---------------------:|:------:|:-----:|:--------------------------------:|
