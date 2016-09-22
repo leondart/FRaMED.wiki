@@ -56,3 +56,27 @@ To be read as: Palette Entry X is visible if Feature Expression Y can be evaluat
 | Operation             |        |       |                     |                    |                                  |                   |                    |                 |                              |                             |         **X**         |
 | Attribute             |        |       |                     |                    |                                  |                   |                    |                 |                              |                             |                      |             **X**              |
 | Inheritance           |        |       |                     |                    |                                  |                   |                    |                 |                              |                             |                      |                                |  **X**|
+
+# Features Without Impact on Palette Entry Visibility
+
+|Feature Name       |Comment|
+|:-----------------:|:-----:|
+| Role_Types        |
+| Role_Structure    |
+| Playable          |
+| Players           |
+| Naturals          |
+| Compartments      |
+| Dependent         |
+| On_Compartments   |
+| On_Relationships  |
+| On_Constraints    |
+| Occurrence_Constraints|
+| Relationship_Constraints|
+| Relationship_Cardinality|
+| Parthood_Constraints|
+| Compartment_Structure|
+| Participants|
+| (Contains_Compartments)| Feature not yet selectable and therefore without impact, but in the above tables already used (and crossed out)|
+| Playable_By_Defining_Compartment|
+| Data_Type_Inheritance|
