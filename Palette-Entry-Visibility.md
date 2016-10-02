@@ -29,6 +29,7 @@ To be read as: Palette Entry X is ((**always**|**never**) *visible*|*visible if*
 | Operation              |  **X**  |       |
 | Attribute              |  **X**  |       |
 | Inheritance            |  **X**  |       |
+| ~Role_Model~ (does not exist yet)|         |       | ~`!Compartment_Types`~|
 
 # Step-In Table
 Each row starts with the name of a Palette Entry. The comlumns symbolize that the named Palette Entry is either **Always** or **Never** visible, or visible if the expression stated in the column **Feature Expression** is true.    
@@ -57,6 +58,7 @@ To be read as: Palette Entry X is ((**always**|**never**) *visible*|*visible if*
 | Operation             |        |       |`(Role_Behavior OR Compartment_Behavior)`|
 | Attribute             |        |       |`(Role_Properties OR Compartment_Properties)`|
 | Inheritance           |        |       |`(Role_Inheritance OR (Compartment_Inheritance`~~`AND Contains_Compartments)`~~`)`|
+| ~Role_Model~ (does not exist yet)|         |       | ~`!Compartment_Types`~|
 
 # Features Without Impact on Palette Entry Visibility
 
