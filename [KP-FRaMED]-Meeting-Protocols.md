@@ -1,5 +1,19 @@
 This page helps to keep everyone up to date according to the development process done during the complex lab _Software Technology/FRaMED_. Every meeting protocol should be uploaded here.
 
+# Fr. October-28 2016
+
+##Assigned Tasks
+###Kevin Kassin
+* [ ] Add SmallIcon for PaletteEntry "Role Model"
+* [ ] Function to Create Rolemodels
+* [ ] Change Transformation for Compartmenttypes when !compartment (ignore attributes and operations)
+
+# Mi. October-19 2016
+
+##Assigned Tasks
+###Kevin Kassin
+* [x] add paletteEntry "Role Model", visible when !compartment_type
+
 # Fr. June-14 2016
 
 ##Assigned Tasks
