@@ -4,7 +4,7 @@ This page helps to keep everyone up to date according to the development process
 
 ##Assigned Tasks
 ###Kevin Kassin
-* [ ] Add SmallIcon for PaletteEntry "Role Model"
+* [X] Add SmallIcon for PaletteEntry "Role Model"
 * [ ] Function to Create Rolemodels
 * [ ] Change Transformation for Compartmenttypes when !compartment (ignore attributes and operations)
 
