@@ -6,7 +6,7 @@ This page helps to keep everyone up to date according to the development process
 ###Kevin Kassin
 * [X] Add SmallIcon for PaletteEntry "Role Model"
 * [ ] Function to Create Rolemodels
-* [ ] Change Transformation for Compartmenttypes when !compartment (ignore attributes and operations)
+* [X] Change Transformation for Compartmenttypes when !compartment (ignore attributes and operations)
 
 # Mi. October-19 2016
 
