@@ -4,7 +4,7 @@ This page helps to keep everyone up to date according to the development process
 ##Assigned/ Remaining/ Changed Tasks
 ###Kevin Kassin
 Talked about problems concerning the second and third task determined at last meeting. Talked about implementation of create Rolemodel.
-* [ ] Function to create Rolemodels (Compartment with different name)
+* [X] Function to create Rolemodels (Compartment with different name)
 * [X] Change transformation for Compartmenttypes when !compartment (ignore attributes and operations)
 
 # Fr. October-28 2016
@@ -12,7 +12,7 @@ Talked about problems concerning the second and third task determined at last me
 ##Assigned Tasks
 ###Kevin Kassin
 * [X] Add SmallIcon for PaletteEntry "Role Model"
-* [ ] Function to create Rolemodels
+* [X] Function to create Rolemodels
 * [X] Change transformation for Compartmenttypes when !compartment (ignore attributes and operations)
 
 # Mi. October-19 2016
