@@ -3,11 +3,13 @@ This page helps to keep everyone up to date according to the development process
 #Do. November-17 2016
 ##Assigned Tasks
 ###Kevin Kassin
+
 Programming
 * [X] Name of compartment type should be kept even if compartment type feature is not choosen.
 * [X] Change Strings in code to avoid blanks.
 * [X] Refactor name setting in factories and createShapeCommand (using shape.getName()==null)
 * [ ] change variable ~features in Tranformations from set to a map (feature->boolean)
+
 Theory/ Preparation for programming
 * [ ] Create and elaborate wikipage to show influence of feature model to transformation
 
