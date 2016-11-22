@@ -11,7 +11,10 @@ In this page shows the influence of the feature for transformation of the visuel
 | Fulfillment            |                           | |
 | Group                  |                           | |
 | CompartmentInheritance |                           | Standart: Transform the inheritance with same source and target. |
-|                        | !Compartment_Inheritance  | Deviation: 
-| NaturalInheritance     |                     | |
-| RoleInheritance        |                     | |
-| DataInheritance        |                     | |
+|                        | !Compartment_Inheritance  | Deviation: Do not transform the inheritance |
+| NaturalInheritance     |                           | |
+|                        | !Compartment_Inheritance  | Deviation: Do not transform the inheritance |
+| RoleInheritance |                           | Standart: Transform the inheritance with same source and target. |
+|                        | !Role_Inheritance  | Deviation: Do not transform the inheritance |
+| DataInheritance |                           | Standart: Transform the inheritance with same source and target. |
+|                        | !Data_Type_Inheritance  | Deviation: Do not transform the inheritance |
