@@ -8,7 +8,7 @@ In this page shows the influence of the feature for transformation of the visuel
 |                        | !Compartment_Behavior          | Deviation: Do not transform operations.     
 | DataType               |                                | Standart: Transform _DataType_ with same name, attributes and operations. Invoke transformations for its child elements. |
 |                        | !Data_Types                    | Deviation: Do not transform _DataType_. Do not invoke transformations for its child elements. |
-| Fulfillment            |                                | |
+| Fulfillment            | !Playable?                     | |
 | Group                  |                                | |
 | CompartmentInheritance |                                | Standart: Transform the inheritance with same source and target. |
 |                        | !Compartment_Inheritance       | Deviation: Do not transform the inheritance |
@@ -24,8 +24,8 @@ In this page shows the influence of the feature for transformation of the visuel
 |                        | !Relationship_Cardinality      | Deviation: Do not transform cardinality |
 |                        | !Intra_Relationship_Constraint | Deviation: Do not transform intra relationship constraints| 
 |                        | !Inter_Relationship_Constraint | Deviation: Do not transform inter relationship constraints|
-| TotalRelation          | !Intra_Relationship_Constraint | |
-| CyclicRelation         | !Intra_Relationship_Constraint | |
-| IrreflexiveRelation    | !Intra_Relationship_Constraint | |
-| AcyclicRelation        | !Intra_Relationship_Constraint | |
-| ReflexiveRelation      | !Intra_Relationship_Constraint | |
+| TotalRelation          | !Intra_Relationship_Constraint? | |
+| CyclicRelation         | !Intra_Relationship_Constraint? | |
+| IrreflexiveRelation    | !Intra_Relationship_Constraint? | |
+| AcyclicRelation        | !Intra_Relationship_Constraint? | |
+| ReflexiveRelation      | !Intra_Relationship_Constraint? | |
