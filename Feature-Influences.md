@@ -2,9 +2,10 @@ In this page shows the influence of the feature for transformation of the visuel
 
 |Transformationrule      | Featuresetup        | Transformation                                                |
 |:----------------------:|:-------------------:|:-------------------------------------------------------------:|
-| CompartmentType        | Compartment_Types   | Standart: Transform Compartmenttype with same Name, Attributes and Operations. Start Transformation for its child elements (roles, rolegroups, relationships...) |
+| CompartmentType        | Compartment_Types   | Standart: Transform CompartmentType with same Name, Attributes and Operations. Invoke Transformation for its child elements. |
 |                        | !Compartment_Types  | Deviation: Do not transform Atrributes and Operations |      
-| DataType               | Data_Types          | Standart: |
+| DataType               | Data_Types          | Standart: Transform DataType with same Name, Attributes and Operations. Invoke Transformations for its child elements. |
+|                        | !Data_Types         | Deviation: Do not transform DataType at all |
 | Fulfillment            |                     | |
 | Group                  |                     | |
 | CompartmentInheritance |                     | |
