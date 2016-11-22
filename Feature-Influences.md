@@ -2,7 +2,8 @@ In this page shows the influence of the feature for transformation of the visuel
 
 |Transformationrule      | Rule    | Never | Feature Expression  |
 |:----------------------:|:-------:|:-----:|:-------------------:|
-| CompartmentType        |         | **X** |           
+| CompartmentType        |  a      | **X** |           
+|                        |  b      |       |
 | DataType               |         | **X** |
 | Fulfillment            |         | **X** |
 | Group                  |         | **X** |
