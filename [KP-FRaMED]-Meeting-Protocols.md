@@ -8,10 +8,10 @@ Programming
 * [X] Name of compartment type should be kept even if compartment type feature is not choosen.
 * [X] Change Strings in code to avoid blanks.
 * [X] Refactor name setting in factories and createShapeCommand (using shape.getName()==null)
-* [ ] change variable ~features in Tranformations from set to a map (feature->boolean)
+* [X] change variable ~features in Tranformations from set to a map (feature->boolean)
 
 Theory/ Preparation for programming
-* [ ] Create and elaborate wikipage to show influence of feature model to transformation
+* [X] Create and elaborate wikipage to show influence of feature model to transformation
 
 # Mi. November-9 2016
 ##Assigned/ Remaining/ Changed Tasks
