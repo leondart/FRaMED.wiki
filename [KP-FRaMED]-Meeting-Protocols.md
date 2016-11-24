@@ -1,5 +1,12 @@
 This page helps to keep everyone up to date according to the development process done during the complex lab _Software Technology/FRaMED_. Every meeting protocol should be uploaded here.
 
+#Do. November-24 2016
+##Assigned Tasks
+###Kevin Kassin
+
+* [ ] Refactor manually putting (key, value) in Map in ORM2CROM transformation
+* [ ] Elaborate wikipage to show influence of feature model to transformation
+
 #Do. November-17 2016
 ##Assigned Tasks
 ###Kevin Kassin
