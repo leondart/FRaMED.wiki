@@ -24,6 +24,7 @@ More Complex rules
 
 |}
 
+<pre>
 installEditPolicy(EditPolicy.CONNECTION_ENDPOINTS_ROLE, new ConnectionEndpointEditPolicy()); 
 installEditPolicy(EditPolicy.CONNECTION_ROLE, new ORMRelationConnectionEditPolicy()); 
 installEditPolicy(EditPolicy.CONNECTION_BENDPOINTS_ROLE, new ORMRelationBendpointEditPolicy()); 
@@ -40,6 +41,7 @@ installEditPolicy(EditPolicy.CONTAINER_ROLE, new ORMContainerEditPolicy());
 installEditPolicy("Snap Feedback", new SnapFeedbackPolicy()); 
 installEditPolicy(EditPolicy.DIRECT_EDIT_ROLE, new ORMNamedElementDirectEditPolicy()); 
 installEditPolicy(EditPolicy.COMPONENT_ROLE, new ORMAttributeOperationComponentEditPolicy()); 
+</pre>
 
 
 Advanced rules
