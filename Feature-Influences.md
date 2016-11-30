@@ -29,9 +29,6 @@ This page shows the influence of the feature for transformation of the visual mo
 |                        | !Relationship_Cardinality      | Deviation: Do not transform cardinality |
 |                        | !Intra_Relationship_Constraint | Deviation: Do not transform intra relationship constraints| 
 |                        | !Inter_Relationship_Constraint | Deviation: Do not transform inter relationship constraints|
-|                        | ~~!Parthood_Constraints~~        | Not yet implemented |
-| TotalRelation          | !Intra_Relationship_Constraint? | |
-| CyclicRelation         | !Intra_Relationship_Constraint? | |
-| IrreflexiveRelation    | !Intra_Relationship_Constraint? | |
-| AcyclicRelation        | !Intra_Relationship_Constraint? | |
-| ReflexiveRelation      | !Intra_Relationship_Constraint? | |
+|                        | ~~!Parthood_Constraints~~      | Not yet implemented |
+| TotalRelation/ CyclicRelation/ IrreflexiveRelation/ AcyclicRelation/ ReflexiveRelation           | !Intra_Relationship_Constraint | Deviation:Do not transform the intra relationship constraint |
+
