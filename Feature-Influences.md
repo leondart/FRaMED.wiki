@@ -2,12 +2,12 @@ This page shows the influence of the feature for transformation of the visuell m
 
 |Transformationrule | Feature          | Transformation                                                            |
 |:-----------------:|:----------------:|:-------------------------------------------------------------------------:|
-| CompartmentType        |                                | Standart: Transform _CompartmentType_ with same name, attributes and operations. Invoke transformations for its child elements. |
+| CompartmentType        |                                | Standart: Transform _Compartment Type_ with same name, attributes and operations. Invoke transformations for its child elements. |
 |                        | !Compartment_Types             | Deviation: Do not transform atrributes and operations. |
 |                        | !Compartment_Properties        | Deviation: Do not transform attributes.
 |                        | !Compartment_Behavior          | Deviation: Do not transform operations.     
-| DataType               |                                | Standart: Transform _DataType_ with same name, attributes and operations. Invoke transformations for its child elements. |
-|                        | !Data_Types                    | Deviation: Do not transform _DataType_. Do not invoke transformations for its child elements. |
+| DataType               |                                | Standart: Transform _Data Type_ with same name, attributes and operations. Invoke transformations for its child elements. |
+|                        | !Data_Types                    | Deviation: Do not transform _Data Type_. Do not invoke transformations for its child elements. |
 | Fulfillment            |                                | Standart: Transform the _Fulfillment_ with same source and targets. | 
 |                        | !Playable / !Players           | Deviation: Do not transform any _Fulfillment_. |
 |                        | !Naturals                      | Deviation: Do not transform _Fulfillments_ which source is a _Natural Type_.|
@@ -22,7 +22,7 @@ This page shows the influence of the feature for transformation of the visuell m
 |                        | !Role_Inheritance              | Deviation: Do not transform the _Inheritance_ |
 | DataInheritance        |                                | Standart: Transform the _Inheritance_ with same source and target. |
 |                        | !Data_Type_Inheritance         | Deviation: Do not transform the _Inheritance_ |
-| NaturalType            |                                | |
+| NaturalType            |                                | Standart: Transform the _Natural Type_ with same name, attributes and operations |
 | Relationship           |                                | Standart: Transform the _Relationship_ with same name, source, target, cardinality, intra and inter relationship constraints |
 |                        | !Relationships                 | Deviation: Do not transform _Relationship_| 
 |                        | !Relationship_Constraints      | Deviation: Do not transform cardinality, intra and inter relationship constraints |
