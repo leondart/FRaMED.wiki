@@ -1,4 +1,4 @@
-This page shows the influence of the feature for transformation of the visuell model to the semantic model. _Standart_ in the Coloumn _Transformations_ refers to a setup of features in which all later used features are checked. _Deviation_ refers to the standart feature setup with exception of the feature referenced in the coloumn _Feature_.
+This page shows the influence of the feature for transformation of the visual model to the semantic model. _Standart_ in the Coloumn _Transformations_ refers to a setup of features in which all later used features are checked. _Deviation_ refers to the standart feature setup with exception of the feature referenced in the coloumn _Feature_.
 
 |Transformationrule | Feature          | Transformation                                                            |
 |:-----------------:|:----------------:|:-------------------------------------------------------------------------:|
