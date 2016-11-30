@@ -11,7 +11,7 @@ This page shows the influence of the feature for transformation of the visual mo
 | Fulfillment            |                                | Standart: Transform the _Fulfillment_ with same source and targets. | 
 |                        | !Playable / !Players           | Deviation: Do not transform any _Fulfillment_. |
 |                        | !Naturals                      | Deviation: Do not transform _Fulfillments_ which source is a _Natural Type_.|
-|                        | ~~!Roles (Not yet implemented)~~ | ~~Deviation: Do not transform _Fulfillments_ which source is a _Role_.~~ |
+|                        | ~~!Roles~~ (Not yet implemented)| ~~Deviation: Do not transform _Fulfillments_ which source is a _Role_.~~ |
 |                        | !Compartments                  | Deviation: Do not transform _Fulfillments_ which source is a _Compartment Type_. |
 |                        | !Dates                         | Deviation: Do not transform _Fulfillments_ which source is a _Data Type_. |
 | Group                  |                                | Standart: Transform the _Group_ with same name. Invoke transformations for its childs elements. |
