@@ -31,8 +31,7 @@ This page shows the influence of the feature for transformation of the visual mo
 |                        | !Inter_Relationship_Constraints| Deviation: Do not transform inter relationship constraints.|
 |                        | ~~!Parthood_Constraints~~      | Not yet implemented.|
 | TotalRelation/ CyclicRelation/ IrreflexiveRelation/ AcyclicRelation/ ReflexiveRelation | | Standart: Transform the intra relationship constraint with same source and target.|
-|                        | !Intra_Relationship_Constraint/ !Relationships/ !Relationshpip_Constraints | Deviation: Do not transform the intra relationship constraint.|
-|                        |  | Deviation: Dont 
+|                        | !Intra_Relationship_Constraint/ !Relationships/ !Relationship_Constraints | Deviation: Do not transform the intra relationship constraint.|
 | RelationshipExlusion / RelationshipImplication |        | Standart: Transform the inter relationship constraint with same source and target.|
 |                        | !Inter_Relationship_Constraints| Deviation: Do not transform the inter relationship constraint |
 | !RoleConstraint        |                                | Standart: Transforms any _Role Constraints_ with same source and target. |
