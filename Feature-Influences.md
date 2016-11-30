@@ -9,10 +9,10 @@ In this page shows the influence of the feature for transformation of the visuel
 | DataType               |                                | Standart: Transform _DataType_ with same name, attributes and operations. Invoke transformations for its child elements. |
 |                        | !Data_Types                    | Deviation: Do not transform _DataType_. Do not invoke transformations for its child elements. |
 | Fulfillment            | !Playable?                     | |
-| Group                  |                                | |
-| CompartmentInheritance |                                | Standart: Transform the inheritance with same source and target. |
+| Group                  |                                | Standart: Transform the group with the same name. Invoke transformations for its childs elements|
+| CompartmentInheritance |                                | Standart: Transform the inheritance with transformed source and target. |
 |                        | !Compartment_Inheritance       | Deviation: Do not transform the inheritance |
-| NaturalInheritance     |                                | |
+| NaturalInheritance     |                                | Standart: Transform with transformed source and target|
 | RoleInheritance        |                                | Standart: Transform the inheritance with same source and target. |
 |                        | !Role_Inheritance              | Deviation: Do not transform the inheritance |
 | DataInheritance        |                                | Standart: Transform the inheritance with same source and target. |
