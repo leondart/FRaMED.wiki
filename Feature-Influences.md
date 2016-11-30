@@ -39,7 +39,10 @@ This page shows the influence of the feature for transformation of the visual mo
 |                        | !Role_Implication              | Deviation: Do not transform _Role Constraints_ of type _Role Implication_. |
 |                        | !Role_Prohibtion               | Deviation: Do not transform _Role Constraints_ of type _Role Prohibition_. |
 |                        | !Role_Equivalence              | Deviation: Do not transform _Role Constraints_ of type _Role Equivalence_. |
-| !RoleImplication       |                                ||
-| !RoleProhibition       |                                ||
-| !RoleEquivalence       |                                ||
+| !RoleImplication       |                                | Standart: Transform the _Role Implication_.|
+|                        | !Role_Constraints/ !RoleImplication | Deviation: Do not transform the _Role Implication_.|
+| !RoleProhibition       |                                | Standart: Transform the _Role Prohibition_.|
+|                        | !Role_Constraints/ !RoleProhibition | Deviation: Do not transform the _Role Prohibtion_.|
+| !RoleEquivalence       |                                | Standart: Transform the _Role Equivalence.|
+|                        | !Role_Constraints/ !RoleEquivalence | Deviation: Do not transform the _Role Equivalence_.|
 
