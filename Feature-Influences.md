@@ -36,9 +36,9 @@ This page shows the influence of the feature for transformation of the visual mo
 |                        | !Inter_Relationship_Constraints| Deviation: Do not transform the inter relationship constraint |
 | !RoleConstraint        |                                | Standart: Transforms any _Role Constraints_ with same source and target. |
 |                        | !Role_Constraints              | Deviation: Do not transform any _Role Constraints_. |
-|                        | !Role_Implication              | Deviation: Do not transform _Role Constraints_ of type  . |
-|                        | !Role_Constraints              | Deviation: Do not transform any _Role Constraints_. |
-|                        | !Role_Constraints              | Deviation: Do not transform any _Role Constraints_. |
+|                        | !Role_Implication              | Deviation: Do not transform _Role Constraints_ of type _Role Implication_. |
+|                        | !Role_Prohibtion               | Deviation: Do not transform _Role Constraints_ of type _Role Prohibition_. |
+|                        | !Role_Equivalence              | Deviation: Do not transform _Role Constraints_ of type _Role Equivalence_. |
 | !RoleImplication       |                                ||
 | !RoleProhibition       |                                ||
 | !RoleEquivalence       |                                ||
