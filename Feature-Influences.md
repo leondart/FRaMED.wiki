@@ -3,7 +3,7 @@ This page shows the influence of the feature for transformation of the visual mo
 |Transformationrule | Feature          | Transformation                                                            |
 |:-----------------:|:----------------:|:-------------------------------------------------------------------------:|
 | CompartmentType        |                                | Standart: Transform _Compartment Type_ with same name, attributes and operations. Invoke transformations for its child elements. |
-|                        | !Compartment_Types             | Deviation: Do not transform atrributes and operations. |
+|                        | !Compartment_Types/ !Compartment_Structure | Deviation: Do not transform atrributes and operations. |
 |                        | !Compartment_Properties        | Deviation: Do not transform attributes.
 |                        | !Compartment_Behavior          | Deviation: Do not transform operations.     
 | DataType               |                                | Standart: Transform _Data Type_ with same name, attributes and operations. Invoke transformations for its child elements. |
@@ -16,10 +16,10 @@ This page shows the influence of the feature for transformation of the visual mo
 |                        | !Dates                         | Deviation: Do not transform _Fulfillments_ which source is a _Data Type_. |
 | Group                  |                                | Standart: Transform the _Group_ with same name. Invoke transformations for its childs elements. |
 | CompartmentInheritance |                                | Standart: Transform the _Inheritance_ with same source and target. |
-|                        | !Compartment_Inheritance       | Deviation: Do not transform the _Inheritance_. |
-| NaturalInheritance     |                                | Standart: Transform the _Inheritance_ with same source and target|
+|                        | !Compartment_Structure/ !Compartment_Inheritance | Deviation: Do not transform the _Inheritance_. |
+| NaturalInheritance     |                                | Standart: Transform the _Inheritance_ with same source and target.|
 | RoleInheritance        |                                | Standart: Transform the _Inheritance_ with same source and target. |
-|                        | !Role_Inheritance              | Deviation: Do not transform the _Inheritance_ |
+|                        | !Role_Structure/ !Role_Inheritance | Deviation: Do not transform the _Inheritance_. |
 | DataInheritance        |                                | Standart: Transform the _Inheritance_ with same source and target. |
 |                        | !Data_Type_Inheritance         | Deviation: Do not transform the _Inheritance_ |
 | NaturalType            |                                | Standart: Transform the _Natural Type_ with same name, attributes and operations |
@@ -31,7 +31,8 @@ This page shows the influence of the feature for transformation of the visual mo
 |                        | !Inter_Relationship_Constraints| Deviation: Do not transform inter relationship constraints|
 |                        | ~~!Parthood_Constraints~~      | Not yet implemented |
 | TotalRelation/ CyclicRelation/ IrreflexiveRelation/ AcyclicRelation/ ReflexiveRelation | | Standart: Transform the intra relationship constraint with same source and target.|
-|                        | !Intra_Relationship_Constraint | Deviation: Do not transform the intra relationship constraint |
+|                        | !Intra_Relationship_Constraint/ !Relationships/ !Relationshpip_Constraints | Deviation: Do not transform the intra relationship constraint |
+|                        |  | Deviation: Dont 
 | RelationshipExlusion / RelationshipImplication |        | Standart: Transform the inter relationship constraint with same source and target.|
 |                        | !Inter_Relationship_Constraints| Deviation: Do not transform the inter relationship constraint |
 | !RoleConstraint        |                                | Standart: Transforms any _Role Constraints_ with same source and target. |
@@ -45,6 +46,11 @@ This page shows the influence of the feature for transformation of the visual mo
 |                        | !Role_Constraints/ !RoleProhibition | Deviation: Do not transform the _Role Prohibtion_.|
 | RoleEquivalence        |                                | Standart: Transform the _Role Equivalence.|
 |                        | !Role_Constraints/ !RoleEquivalence | Deviation: Do not transform the _Role Equivalence_.|
-| RoleGroup              |                                | Standart: ...|
-| RoleType               | | |
+| RoleGroup              |                                | Standart: Transform the _Role Group_ with same name and group constraint. Invoke transformations for its child elements.|
+|                        | !Role_Constraints/ !Group_Constraints | Deviation: Do not transform the group constraint.
+| RoleType               |                                | Standart: Transform _Role Types_ with same name, attributes and operations.|
+|                        | !Role_Types                    | Deviation: Do not transform _Role Types_.|
+|                        | !Role_Structure                | Deviation: Do not transform attributes and operations.|
+|                        | !Role_Properties               | Deviation: Do not transform attributes.|
+|                        | !Role_Behavior                 | Deviation: Do not transform operations.|
 | RoleImpl?              | | |
