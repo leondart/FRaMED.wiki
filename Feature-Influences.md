@@ -13,7 +13,9 @@ The following features are mandatory and not checked by code: _Role_Types_, _Pla
 |                        | !Playable / !Players           | Deviation: Do not transform any _Fulfillment_. |
 |                        | !Naturals                      | Deviation: Do not transform _Fulfillments_ which source is a _Natural Type_.|
 |                        | ~~!Roles~~ (Not yet implemented)| ~~Deviation: Do not transform _Fulfillments_ which source is a _Role_.~~ |
+|                        | ~~Contains_Compartment~~ (not yet implemented)| |
 |                        | !Compartments                  | Deviation: Do not transform _Fulfillments_ which source is a _Compartment Type_. |
+|                        | !Playable_by_Defining_Compartment | Deviation: Do not transform _Fulfillments_ which source equals its target. |
 |                        | !Dates                         | Deviation: Do not transform _Fulfillments_ which source is a _Data Type_. |
 | Group                  |                                | Standart: Transform the _Group_ with same name. Invoke transformations for its childs elements. |
 | CompartmentInheritance |                                | Standart: Transform the _Inheritance_ with same source and target. |
