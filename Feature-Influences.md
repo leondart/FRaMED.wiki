@@ -1,4 +1,5 @@
 This page shows the influence of the feature for transformation of the visual model to the semantic model. _Standart_ in the Coloumn _Transformations_ refers to a setup of features in which all later used features are checked. _Deviation_ refers to the standart feature setup with exception of the feature referenced in the coloumn _Feature_.
+The following features are mandatory and not checked by code: _Role_Types_, _Playable_, _Players_, _Naturals_ and _Participants_. To guarantee a complete list, they are still shown in the table with their potencial effect. 
 
 |Transformationrule| Feature          | Transformation                                                            |
 |:----------------:|:----------------:|:-------------------------------------------------------------------------:|
@@ -16,12 +17,12 @@ This page shows the influence of the feature for transformation of the visual mo
 |                        | !Dates                         | Deviation: Do not transform _Fulfillments_ which source is a _Data Type_. |
 | Group                  |                                | Standart: Transform the _Group_ with same name. Invoke transformations for its childs elements. |
 | CompartmentInheritance |                                | Standart: Transform the _Inheritance_ with same source and target. |
-|                        | !Compartment_Structure/ !Compartment_Inheritance | Deviation: Do not transform the _Inheritance_. |
+|                        | !Compartment_Types/ !Compartment_Structure/ !Compartment_Inheritance | Deviation: Do not transform the _Compartment Inheritance_. |
 | NaturalInheritance     |                                | Standart: Transform the _Inheritance_ with same source and target.|
 | RoleInheritance        |                                | Standart: Transform the _Inheritance_ with same source and target. |
-|                        | !Role_Structure/ !Role_Inheritance | Deviation: Do not transform the _Inheritance_. |
+|                        | !Role_Types/ !Role_Structure/ !Role_Inheritance | Deviation: Do not transform the _Role Inheritance_. |
 | DataInheritance        |                                | Standart: Transform the _Inheritance_ with same source and target. |
-|                        | !Data_Type_Inheritance         | Deviation: Do not transform the _Inheritance_ |
+|                        | !Data_Type_Inheritance         | Deviation: Do not transform the _Data Inheritance_ |
 | NaturalType            |                                | Standart: Transform the _Natural Type_ with same name, attributes and operations.|
 | Relationship           |                                | Standart: Transform the _Relationship_ with same name, source, target, cardinality, intra and inter relationship constraints.|
 |                        | !Relationships                 | Deviation: Do not transform _Relationship_.| 
@@ -52,4 +53,3 @@ This page shows the influence of the feature for transformation of the visual mo
 |                        | !Role_Structure                | Deviation: Do not transform attributes and operations.|
 |                        | !Role_Properties               | Deviation: Do not transform attributes.|
 |                        | !Role_Behavior                 | Deviation: Do not transform operations.|
-| RoleImpl?              | | |
