@@ -1,11 +1,19 @@
 This page helps to keep everyone up to date according to the development process done during the complex lab _Software Technology/FRaMED_. Every meeting protocol should be uploaded here.
 
+#Do. December-1 2016
+##Assigned Tasks
+###Kevin Kassin
+
+* [X] Refactor dead code "RoleImpl.etl"
+* [X] Finish wikipage to show influence of feature model to transformation 
+* [ ] Realise some influences of feature to transformation
+
 #Do. November-24 2016
 ##Assigned Tasks
 ###Kevin Kassin
 
 * [X] Refactor manually putting (key, value) in Map in ORM2CROM transformation
-* [ ] Elaborate wikipage to show influence of feature model to transformation
+* [X] Elaborate wikipage to show influence of feature model to transformation
 
 #Do. November-17 2016
 ##Assigned Tasks
