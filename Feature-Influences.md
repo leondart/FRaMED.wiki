@@ -2,7 +2,7 @@ This page shows the influence of the feature for transformation of the visual mo
 
 The following features are mandatory and not checked by code: _Role_Types_, _Playable_, _Players_, _Naturals_ and _Participants_. To guarantee a complete list, they are still shown in the table with their potencial effect. 
 
-The features _Dependent_, _On_Compartments_ and _On_Relationships_ are shown in the table. _On_Compartments_ equals _Compartment_Types_. _On_Relationships equals _Relationships_. _Dependent_ is choosen if one of the features _On_Compartments_ and _On_Relationships_ is choosen.
+The features _Dependent_, _On_Compartments_ and _On_Relationships_ are shown in the table. _On_Compartments_ equals _Compartment_Types_. _On_Relationships equals _Relationships_. _Dependent_ has no effect to the transformations. However it is choosen if one of the features _On_Compartments_ and _On_Relationships_ is choosen.
 
 |Transformationrule| Feature          | Transformation                                                            |
 |:----------------:|:----------------:|:-------------------------------------------------------------------------:|
