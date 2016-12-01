@@ -1,5 +1,8 @@
 This page shows the influence of the feature for transformation of the visual model to the semantic model. _Standart_ in the Coloumn _Transformations_ refers to a setup of features in which all later used features are checked. _Deviation_ refers to the standart feature setup with exception of the feature referenced in the coloumn _Feature_.
+
 The following features are mandatory and not checked by code: _Role_Types_, _Playable_, _Players_, _Naturals_ and _Participants_. To guarantee a complete list, they are still shown in the table with their potencial effect. 
+
+The features _Dependent_, _On___Compartments_ and _On___Relationships_ are shown in the table. _On___Compartments_ equals _Compartment___Types_. _On___Relationships equals _Relationships_. _Dependent_ is choosen if one of the features _On___Compartments_ and _On___Relationships_ is choosen.
 
 |Transformationrule| Feature          | Transformation                                                            |
 |:----------------:|:----------------:|:-------------------------------------------------------------------------:|
