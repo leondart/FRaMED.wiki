@@ -28,7 +28,7 @@ The features _Dependent_, _On_Compartments_ and _On_Relationships_ are shown in 
 |                        | !Role_Types/ !Role_Structure/ !Role_Inheritance | Deviation: Do not transform the _Role Inheritance_. | X |
 | DataInheritance        |                                | Standart: Transform the _Inheritance_ with same source and target. | X |
 |                        | !Data_Types/ !Data_Type_Inheritance | Deviation: Do not transform the _Data Inheritance_ | X |
-| NaturalType            |                                | Standart: Transform the _Natural Type_ with same name, attributes and operations.|
+| NaturalType            |                                | Standart: Transform the _Natural Type_ with same name, attributes and operations.| X |
 | Relationship           |                                | Standart: Transform the _Relationship_ with same name, source, target, cardinality, intra and inter relationship constraints.|
 |                        | !Relationships                 | Deviation: Do not transform _Relationship_.| | 
 |                        | !Relationship_Constraints      | Deviation: Do not transform cardinality, intra and inter relationship constraints.|
