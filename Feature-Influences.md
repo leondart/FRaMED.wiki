@@ -6,31 +6,31 @@ The features _Dependent_, _On_Compartments_ and _On_Relationships_ are shown in 
 
 |Transformationrule| Feature          | Transformation                                                            | Done |
 |:----------------:|:----------------:|:-------------------------------------------------------------------------:|:----:|
-| CompartmentType        |                                | Standart: Transform _Compartment Type_ with same name, attributes and operations. Invoke transformations for its child elements. | |
+| CompartmentType        |                                | Standart: Transform _Compartment Type_ with same name, attributes and operations. Invoke transformations for its child elements. | X |
 |                        | !Compartment_Types/ !Compartment_Structure | Deviation: Do not transform atrributes and operations. | X |
 |                        | !Compartment_Properties        | Deviation: Do not transform attributes. | X |
 |                        | !Compartment_Behavior          | Deviation: Do not transform operations. | X |    
-| DataType               |                                | Standart: Transform _Data Type_ with same name, attributes and operations. Invoke transformations for its child elements. |
+| DataType               |                                | Standart: Transform _Data Type_ with same name, attributes and operations. Invoke transformations for its child elements. | X | 
 |                        | !Data_Types                    | Deviation: Do not transform _Data Type_. Do not invoke transformations for its child elements. | X |
-| Fulfillment            |                                | Standart: Transform the _Fulfillment_ with same source and targets. | 
+| Fulfillment            |                                | Standart: Transform the _Fulfillment_ with same source and targets. | X | 
 |                        | !Playable / !Players           | Deviation: Do not transform any _Fulfillment_. | X |
 |                        | !Naturals                      | Deviation: Do not transform _Fulfillments_ which source is a _Natural Type_.| X |
-|                        | ~~!Roles~~ (Not yet implemented)| ~~Deviation: Do not transform _Fulfillments_ which source is a _Role_.~~ |
+|                        | ~~!Roles~~ (Not yet implemented)| ~~Deviation: Do not transform _Fulfillments_ which source is a _Role_.~~ | |
 |                        | ~~Contains_Compartment~~ (not yet implemented)| |
 |                        | !Compartments                  | Deviation: Do not transform _Fulfillments_ which source is a _Compartment Type_. | X |
 |                        | !Playable_by_Defining_Compartment | Deviation: Do not transform _Fulfillments_ which source equals its target. | X |
 |                        | !Dates                         | Deviation: Do not transform _Fulfillments_ which source is a _Data Type_. | X |
-| Group                  |                                | Standart: Transform the _Group_ with same name. Invoke transformations for its childs elements. |
-| CompartmentInheritance |                                | Standart: Transform the _Inheritance_ with same source and target. |
+| Group                  |                                | Standart: Transform the _Group_ with same name. Invoke transformations for its childs elements. | X |
+| CompartmentInheritance |                                | Standart: Transform the _Inheritance_ with same source and target. | X |
 |                        | !Compartment_Types/ !Compartment_Structure/ !Compartment_Inheritance | Deviation: Do not transform the _Compartment Inheritance_. | X |
-| NaturalInheritance     |                                | Standart: Transform the _Inheritance_ with same source and target.|
-| RoleInheritance        |                                | Standart: Transform the _Inheritance_ with same source and target. |
+| NaturalInheritance     |                                | Standart: Transform the _Inheritance_ with same source and target.| X |
+| RoleInheritance        |                                | Standart: Transform the _Inheritance_ with same source and target. | X |
 |                        | !Role_Types/ !Role_Structure/ !Role_Inheritance | Deviation: Do not transform the _Role Inheritance_. | X |
-| DataInheritance        |                                | Standart: Transform the _Inheritance_ with same source and target. |
+| DataInheritance        |                                | Standart: Transform the _Inheritance_ with same source and target. | X |
 |                        | !Data_Types/ !Data_Type_Inheritance | Deviation: Do not transform the _Data Inheritance_ | X |
 | NaturalType            |                                | Standart: Transform the _Natural Type_ with same name, attributes and operations.|
 | Relationship           |                                | Standart: Transform the _Relationship_ with same name, source, target, cardinality, intra and inter relationship constraints.|
-|                        | !Relationships                 | Deviation: Do not transform _Relationship_.| X | 
+|                        | !Relationships                 | Deviation: Do not transform _Relationship_.| | 
 |                        | !Relationship_Constraints      | Deviation: Do not transform cardinality, intra and inter relationship constraints.|
 |                        | !Relationship_Cardinality      | Deviation: Do not transform cardinality. |
 |                        | !Intra_Relationship_Constraints| Deviation: Do not transform intra relationship constraints.| 
