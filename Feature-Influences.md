@@ -42,9 +42,9 @@ The features _Dependent_, _On_Compartments_ and _On_Relationships_ are shown in 
 |                        | !Inter_Relationship_Constraints| Deviation: Do not transform the inter relationship constraint |
 | !RoleConstraint        |                                | Standart: Transforms any _Role Constraints_ with same source and target. |
 |                        | !Role_Constraints              | Deviation: Do not transform any _Role Constraints_. |
-|                        | !Role_Implication              | Deviation: Do not transform _Role Constraints_ of type _Role Implication_. |
-|                        | !Role_Prohibtion               | Deviation: Do not transform _Role Constraints_ of type _Role Prohibition_. |
-|                        | !Role_Equivalence              | Deviation: Do not transform _Role Constraints_ of type _Role Equivalence_. |
+|                        | !Role_Implication              | Deviation: Do not transform _Role Constraints_ of type _Role Implication_. | X |
+|                        | !Role_Prohibtion               | Deviation: Do not transform _Role Constraints_ of type _Role Prohibition_. | X |
+|                        | !Role_Equivalence              | Deviation: Do not transform _Role Constraints_ of type _Role Equivalence_. | X |
 | RoleImplication        |                                | Standart: Transform the _Role Implication_.|
 |                        | !Role_Constraints/ !RoleImplication | Deviation: Do not transform the _Role Implication_.|
 | RoleProhibition        |                                | Standart: Transform the _Role Prohibition_.|
