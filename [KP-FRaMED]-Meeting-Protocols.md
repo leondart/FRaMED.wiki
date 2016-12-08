@@ -6,7 +6,7 @@ This page helps to keep everyone up to date according to the development process
 
 * [X] Refactor dead code "RoleImpl.etl"
 * [X] Finish wikipage to show influence of feature model to transformation 
-* [ ] Realise some influences of feature to transformation
+* [X] Realise some influences of feature to transformation
 
 #Do. November-24 2016
 ##Assigned Tasks
