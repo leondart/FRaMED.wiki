@@ -53,8 +53,8 @@ The features _Dependent_, _On_Compartments_ and _On_Relationships_ are shown in 
 |                        | !Role_Constraints/ !RoleEquivalence | Deviation: Do not transform the _Role Equivalence_.| X |
 | RoleGroup              |                                | Standart: Transform the _Role Group_ with same name and group constraint. Invoke transformations for its child elements.||
 |                        | !Role_Constraints/ !Group_Constraints | Deviation: Do not transform the group constraint.||
-| RoleType               |                                | Standart: Transform _Role Types_ with same name, attributes and operations.|
-|                        | !Role_Types                    | Deviation: Do not transform _Role Types_.|
-|                        | !Role_Structure                | Deviation: Do not transform attributes and operations.|
-|                        | !Role_Properties               | Deviation: Do not transform attributes.|
-|                        | !Role_Behavior                 | Deviation: Do not transform operations.|
+| RoleType               |                                | Standart: Transform _Role Types_ with same name, attributes and operations.| X |
+|                        | !Role_Types                    | Deviation: Do not transform _Role Types_.| X |
+|                        | !Role_Structure                | Deviation: Do not transform attributes and operations.| X |
+|                        | !Role_Properties               | Deviation: Do not transform attributes.| X |
+|                        | !Role_Behavior                 | Deviation: Do not transform operations.| X |
