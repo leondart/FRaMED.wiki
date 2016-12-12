@@ -4,9 +4,9 @@ This page helps to keep everyone up to date according to the development process
 ##Assigned Tasks
 ###Kevin Kassin
 
-* [ ] Refactor Transformationen _Fulfillment_, _Compartment Type_ und _Group Constraint_ 
+* [X] Refactor Transformationen _Fulfillment_, _Compartment Type_ und _Group Constraint_ 
 * [ ] Implement features in Transformationen _Group Constraint_ und _Relationship_
-* [ ] Literatur zum Testen der Transformationen lesen
+* [ ] Read literature to find out how to test the transformation dependant on features 
 
 #Do. December-1 2016
 ##Assigned Tasks
