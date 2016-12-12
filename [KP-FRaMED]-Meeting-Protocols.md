@@ -5,7 +5,7 @@ This page helps to keep everyone up to date according to the development process
 ###Kevin Kassin
 
 * [X] Refactor transformations _Fulfillment_, _Compartment Type_ und _Group Constraint_ 
-* [ ] Implement features in transformations _Group Constraint_ und _Relationship_
+* [X] Implement features in transformations _Group Constraint_ und _Relationship_
 * [ ] Read literature to find out how to test the transformation dependant on features 
 
 #Do. December-1 2016
