@@ -1,5 +1,13 @@
 This page helps to keep everyone up to date according to the development process done during the complex lab _Software Technology/FRaMED_. Every meeting protocol should be uploaded here.
 
+#Do. December-8 2016
+##Assigned Tasks
+###Kevin Kassin
+
+* [ ] Refactor Transformationen _Fulfillment_, _Compartment Type_ und _Group Constraint_ 
+* [ ] Implement features in Transformationen _Group Constraint_ und _Relationship_
+* [ ] Literatur zum Testen der Transformationen lesen
+
 #Do. December-1 2016
 ##Assigned Tasks
 ###Kevin Kassin
