@@ -38,8 +38,8 @@ The features _Dependent_, _On_Compartments_ and _On_Relationships_ are not shown
 |                        | ~~!Parthood_Constraints~~ (Not yet implemented.) | |
 | TotalRelation/ CyclicRelation/ IrreflexiveRelation/ AcyclicRelation/ ReflexiveRelation | | Standart: Transform the intra relationship constraint with same source and target.| X |
 |                        | !Intra_Relationship_Constraint/ !Relationships/ !Relationship_Constraints | Deviation: Do not transform the intra relationship constraint.| X |
-| RelationshipExlusion / RelationshipImplication |        | Standart: Transform the inter relationship constraint with same source and target.|
-|                        | !Inter_Relationship_Constraints| Deviation: Do not transform the inter relationship constraint |
+| RelationshipExlusion / RelationshipImplication |        | Standart: Transform the inter relationship constraint with same source and target.| X |
+|                        | !Inter_Relationship_Constraints| Deviation: Do not transform the inter relationship constraint | X |
 | !RoleConstraint        |                                | Standart: Transforms any _Role Constraints_ with same source and target. | X |
 |                        | !Role_Constraints              | Deviation: Do not transform any _Role Constraints_. | X |
 |                        | !Role_Implication              | Deviation: Do not transform _Role Constraints_ of type _Role Implication_. | X |
