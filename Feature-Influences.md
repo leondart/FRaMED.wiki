@@ -46,11 +46,11 @@ The features _Dependent_, _On_Compartments_ and _On_Relationships_ are shown not
 |                        | !Role_Prohibtion               | Deviation: Do not transform _Role Constraints_ of type _Role Prohibition_. | X |
 |                        | !Role_Equivalence              | Deviation: Do not transform _Role Constraints_ of type _Role Equivalence_. | X |
 | RoleImplication        |                                | Standart: Transform the _Role Implication_.| X |
-|                        | !Role_Constraints/ !RoleImplication | Deviation: Do not transform the _Role Implication_.| X |
+|                        | !Role_Constraints/ !Role_Implication | Deviation: Do not transform the _Role Implication_.| X |
 | RoleProhibition        |                                | Standart: Transform the _Role Prohibition_.| X |
-|                        | !Role_Constraints/ !RoleProhibition | Deviation: Do not transform the _Role Prohibtion_.| X |
+|                        | !Role_Constraints/ !Role_Prohibition | Deviation: Do not transform the _Role Prohibtion_.| X |
 | RoleEquivalence        |                                | Standart: Transform the _Role Equivalence.| X |
-|                        | !Role_Constraints/ !RoleEquivalence | Deviation: Do not transform the _Role Equivalence_.| X |
+|                        | !Role_Constraints/ !Role_Equivalence | Deviation: Do not transform the _Role Equivalence_.| X |
 | RoleGroup              |                                | Standart: Transform the _Role Group_ with same name and group constraint. Invoke transformations for its child elements.||
 |                        | !Role_Constraints/ !Group_Constraints | Deviation: Do not transform the group constraint.||
 | RoleType               |                                | Standart: Transform _Role Types_ with same name, attributes and operations.| X |
