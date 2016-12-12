@@ -30,11 +30,11 @@ The features _Dependent_, _On_Compartments_ and _On_Relationships_ are shown not
 |                        | !Data_Types/ !Data_Type_Inheritance | Deviation: Do not transform the _Data Inheritance_ | X |
 | NaturalType            |                                | Standart: Transform the _Natural Type_ with same name, attributes and operations.| X |
 | Relationship           |                                | Standart: Transform the _Relationship_ with same name, source, target, cardinality, intra and inter relationship constraints.|
-|                        | !Relationships                 | Deviation: Do not transform _Relationship_.| | 
-|                        | !Relationship_Constraints      | Deviation: Do not transform cardinality, intra and inter relationship constraints.|
-|                        | !Relationship_Cardinality      | Deviation: Do not transform cardinality. |
-|                        | !Intra_Relationship_Constraints| Deviation: Do not transform intra relationship constraints.| 
-|                        | !Inter_Relationship_Constraints| Deviation: Do not transform inter relationship constraints.|
+|                        | !Relationships                 | Deviation: Do not transform _Relationship_.| X | 
+|                        | !Relationship_Constraints      | Deviation: Do not transform cardinality, intra and inter relationship constraints.| X |
+|                        | !Relationship_Cardinality      | Deviation: Do not transform cardinality. | |
+|                        | !Intra_Relationship_Constraints| Deviation: Do not transform intra relationship constraints.| X | 
+|                        | !Inter_Relationship_Constraints| Deviation: Do not transform inter relationship constraints.| X |
 |                        | ~~!Parthood_Constraints~~ (Not yet implemented.) | |
 | TotalRelation/ CyclicRelation/ IrreflexiveRelation/ AcyclicRelation/ ReflexiveRelation | | Standart: Transform the intra relationship constraint with same source and target.|
 |                        | !Intra_Relationship_Constraint/ !Relationships/ !Relationship_Constraints | Deviation: Do not transform the intra relationship constraint.|
