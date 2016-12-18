@@ -1,12 +1,19 @@
 This page helps to keep everyone up to date according to the development process done during the complex lab _Software Technology/FRaMED_. Every meeting protocol should be uploaded here.
 
+#Do. December-15 2016
+##Assigned Tasks
+###Kevin Kassin
+
+* [X] Read literature to find out how to automate tests for the transformation dependant on features
+* [ ] Start to implement solution for tests
+
 #Do. December-8 2016
 ##Assigned Tasks
 ###Kevin Kassin
 
 * [X] Refactor transformations _Fulfillment_, _Compartment Type_ und _Group Constraint_ 
 * [X] Implement features in transformations _Group Constraint_ und _Relationship_
-* [ ] Read literature to find out how to test the transformation dependant on features 
+* [X] Read literature to find out how to test the transformation dependant on features 
 
 #Do. December-1 2016
 ##Assigned Tasks
