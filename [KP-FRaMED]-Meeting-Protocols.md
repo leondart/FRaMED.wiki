@@ -8,6 +8,7 @@ This page helps to keep everyone up to date according to the development process
 * [ ] Start to implement solution for tests
     * [ ] Testgenerator
     * [ ] Create feature configurations by Feature IDE 
+
 #Do. December-8 2016
 ##Assigned Tasks
 ###Kevin Kassin
