@@ -11,8 +11,7 @@ This page helps to keep everyone up to date according to the development process
   * [ ] Change base of links (. to platform...)
   * [ ] Change string manipulation to model manipulation to create test cases
   * [ ] Trigger test case creation before load directory
-
-*[X] Upload crom_dia file of BaseTest
+* [X] Upload crom_dia file of BaseTest
 
 #Do. December-15 2016
 ##Assigned Tasks
