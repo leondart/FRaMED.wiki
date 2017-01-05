@@ -5,10 +5,10 @@ This page helps to keep everyone up to date according to the development process
 ###Kevin Kassin
 
 * [ ] Refactoring
-  * [ ] Rename packet testgeneration
+  * [X] Rename packet testgeneration
   * [ ] Check validity of configurations with featureIDE
   * [ ] Use a BitSet instead of a String to save configurations
-  * [ ] Change base of links (. to platform...)
+  * [X] Change base of links (. to platform...)
   * [ ] Change string manipulation to model manipulation to create test cases
   * [X] Trigger test case creation before load directory
 * [X] Upload crom_dia file of BaseTest
