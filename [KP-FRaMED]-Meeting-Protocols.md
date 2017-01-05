@@ -1,13 +1,26 @@
 This page helps to keep everyone up to date according to the development process done during the complex lab _Software Technology/FRaMED_. Every meeting protocol should be uploaded here.
 
+#Do. January-05 2017
+##Assigned Tasks
+###Kevin Kassin
+
+* [ ] Refactoring
+  * [ ] Rename packet testgeneration
+  * [ ] Check validity of configurations with featureIDE
+  * [ ] Use a BitSet instead of a String to save configurations
+  * [ ] Change base of links (. to platform...)
+  * [ ] Change string manipulation to model manipulation to create test cases
+  * [ ] Trigger test case creation before load directory
+*[X] Upload crom_dia file of BaseTest
+
 #Do. December-15 2016
 ##Assigned Tasks
 ###Kevin Kassin
 
 * [X] Read literature to find out how to automate tests for the transformation dependant on features
-* [ ] Start to implement solution for tests
-    * [ ] Testgenerator
-    * [ ] Create feature configurations by Feature IDE 
+* [X] Start to implement solution for tests
+    * [X] Testgenerator
+    * [X] Create feature configurations
 
 #Do. December-8 2016
 ##Assigned Tasks
