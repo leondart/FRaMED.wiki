@@ -7,7 +7,7 @@ This page helps to keep everyone up to date according to the development process
 * [ ] Refactoring
   * [X] Rename packet testgeneration
   * [ ] Check validity of configurations with featureIDE
-  * [ ] Use a BitSet instead of a String to save configurations
+  * [X] Use a BitSet instead of a String to save configurations
   * [X] Change base of links (. to platform...)
   * [ ] Change string manipulation to model manipulation to create test cases
   * [X] Trigger test case creation before load directory
