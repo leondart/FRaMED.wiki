@@ -1,13 +1,36 @@
 A summary of all rules used in FRaMED for EditPolicies
 
+Unused Configuration options:
+      RML_FEATURE_MODEL,
+      ROLE_TYPES, ROLE_STRUCTURE, , , ,
+      , , DEPENDENT, ON_COMPARTMENTS, ON_RELATIONSHIPS,
+      ROLE_CONSTRAINTS, ROLE_IMPLICATION, ROLE_PROHIBITION, ROLE_EQUIVALENCE, GROUP_CONSTRAINTS,
+      OCCURRENCE_CONSTRAINTS, , RELATIONSHIP_CONSTRAINTS, RELATIONSHIP_CARDINALITY,
+      , PARTHOOD_CONSTRAINTS, INTER_RELATIONSHIP_CONSTRAINTS,
+      COMPARTMENT_TYPES, , COMPARTMENT_PROPERTIES, COMPARTMENT_BEHAVIOR,
+      COMPARTMENT_INHERITANCE, PARTICIPANTS, CONTAINS_COMPARTMENTS,
+      PLAYABLE_BY_DEFINING_COMPARTMENT, DATA_TYPES, ,COMPARTMENT_STRUCTURE
+
 Trivial Pallete Entry Rules
 https://github.com/leondart/FRaMED/wiki/Palette-Entry-Visibility#step-in-table
 {|
-|  Description || EditPolicy || Code
+|  Configuration || Description || EditPolicy || Code
 |-
-|   When FULFILLMENT is set, show FULFILLMENT in pallete entry || FULFILLMENT ||  -
+|   RML_FEATURE_MODEL || - || - || -
 |-
-|  -  ||  - || -
+|   RELATIONSHIPS, INTRA_RELATIONSHIP_CONSTRAINTS || nur wenn aktiviert dürfen RELATIONSHIPS erzeugt werden || - || -
+|-
+|   PLAYERS (NATURALS, ROLES, COMPARTMENTS, DATES) || (von wo aus darf fullfilment gezogen werden) -> (wenn roles aktiviert, dann Compartments dürfen compartments spielen) || - || -
+|-
+|   ROLE_INHERITANCE || man darf vererbungspfeile ziehen (nur relevant für step in) || - || -
+|-
+|   ROLE_PROPERTIES, ROLE_BEHAVIOR || attribute/methoden dürfen aus der Pallete dahin ziehen zum entsprechenden role-type || - || -
+|-
+|   DATA_TYPE_INHERITANCE || Wenn Datatype-Inheritance aktiviert: vererbung zwischen -types || - || -
+|-
+|   PLAYABLE || When FULFILLMENT is set, show FULFILLMENT in pallete entry || FULFILLMENT ||  -
+|-
+|-  || -  ||  - || -
 |}
 
 More Complex rules
