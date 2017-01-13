@@ -7,9 +7,9 @@ The features _Dependent_, _On_Compartments_ and _On_Relationships_ are not shown
 |Transformationrule| Feature          | Transformation                                                            | Done |
 |:----------------:|:----------------:|:-------------------------------------------------------------------------:|:----:|
 | CompartmentType        |                                | Standart: Transform _Compartment Type_ with same name, attributes and operations. Invoke transformations for its child elements. | |
-|                        | !Compartment_Types/ !Compartment_Structure | Deviation: Do not transform atrributes and operations. | | 
-|                        | !Compartment_Properties        | Deviation: Do not transform attributes. | |  
-|                        | !Compartment_Behavior          | Deviation: Do not transform operations. | |    
+|                        | !Compartment_Types/ !Compartment_Structure | Deviation: Do not transform atrributes and operations. |X| 
+|                        | !Compartment_Properties        | Deviation: Do not transform attributes. |X|  
+|                        | !Compartment_Behavior          | Deviation: Do not transform operations. |X|    
 | DataType               |                                | Standart: Transform _Data Type_ with same name, attributes and operations. Invoke transformations for its child elements. | |  
 |                        | !Data_Types                    | Deviation: Do not transform _Data Type_. Do not invoke transformations for its child elements. | | 
 | Fulfillment            |                                | Standart: Transform the _Fulfillment_ with same source and targets. | | 
@@ -19,7 +19,7 @@ The features _Dependent_, _On_Compartments_ and _On_Relationships_ are not shown
 |                        | ~~Contains_Compartment~~ (not yet implemented)| | |
 |                        | !Compartments                  | Deviation: Do not transform _Fulfillments_ which source is a _Compartment Type_. | | 
 |                        | !Playable_by_Defining_Compartment | Deviation: Do not transform _Fulfillments_ which source equals its target. | | 
-|                        | !Dates                         | Deviation: Do not transform _Fulfillments_ which source is a _Data Type_. | | 
+|                        | !Dates                         | Deviation: Do not transform _Fulfillments_ which source is a _Data Type_. |X| 
 | Group                  |                                | Standart: Transform the _Group_ with same name. Invoke transformations for its childs elements. | | 
 | CompartmentInheritance |                                | Standart: Transform the _Inheritance_ with same source and target. | | 
 |                        | !Compartment_Types/ !Compartment_Structure/ !Compartment_Inheritance | Deviation: Do not transform the _Compartment Inheritance_. | | 
