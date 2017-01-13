@@ -46,16 +46,16 @@ The features _Dependent_, _On_Compartments_ and _On_Relationships_ are not shown
 |                        | !Role_Prohibtion               | Deviation: Do not transform _Role Constraints_ of type _Role Prohibition_. | | 
 |                        | !Role_Equivalence              | Deviation: Do not transform _Role Constraints_ of type _Role Equivalence_. | | 
 | RoleImplication        |                                | Standart: Transform the _Role Implication_.| | 
-|                        | !Role_Constraints/ !Role_Implication | Deviation: Do not transform the _Role Implication_.| | 
+|                        | !Role_Constraints/ !Role_Implication | Deviation: Do not transform the _Role Implication_.|X| 
 | RoleProhibition        |                                | Standart: Transform the _Role Prohibition_.| | 
-|                        | !Role_Constraints/ !Role_Prohibition | Deviation: Do not transform the _Role Prohibtion_.| | 
+|                        | !Role_Constraints/ !Role_Prohibition | Deviation: Do not transform the _Role Prohibtion_.|X| 
 | RoleEquivalence        |                                | Standart: Transform the _Role Equivalence.| | 
-|                        | !Role_Constraints/ !Role_Equivalence | Deviation: Do not transform the _Role Equivalence_.| | 
+|                        | !Role_Constraints/ !Role_Equivalence | Deviation: Do not transform the _Role Equivalence_.|X| 
 | RoleGroup              |                                | Standart: Transform the _Role Group_ with same name and group constraint. Invoke transformations for its child elements.| | 
 |                        | !Role_Constraints/ !Group_Constraints | Deviation: Do not transform the group constraint.| |
 | RoleType               |                                | Standart: Transform _Role Types_ with same name, attributes , operations and occurrence constraints.| |
-|                        | !Role_Types                    | Deviation: Do not transform _Role Types_.| | 
-|                        | !Role_Structure                | Deviation: Do not transform attributes and operations.| | 
-|                        | !Role_Properties               | Deviation: Do not transform attributes.| | 
-|                        | !Role_Behavior                 | Deviation: Do not transform operations.| | 
+|                        | !Role_Types                    | Deviation: Do not transform _Role Types_.|X| 
+|                        | !Role_Structure                | Deviation: Do not transform attributes and operations.|X| 
+|                        | !Role_Properties               | Deviation: Do not transform attributes.|X| 
+|                        | !Role_Behavior                 | Deviation: Do not transform operations.|X| 
 |                        | !Occurrence_Constraints        | Deviation: Do not transform the occurrence constraint | | 
