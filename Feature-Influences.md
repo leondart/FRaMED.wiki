@@ -6,7 +6,7 @@ The features _Dependent_, _On_Compartments_ and _On_Relationships_ are not shown
 
 |Transformationrule| Feature          | Transformation                                                            | Done |
 |:----------------:|:----------------:|:-------------------------------------------------------------------------:|:----:|
-| CompartmentType        |                                | Standart: Transform _Compartment Type_ with same name, attributes and operations. Invoke transformations for its child elements. | |
+| CompartmentType        |                                | Standart: Transform _Compartment Type_ with same name, attributes and operations. Invoke transformations for its child elements. |X|
 |                        | !Compartment_Types/ !Compartment_Structure | Deviation: Do not transform atrributes and operations. |X| 
 |                        | !Compartment_Properties        | Deviation: Do not transform attributes. |X|  
 |                        | !Compartment_Behavior          | Deviation: Do not transform operations. |X|    
