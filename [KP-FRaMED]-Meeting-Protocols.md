@@ -1,10 +1,20 @@
 This page helps to keep everyone up to date according to the development process done during the complex lab _Software Technology/FRaMED_. Every meeting protocol should be uploaded here.
 
+#Do. January-12 2017
+##Assigned Tasks
+###Kevin Kassin
+
+* [ ] Continue model manipulation test generator
+* [ ] Change links of created file, to work on travis
+* [ ] Add CompartmentInheritance to baseTest
+* [ ] Implement RoleInheritance correctly and add it to baseTest
+* [ ] Analyse 3 solutions for the selection of test case configuration
+
 #Do. January-05 2017
 ##Assigned Tasks
 ###Kevin Kassin
 
-* [ ] Refactoring
+* [X] Refactoring
   * [X] Rename packet testgeneration
   * [X] Check validity of configurations with featureIDE
   * [X] Use a BitSet instead of a String to save configurations
