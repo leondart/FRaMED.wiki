@@ -21,9 +21,9 @@ The features _Dependent_, _On_Compartments_ and _On_Relationships_ are not shown
 |                        | !Playable_by_Defining_Compartment | Deviation: Do not transform _Fulfillments_ which source equals its target. | | 
 |                        | !Dates                         | Deviation: Do not transform _Fulfillments_ which source is a _Data Type_. |X| 
 | Group                  |                                | Standart: Transform the _Group_ with same name. Invoke transformations for its childs elements. | | 
-| CompartmentInheritance |                                | Standart: Transform the _Inheritance_ with same source and target. | | 
+| CompartmentInheritance |                                | Standart: Transform the _Inheritance_ with same source and target. |X| 
 |                        | !Compartment_Types/ !Compartment_Structure/ !Compartment_Inheritance | Deviation: Do not transform the _Compartment Inheritance_. | | 
-| NaturalInheritance     |                                | Standart: Transform the _Inheritance_ with same source and target.| | 
+| NaturalInheritance     |                                | Standart: Transform the _Inheritance_ with same source and target.|X| 
 | RoleInheritance        |                                | Standart: Transform the _Inheritance_ with same source and target. | | 
 |                        | !Role_Types/ !Role_Structure/ !Role_Inheritance | Deviation: Do not transform the _Role Inheritance_. | | 
 | DataInheritance        |                                | Standart: Transform the _Inheritance_ with same source and target. | | 
