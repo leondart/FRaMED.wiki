@@ -4,7 +4,7 @@ This page helps to keep everyone up to date according to the development process
 ##Assigned Tasks
 ###Kevin Kassin
 
-* [ ] Continue model manipulation test generator
+* [ ] Continue implementing model manipulation test generator
 * [X] Change links of created file, to work on travis
 * [X] Add CompartmentInheritance to baseTest
 * [ ] Implement RoleInheritance correctly and add it to baseTest
