@@ -15,8 +15,8 @@ The features _Dependent_, _On_Compartments_ and _On_Relationships_ are not shown
 | Fulfillment            |                                | Standart: Transform the _Fulfillment_ with same source and targets. | | 
 |                        | !Playable / !Players           | Deviation: Do not transform any _Fulfillment_. | | 
 |                        | !Naturals                      | Deviation: Do not transform _Fulfillments_ which source is a _Natural Type_.| | 
-|                        | ~~!Roles~~ (Not yet implemented)| ~~Deviation: Do not transform _Fulfillments_ which source is a _Role_.~~ | | |
-|                        | ~~Contains_Compartment~~ (not yet implemented)| | |
+|                        | ~~!Roles~~ (Not yet implemented)| ~~Deviation: Do not transform _Fulfillments_ which source is a _Role_.~~ |X|
+|                        | ~~Contains_Compartment~~ (not yet implemented)| |X|
 |                        | !Compartments                  | Deviation: Do not transform _Fulfillments_ which source is a _Compartment Type_. | | 
 |                        | !Playable_by_Defining_Compartment | Deviation: Do not transform _Fulfillments_ which source equals its target. | | 
 |                        | !Dates                         | Deviation: Do not transform _Fulfillments_ which source is a _Data Type_. |X| 
