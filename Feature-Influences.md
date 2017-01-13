@@ -40,11 +40,11 @@ The features _Dependent_, _On_Compartments_ and _On_Relationships_ are not shown
 |                        | !Intra_Relationship_Constraint/ !Relationships/ !Relationship_Constraints | Deviation: Do not transform the intra relationship constraint.| | 
 | RelationshipExlusion / RelationshipImplication |        | Standart: Transform the inter relationship constraint with same source and target.| | 
 |                        | !Inter_Relationship_Constraints| Deviation: Do not transform the inter relationship constraint | | 
-| !RoleConstraint        |                                | Standart: Transforms any _Role Constraints_ with same source and target. | | 
+| !RoleConstraint        |                                | Standart: Transforms any _Role Constraints_ with same source and target. |X| 
 |                        | !Role_Constraints              | Deviation: Do not transform any _Role Constraints_. | |
-|                        | !Role_Implication              | Deviation: Do not transform _Role Constraints_ of type _Role Implication_. | | 
-|                        | !Role_Prohibtion               | Deviation: Do not transform _Role Constraints_ of type _Role Prohibition_. | | 
-|                        | !Role_Equivalence              | Deviation: Do not transform _Role Constraints_ of type _Role Equivalence_. | | 
+|                        | !Role_Implication              | Deviation: Do not transform _Role Constraints_ of type _Role Implication_. |X| 
+|                        | !Role_Prohibtion               | Deviation: Do not transform _Role Constraints_ of type _Role Prohibition_. |X| 
+|                        | !Role_Equivalence              | Deviation: Do not transform _Role Constraints_ of type _Role Equivalence_. |X| 
 | RoleImplication        |                                | Standart: Transform the _Role Implication_.|X| 
 |                        | !Role_Constraints/ !Role_Implication | Deviation: Do not transform the _Role Implication_.|X| 
 | RoleProhibition        |                                | Standart: Transform the _Role Prohibition_.|X| 
