@@ -7,7 +7,7 @@ This page helps to keep everyone up to date according to the development process
 * [X] Continue implementing model manipulation test generator
 * [X] Change links of created file, to work on travis
 * [X] Add CompartmentInheritance to baseTest
-* [ ] Implement RoleInheritance correctly and add it to baseTest
+* [X] Implement RoleInheritance correctly and add it to baseTest
 * [ ] Analyse 3 processes for the selection of test case configuration
 
 #Do. January-05 2017
