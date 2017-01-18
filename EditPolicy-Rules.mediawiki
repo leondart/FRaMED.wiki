@@ -16,8 +16,6 @@ Options used for pallete-configuration:
 {|
 |  Configuration || Description || EditPolicy || Comment
 |-
-|   RML_FEATURE_MODEL || - || - || -
-|-
 |   PLAYABLE_BY_DEFINING_COMPARTMENT || compartment darf zu sich selbst ein fulfillment machen || - || -
 |-
 |   CONTAINS_COMPARTMENTS || wenn man im step in view ist, dann dürfen compartments compartments spielen siehe ... || - || -
