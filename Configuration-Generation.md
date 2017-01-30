@@ -1,5 +1,7 @@
 This page explains how the configurations are generated to test the transformation depending on the framed features.
-This solution is a simplified method inspired by [1]. It uses requirements that can be seen in the table below. 
+This solution is a simplified method inspired by [1]. It uses requirements that can be seen in the table below. The requirements are tied to a configuration of its dependant feature. Features on which the require dont depend are marked with with a wild card *. An algorithm goes through a list of the requirements and constructs complete configurations of requirements that dont contradict each other. This is done until every requirement is used once.
+
+
 
 
 
