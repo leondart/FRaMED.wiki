@@ -27,10 +27,10 @@ An algorithm goes through a list of the requirements and constructs complete con
 |   18 | Data_Type_Inheritance                 |
 
 ##Requirements
-|Requirement| Description                                   | Dependat Configuration                       | 
-|:---------:|:---------------------------------------------:|:--------------------------------------------:|
-| R1        | Role properties and operation are transformed |   |
-
+|Requirement| Description                                       | Dependat Configuration                       | 
+|:---------:|:-------------------------------------------------:|:--------------------------------------------:|
+| R1        | Role properties and operation are transformed     | Role_Properties/ Role_Behavior |
+| R2        | Role properties and operation are not transformed | !(Role_Properties/ Role_Behavior) |
 
 
 
