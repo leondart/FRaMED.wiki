@@ -1,5 +1,5 @@
 This page explains how the configurations are generated to test the transformation depending on the framed features.
-This solution is a simplified method inspired by [1]. It uses requirements
+This solution is a simplified method inspired by [1]. It uses requirements that can be seen in the table below. 
 
 
 
