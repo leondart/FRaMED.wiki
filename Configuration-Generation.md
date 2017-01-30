@@ -1,14 +1,30 @@
 #Configuration Generation
 This page explains how the configurations are generated to test the transformation depending on the framed features.
 This solution is a simplified method inspired by [1]. It uses requirements that can be seen in the table _Requirements_ below. The requirements are tied to a configuration of its dependant feature. Features on which the require dont depend are not shown in the table. 
-An algorithm goes through a list of the requirements and constructs complete configurations of requirements that dont contradict each other. This is done until every requirement is used once. The algorithm uses a set of a reduced number of features. This list can be seen in the table _Reduced feature list_. 
+An algorithm goes through a list of the requirements and constructs complete configurations of requirements that dont contradict each other. This is done until every requirement is used once. The algorithm uses a set of a reduced number of features. This list can be seen in the table _Reduced feature list_. The value of the column _Index_ indicates the position of the feature in the string representation which is used in the source code.   
 
 ##Reduced feature list
-|Number| Feature                               |
+|Index | Feature                               |
 |:----:|:-------------------------------------:|
-|    0 |
-|    0 |
-|    0 |
+|    0 | Role_Properties/ Role_Behavior        |
+|    1 | Role_Properties/ Role_Behavior        |
+|    2 | Role_Properties/ Role_Behavior        |
+|    3 | Role_Properties/ Role_Behavior        |
+|    4 | Role_Properties/ Role_Behavior        |
+|    5 | Role_Properties/ Role_Behavior        |
+|    6 | Role_Properties/ Role_Behavior        |
+|    7 | Role_Properties/ Role_Behavior        |
+|    8 | Role_Properties/ Role_Behavior        |
+|    9 | Role_Properties/ Role_Behavior        |
+|   10 | Role_Properties/ Role_Behavior        |
+|   11 | Role_Properties/ Role_Behavior        |
+|   12 | Role_Properties/ Role_Behavior        |
+|   13 | Role_Properties/ Role_Behavior        |
+|   14 | Role_Properties/ Role_Behavior        |
+|   15 | Role_Properties/ Role_Behavior        |
+|   16 | Role_Properties/ Role_Behavior        |
+|   17 | Role_Properties/ Role_Behavior        |
+|   18 | Role_Properties/ Role_Behavior        |
 
 Role_Properties, Role_Behavior<br>
 	config[1] = Role_Inheritance<br>
