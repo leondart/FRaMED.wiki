@@ -1,5 +1,14 @@
 This page helps to keep everyone up to date according to the development process done during the complex lab _Software Technology/FRaMED_. Every meeting protocol should be uploaded here.
 
+#Do. January-26 2017
+##Assigned Tasks
+###Kevin Kassin
+
+* [ ] Create Wikipage about requirements used to generate configurations
+* [X] Complete dokumentation in code
+* [X] Add corner cases and one additional requirement for relationships
+* [ ] Analyse 3 processes for the selection of test case configuration 
+
 #Do. January-12 2017
 ##Assigned Tasks
 ###Kevin Kassin
