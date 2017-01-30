@@ -7,44 +7,24 @@ An algorithm goes through a list of the requirements and constructs complete con
 |Index | Feature                               |
 |:----:|:-------------------------------------:|
 |    0 | Role_Properties/ Role_Behavior        |
-|    1 | Role_Properties/ Role_Behavior        |
-|    2 | Role_Properties/ Role_Behavior        |
-|    3 | Role_Properties/ Role_Behavior        |
-|    4 | Role_Properties/ Role_Behavior        |
-|    5 | Role_Properties/ Role_Behavior        |
-|    6 | Role_Properties/ Role_Behavior        |
-|    7 | Role_Properties/ Role_Behavior        |
-|    8 | Role_Properties/ Role_Behavior        |
-|    9 | Role_Properties/ Role_Behavior        |
-|   10 | Role_Properties/ Role_Behavior        |
-|   11 | Role_Properties/ Role_Behavior        |
-|   12 | Role_Properties/ Role_Behavior        |
-|   13 | Role_Properties/ Role_Behavior        |
-|   14 | Role_Properties/ Role_Behavior        |
-|   15 | Role_Properties/ Role_Behavior        |
-|   16 | Role_Properties/ Role_Behavior        |
-|   17 | Role_Properties/ Role_Behavior        |
-|   18 | Role_Properties/ Role_Behavior        |
-
-Role_Properties, Role_Behavior<br>
-	config[1] = Role_Inheritance<br>
-	config[2] = Compartments<br>
-	config[3] = Dates<br>
-	config[4] = Role_Implication<br>
-	config[5] = Role_Prohibtion<br>
-	config[6] = Role_Equivalence<br>
-	config[7] = Group_Constraints<br>
-	config[8] = Occurence_Constraints<br>
-	config[9] = Relationship<br>
-	config[10] = Relationship_Cardinality<br>
-	config[11] = Intra_Relationship_Constraints<br>
-	config[12] = Inter_Relationship_Constraints<br>
-	config[13] = Compartment_Types<br>
-	config[14] = Compartment_Properties, Compartment_Behavior<br>
-	config[15] = Compartment_Inheritance<br>
-	config[16] = Playable_By_Defining_Compartment<br>
-	config[17] = Data_Types<br>
-	config[18] = Data_Type_Inheritance
+|    1 | Role_Inheritance                      |
+|    2 | Compartments                          |
+|    3 | Dates                                 |
+|    4 | Role_Implication                      |
+|    5 | Role_Prohibtion                       |
+|    6 | Role_Equivalence                      |
+|    7 | Group_Constraints                     |
+|    8 | Occurence_Constraints                 |
+|    9 | Relationship                          |
+|   10 | Relationship_Cardinality              |
+|   11 | Intra_Relationship_Constraints        |
+|   12 | Inter_Relationship_Constraints        |
+|   13 | Compartment_Types                     |
+|   14 | Compartment_Properties/ Compartment_Behavior |
+|   15 | Compartment_Inheritance               |
+|   16 | Playable_By_Defining_Compartment      |
+|   17 | Data_Types                            |
+|   18 | Data_Type_Inheritance                 |
 
 ##Requirements
 |Requirement| Description                                   | Dependat Configuration                       | 
