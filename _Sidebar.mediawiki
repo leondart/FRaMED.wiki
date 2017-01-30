@@ -7,7 +7,7 @@
 **[[Palette Entry Visibility]]
 **[[[KP FRaMED] Meeting Protocols|Team Meeting Protocols]]
 **[[Feature Influences]]
-**[[configuration generation]]
+**[[Configuration Generation]]
 *[[users|For Users]]
 **[[Beginners Introduction]]
 **[[Installation via Updatesite]]
