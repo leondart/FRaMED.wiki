@@ -26,12 +26,15 @@ An algorithm goes through a list of the requirements and constructs complete con
 |   18 | Data_Type_Inheritance                 |
 
 ##Requirements
-|Requirement| Description                                       | Dependat Configuration                       | 
+|Requirement| Description                                       | Dependant Configuration                       | 
 |:---------:|:-------------------------------------------------:|:--------------------------------------------:|
 | R1        | Role properties and operation are transformed     | Role_Properties/ Role_Behavior |
 | R2        | Role properties and operation are not transformed | !(Role_Properties/ Role_Behavior) |
-
-
+| R3        | Role inheritances are transformed                 | Role_Inheritance |
+| R4        | Role inheritances are not transformed             | !(Role_Inheritance) |
+| R5        | Fulfillments with compartment types as player are transformed | Compartments && Compartment_Types |
+| R6_1      | Fulfillments with compartment types as player are not transformed | !(Compartments) && Compartment_Types |
+| R6_2      |                                                   | !(Compartments) && !(Compartment_Types) |
 
 
 
