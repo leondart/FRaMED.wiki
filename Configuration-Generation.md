@@ -44,8 +44,15 @@ An algorithm goes through a list of the requirements and constructs complete con
 | R11       | Role prohibitions are transformed                 | Role_Prohibtion                              |
 | R12       | Role prohibitions are not transformed             | !(Role_Prohibtion)                           |
 | R13       | Role equivalences are transformed                 | _same as R9_                                 |
-| R14_1     | Role equivalences are not transformed             | _same as R10_2_                                 |
-| R14_2     |                                                   | _same as R10_1_                                 |
+| R14_1     | Role equivalences are not transformed             | _same as R10_2_                              |
+| R14_2     |                                                   | _same as R10_1_                              |
+
+| R14_2     |                                                   | _same as R10_1_                              |
+| R14_2     |                                                   | _same as R10_1_                              |
+| R14_2     |                                                   | _same as R10_1_                              |
+| R14_2     |                                                   | _same as R10_1_                              |
+| R14_2     |                                                   | _same as R10_1_                              |
+| R14_2     |                                                   | _same as R10_1_                              |
 
 [1] K.D. Scheidemann, Optimizing the selection of representative configurations in
 verification of evolving product lines of distributed embedded systems, in:
