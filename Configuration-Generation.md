@@ -1,4 +1,3 @@
-#Configuration Generation
 This page explains how the configurations are generated to test the transformation depending on the framed features.
 This solution is a simplified method inspired by [1]. It uses requirements that can be seen in the table _Requirements_ below. The requirements are tied to a configuration of its dependant feature. Features on which the require dont depend are not shown in the table. 
 An algorithm goes through a list of the requirements and constructs complete configurations of requirements that dont contradict each other. This is done until every requirement is used once. The algorithm uses a set of a reduced number of features. This list can be seen in the table _Reduced feature list_. The value of the column _Index_ indicates the position of the feature in the string representation which is used in the source code.   
