@@ -58,8 +58,28 @@ An algorithm goes through a list of the requirements and constructs complete con
 | R19_6     |                                                   | Relationship & <br>Relationship_Cardinality &                              <br>!(Intra_Relationship_Constraints) & <br>Inter_Relationship_Constraints |
 | R19_7     |                                                   | Relationship & <br>Relationship_Cardinality &                              <br>Intra_Relationship_Constraints & <br>!(Inter_Relationship_Constraints) |
 | R19_8     |                                                   | Relationship & <br>Relationship_Cardinality &                              <br>Intra_Relationship_Constraints & <br>Inter_Relationship_Constraints |
+| R20     | Relationships are not transformed                 | !(Relationship) & !(Relationship_Cardinality) &                              !(Intra_Relationship_Constraints) & !(Inter_Relationship_Constraints) |
+| R21       | Relationship cardinalities are transformed        | Relationship & Relationship_Cardinality      |
+| R22_1     | Relationship cardinalities are not transformed    | !(Relationship) & !(Relationship_Cardinality)|
+| R22_2     |                                                   | Relationship & !(Relationship_Cardinality)   |
+| R23       | intra relationship constraints are transformed    | Relationship & Intra_Relationship_Constraints      |
+| R24_1     | intra relationship constraints are not transformed| !(Relationship) & !(Intra_Relationship_Constraints)|
+| R24_2     |                                                   | Relationship & !(Intra_Relationship_Constraints)   |
+| R25       | inter relationship constraints are transformed    | Relationship & Inter_Relationship_Constraints      |
+| R26_1     | inter relationship constraints are not transformed| !(Relationship) & !(Inter_Relationship_Constraints)|
+| R26_2     |                                                   | Relationship & !(Inter_Relationship_Constraints)   |
 
-| R20     | Relationships are not transformed                 | !(Relationship) & !(Relationship_Cardinality) &                              !(Intra_Relationship_Constraints) & Inter_Relationship_Constraints |
+
+
+| R27       | compartment type attributes and operations are transformed | Compartment_Types & Compartment_Properties/ Compartment_Behavior |
+| R28_1     | compartment type attributes and operations are not transformed| !(Compartment_Types) & <br>!(Compartment_Properties/ Compartment_Behavior) |
+| R28_2     |                                                   | _same as R10_1_                              |
+| R14_2     |                                                   | _same as R10_1_                              |
+| R14_2     |                                                   | _same as R10_1_                              |
+| R14_2     |                                                   | _same as R10_1_                              |
+| R14_2     |                                                   | _same as R10_1_                              |
+| R14_2     |                                                   | _same as R10_1_                              |
+| R14_2     |                                                   | _same as R10_1_                              |
 | R14_2     |                                                   | _same as R10_1_                              |
 | R14_2     |                                                   | _same as R10_1_                              |
 | R14_2     |                                                   | _same as R10_1_                              |
