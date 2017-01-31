@@ -32,12 +32,17 @@ An algorithm goes through a list of the requirements and constructs complete con
 | R2        | Role properties and operation are not transformed | !(Role_Properties/ Role_Behavior) |
 | R3        | Role inheritances are transformed                 | Role_Inheritance |
 | R4        | Role inheritances are not transformed             | !(Role_Inheritance) |
-| R5        | Fulfillments with compartment types as player are transformed | Compartments && Compartment_Types |
-| R6_1      | Fulfillments with compartment types as player are not transformed | !(Compartments) && Compartment_Types |
-| R6_2      |                                                   | !(Compartments) && !(Compartment_Types) |
-
-
-
+| R5        | Fulfillments with compartment types as player are transformed | Compartments & Compartment_Types |
+| R6_1      | Fulfillments with compartment types as player are not transformed | !(Compartments) & !(Compartment_Types)|
+| R6_2      |                                                   | !(Compartments) & Compartment_Types |
+| R7        | Fulfillments with data types as player are transformed | Dates & Data_Types |
+| R8_1      | Fulfillments with data types as player are not transformed | !(Dates) & !(Data_Types)  |
+| R8_2      |                                                   | !(Dates) & Data_Types |
+| R9        | Role implications are transformed                 | Role_Implication & Role_Equivalence |
+| R10_1     | Role implications are not transformed             | !(Role_Implication) & !(Role_Equivalence) |
+| R10_2     |                                                   | !(Role_Implication) & Role_Equivalence |
+| R11       | Role prohibitions are transformed                 | Role_Prohibtion |
+| R12       | Role prohibitions are not transformed             | !(Role_Prohibtion) |
 
 
 
