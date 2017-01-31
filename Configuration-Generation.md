@@ -33,7 +33,7 @@ An algorithm goes through a list of the requirements and constructs complete con
 | R3        | Role inheritances are transformed                 | Role_Inheritance |
 | R4        | Role inheritances are not transformed             | !(Role_Inheritance) |
 | R5        | Fulfillments with compartment types as player are transformed | Compartments & Compartment_Types |
-| R6_1      | Fulfillments with compartment types as player are not transformed | !(Compartments) & !(Compartment_Types)|
+| R6_1      | Fulfillments with compartment types as player are not transformed | !(Compartments) & <br>!(Compartment_Types)|
 | R6_2      |                                                   | !(Compartments) & Compartment_Types |
 | R7        | Fulfillments with data types as player are transformed | Dates & Data_Types |
 | R8_1      | Fulfillments with data types as player are not transformed | !(Dates) & !(Data_Types)  |
