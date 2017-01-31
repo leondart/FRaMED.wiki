@@ -27,7 +27,7 @@ An algorithm goes through a list of the requirements and constructs complete con
 
 ##Requirements
 |Requirement| Description                       | Dependant Configuration                                      | 
-|:---------:|:---------------------------------:|:------------------------------------------------------------:|
+|:------:|:---------------------------------:|:------------------------------------------------------------:|
 | R1        | Role properties and operation are transformed     | Role_Properties/ Role_Behavior               |
 | R2        | Role properties and operation are not transformed | !(Role_Properties/ Role_Behavior)            |
 | R3        | Role inheritances are transformed                 | Role_Inheritance                             |
