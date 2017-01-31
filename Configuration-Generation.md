@@ -28,23 +28,24 @@ An algorithm goes through a list of the requirements and constructs complete con
 ##Requirements
 |Requirement| Description                                       | Dependant Configuration                       | 
 |:---------:|:-------------------------------------------------:|:--------------------------------------------:|
-| R1        | Role properties and operation are transformed     | Role_Properties/ Role_Behavior |
-| R2        | Role properties and operation are not transformed | !(Role_Properties/ Role_Behavior) |
-| R3        | Role inheritances are transformed                 | Role_Inheritance |
-| R4        | Role inheritances are not transformed             | !(Role_Inheritance) |
+| R1        | Role properties and operation are transformed     | Role_Properties/ Role_Behavior               |
+| R2        | Role properties and operation are not transformed | !(Role_Properties/ Role_Behavior)            |
+| R3        | Role inheritances are transformed                 | Role_Inheritance                             |
+| R4        | Role inheritances are not transformed             | !(Role_Inheritance)                          |
 | R5        | Fulfillments with compartment types as player are transformed | Compartments & Compartment_Types |
 | R6_1      | Fulfillments with compartment types as player are not transformed | !(Compartments) & <br>!(Compartment_Types)|
-| R6_2      |                                                   | !(Compartments) & Compartment_Types |
-| R7        | Fulfillments with data types as player are transformed | Dates & Data_Types |
-| R8_1      | Fulfillments with data types as player are not transformed | !(Dates) & !(Data_Types)  |
-| R8_2      |                                                   | !(Dates) & Data_Types |
-| R9        | Role implications are transformed                 | Role_Implication & Role_Equivalence |
-| R10_1     | Role implications are not transformed             | !(Role_Implication) & <br>!(Role_Equivalence) |
-| R10_2     |                                                   | !(Role_Implication) & Role_Equivalence |
-| R11       | Role prohibitions are transformed                 | Role_Prohibtion |
-| R12       | Role prohibitions are not transformed             | !(Role_Prohibtion) |
-
-
+| R6_2      |                                                   | !(Compartments) & Compartment_Types          |
+| R7        | Fulfillments with data types as player are transformed | Dates & Data_Types                      |
+| R8_1      | Fulfillments with data types as player are not transformed | !(Dates) & !(Data_Types)            |
+| R8_2      |                                                   | !(Dates) & Data_Types                        |
+| R9        | Role implications are transformed                 | Role_Implication & Role_Equivalence          |
+| R10_1     | Role implications are not transformed             | !(Role_Implication) & <br>!(Role_Equivalence)|
+| R10_2     |                                                   | !(Role_Implication) & Role_Equivalence       | 
+| R11       | Role prohibitions are transformed                 | Role_Prohibtion                              |
+| R12       | Role prohibitions are not transformed             | !(Role_Prohibtion)                           |
+| R13       | Role equivalences are transformed                 | _same as R9_                                 |
+| R14_1     | Role equivalences are not transformed             | _same as R10_2_                                 |
+| R14_2     |                                                   | _same as R10_1_                                 |
 
 [1] K.D. Scheidemann, Optimizing the selection of representative configurations in
 verification of evolving product lines of distributed embedded systems, in:
