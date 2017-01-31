@@ -26,7 +26,7 @@ An algorithm goes through a list of the requirements and constructs complete con
 |   18 | Data_Type_Inheritance                 |
 
 ##Requirements
-|Requirement| Description                       | Dependant_Configuration__                       | 
+|Requirement| Description                       | Dependant Configuration                       | 
 |:---------:|:---------------------------------:|:------------------------------------------------------------:|
 | R1        | Role properties and operation are transformed     | Role_Properties/ Role_Behavior               |
 | R2        | Role properties and operation are not transformed | !(Role_Properties/ Role_Behavior)            |
@@ -58,7 +58,7 @@ An algorithm goes through a list of the requirements and constructs complete con
 | R19_6     |                                                   | Relationship & <br>Relationship_Cardinality &                              <br>!(Intra_Relationship_Constraints) & <br>Inter_Relationship_Constraints |
 | R19_7     |                                                   | Relationship & <br>Relationship_Cardinality &                              <br>Intra_Relationship_Constraints & <br>!(Inter_Relationship_Constraints) |
 | R19_8     |                                                   | Relationship & <br>Relationship_Cardinality &                              <br>Intra_Relationship_Constraints & <br>Inter_Relationship_Constraints |
-| R20     | Relationships are not transformed                 | !(Relationship) & <br>!(Relationship_Cardinality) &                              !(Intra_Relationship_Constraints) & !(Inter_Relationship_Constraints) |
+| R20     | Relationships are not transformed                 | !(Relationship) & <br>!(Relationship_Cardinality) &                              <br>!(Intra_Relationship_Constraints) & <br>!(Inter_Relationship_Constraints) |
 | R21       | Relationship cardinalities are transformed        | Relationship & Relationship_Cardinality      |
 | R22_1     | Relationship cardinalities are not transformed    | !(Relationship) & <br>!(Relationship_Cardinality)|
 | R22_2     |                                                   | Relationship & <br>!(Relationship_Cardinality)   |
