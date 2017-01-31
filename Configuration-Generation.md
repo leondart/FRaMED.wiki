@@ -68,19 +68,17 @@ An algorithm goes through a list of the requirements and constructs complete con
 | R25       | inter relationship constraints are transformed    | Relationship & Inter_Relationship_Constraints      |
 | R26_1     | inter relationship constraints are not transformed| !(Relationship) & !(Inter_Relationship_Constraints)|
 | R26_2     |                                                   | Relationship & !(Inter_Relationship_Constraints)   |
-
-
-
 | R27       | compartment type attributes and operations are transformed | Compartment_Types & Compartment_Properties/ Compartment_Behavior |
 | R28_1     | compartment type attributes and operations are not transformed| !(Compartment_Types) & <br>!(Compartment_Properties/ Compartment_Behavior) |
-| R28_2     |                                                   | _same as R10_1_                              |
-| R14_2     |                                                   | _same as R10_1_                              |
-| R14_2     |                                                   | _same as R10_1_                              |
-| R14_2     |                                                   | _same as R10_1_                              |
-| R14_2     |                                                   | _same as R10_1_                              |
-| R14_2     |                                                   | _same as R10_1_                              |
-| R14_2     |                                                   | _same as R10_1_                              |
-| R14_2     |                                                   | _same as R10_1_                              |
+| R28_2     |                                                   | Compartment_Types & <br>!(Compartment_Properties/ Compartment_Behavior) |
+| R29       | compartment inheritance are transformed           | Compartment_Types & Compartment_Inheritance  |
+| R30_1     | compartment inheritance are not transformed       | !(Compartment_Types) & !(Compartment_Inheritance) |
+| R30_2     |                                                   | Compartment_Types & !(Compartment_Inheritance) |
+| R31       | fulfillments of compartment to its self are transformed | Compartments & Compartment_Types & Playable_By_Defining_Compartment |
+| R32_1     | fulfillments of compartment to its self are not transformed | !(Compartments) & !(Compartment_Types) & !(Playable_By_Defining_Compartment) |
+| R32_2     |                                                   | !(Compartments) & Compartment_Types & !(Playable_By_Defining_Compartment) |
+| R32_3     |                                                   | Compartments & Compartment_Types & !(Playable_By_Defining_Compartment) |
+
 | R14_2     |                                                   | _same as R10_1_                              |
 | R14_2     |                                                   | _same as R10_1_                              |
 | R14_2     |                                                   | _same as R10_1_                              |
