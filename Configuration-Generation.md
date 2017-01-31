@@ -46,7 +46,20 @@ An algorithm goes through a list of the requirements and constructs complete con
 | R13       | Role equivalences are transformed                 | _same as R9_                                 |
 | R14_1     | Role equivalences are not transformed             | _same as R10_2_                              |
 | R14_2     |                                                   | _same as R10_1_                              |
+| R15       | Group constraints are transformed                 | Group_Constraints                            |
+| R16       | Group constraints are not transformed             | !(Group_Constraints)                         |
+| R17       | Occurrence constraints are transformed            | Occurence_Constraints                        |
+| R18       | Occurrence constraints are not transformed        | !(Occurence_Constraints)                     |
+| R19_1     | Relationships are transformed                     | Relationship & !(Relationship_Cardinality) &                              !(Intra_Relationship_Constraints) & !(Inter_Relationship_Constraints) |
+| R19_2     |                                                   | Relationship & !(Relationship_Cardinality) &                              !(Intra_Relationship_Constraints) & Inter_Relationship_Constraints |
+| R19_3     |                                                   | Relationship & !(Relationship_Cardinality) &                              Intra_Relationship_Constraints & !(Inter_Relationship_Constraints) |
+| R19_4     |                                                   | Relationship & !(Relationship_Cardinality) &                              Intra_Relationship_Constraints & Inter_Relationship_Constraints |
+| R19_5     |                                                   | Relationship & Relationship_Cardinality &                              !(Intra_Relationship_Constraints) & !(Inter_Relationship_Constraints) |
+| R19_6     |                                                   | Relationship & Relationship_Cardinality &                              !(Intra_Relationship_Constraints) & Inter_Relationship_Constraints |
+| R19_7     |                                                   | Relationship & Relationship_Cardinality &                              Intra_Relationship_Constraints & !(Inter_Relationship_Constraints) |
+| R19_8     |                                                   | Relationship & Relationship_Cardinality &                              Intra_Relationship_Constraints & Inter_Relationship_Constraints |
 
+| R20     | Relationships are not transformed                 | !(Relationship) & !(Relationship_Cardinality) &                              !(Intra_Relationship_Constraints) & Inter_Relationship_Constraints |
 | R14_2     |                                                   | _same as R10_1_                              |
 | R14_2     |                                                   | _same as R10_1_                              |
 | R14_2     |                                                   | _same as R10_1_                              |
