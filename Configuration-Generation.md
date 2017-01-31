@@ -58,32 +58,34 @@ An algorithm goes through a list of the requirements and constructs complete con
 | R19_6     |                                                   | Relationship & <br>Relationship_Cardinality &                              <br>!(Intra_Relationship_Constraints) & <br>Inter_Relationship_Constraints |
 | R19_7     |                                                   | Relationship & <br>Relationship_Cardinality &                              <br>Intra_Relationship_Constraints & <br>!(Inter_Relationship_Constraints) |
 | R19_8     |                                                   | Relationship & <br>Relationship_Cardinality &                              <br>Intra_Relationship_Constraints & <br>Inter_Relationship_Constraints |
-| R20     | Relationships are not transformed                 | !(Relationship) & !(Relationship_Cardinality) &                              !(Intra_Relationship_Constraints) & !(Inter_Relationship_Constraints) |
+| R20     | Relationships are not transformed                 | !(Relationship) & <br>!(Relationship_Cardinality) &                              !(Intra_Relationship_Constraints) & !(Inter_Relationship_Constraints) |
 | R21       | Relationship cardinalities are transformed        | Relationship & Relationship_Cardinality      |
-| R22_1     | Relationship cardinalities are not transformed    | !(Relationship) & !(Relationship_Cardinality)|
-| R22_2     |                                                   | Relationship & !(Relationship_Cardinality)   |
-| R23       | intra relationship constraints are transformed    | Relationship & Intra_Relationship_Constraints      |
-| R24_1     | intra relationship constraints are not transformed| !(Relationship) & !(Intra_Relationship_Constraints)|
-| R24_2     |                                                   | Relationship & !(Intra_Relationship_Constraints)   |
-| R25       | inter relationship constraints are transformed    | Relationship & Inter_Relationship_Constraints      |
-| R26_1     | inter relationship constraints are not transformed| !(Relationship) & !(Inter_Relationship_Constraints)|
-| R26_2     |                                                   | Relationship & !(Inter_Relationship_Constraints)   |
-| R27       | compartment type attributes and operations are transformed | Compartment_Types & Compartment_Properties/ Compartment_Behavior |
-| R28_1     | compartment type attributes and operations are not transformed| !(Compartment_Types) & <br>!(Compartment_Properties/ Compartment_Behavior) |
+| R22_1     | Relationship cardinalities are not transformed    | !(Relationship) & <br>!(Relationship_Cardinality)|
+| R22_2     |                                                   | Relationship & <br>!(Relationship_Cardinality)   |
+| R23       | Intra relationship constraints are transformed    | Relationship & Intra_Relationship_Constraints      |
+| R24_1     | Intra relationship constraints are not transformed| !(Relationship) & <br>!(Intra_Relationship_Constraints)|
+| R24_2     |                                                   | Relationship & <br>!(Intra_Relationship_Constraints)   |
+| R25       | Inter relationship constraints are transformed    | Relationship & Inter_Relationship_Constraints      |
+| R26_1     | Inter relationship constraints are not transformed| !(Relationship) & <br>!(Inter_Relationship_Constraints)|
+| R26_2     |                                                   | Relationship & <br>!(Inter_Relationship_Constraints)   |
+| R27       | Compartment type attributes and operations are transformed | Compartment_Types & Compartment_Properties/ Compartment_Behavior |
+| R28_1     | Compartment type attributes and operations are not transformed| !(Compartment_Types) & <br>!(Compartment_Properties/ Compartment_Behavior) |
 | R28_2     |                                                   | Compartment_Types & <br>!(Compartment_Properties/ Compartment_Behavior) |
-| R29       | compartment inheritance are transformed           | Compartment_Types & Compartment_Inheritance  |
-| R30_1     | compartment inheritance are not transformed       | !(Compartment_Types) & !(Compartment_Inheritance) |
-| R30_2     |                                                   | Compartment_Types & !(Compartment_Inheritance) |
-| R31       | fulfillments of compartment to its self are transformed | Compartments & Compartment_Types & Playable_By_Defining_Compartment |
-| R32_1     | fulfillments of compartment to its self are not transformed | !(Compartments) & !(Compartment_Types) & !(Playable_By_Defining_Compartment) |
-| R32_2     |                                                   | !(Compartments) & Compartment_Types & !(Playable_By_Defining_Compartment) |
-| R32_3     |                                                   | Compartments & Compartment_Types & !(Playable_By_Defining_Compartment) |
-
-| R14_2     |                                                   | _same as R10_1_                              |
-| R14_2     |                                                   | _same as R10_1_                              |
-| R14_2     |                                                   | _same as R10_1_                              |
-| R14_2     |                                                   | _same as R10_1_                              |
-| R14_2     |                                                   | _same as R10_1_                              |
+| R29       | Compartment inheritance are transformed           | Compartment_Types & Compartment_Inheritance  |
+| R30_1     | Compartment inheritance are not transformed       | !(Compartment_Types) & <br>!(Compartment_Inheritance) |
+| R30_2     |                                                   | Compartment_Types & <br>!(Compartment_Inheritance) |
+| R31       | Fulfillments of compartment to its self are transformed | Compartments & Compartment_Types & Playable_By_Defining_Compartment |
+| R32_1     | Fulfillments of compartment to its self are not transformed | !(Compartments) & <br>!(Compartment_Types) & <br>!(Playable_By_Defining_Compartment) |
+| R32_2     |                                                   | !(Compartments) & Compartment_Types & <br>!(Playable_By_Defining_Compartment) |
+| R32_3     |                                                   | Compartments & Compartment_Types & <br>!(Playable_By_Defining_Compartment) |
+| R33_1     | Data types are transformed                        | Data_Types & Data_Type_Inheritance           |
+| R33_2     |                                                   | Data_Types & !(Data_Type_Inheritance)        |
+| R34       | Data types are not transformed                    | !(Data_Types) & !(Data_Type_Inheritance)     |
+| R35       | Data type inheritance are transformed             | _same as R33_1_                              |
+| R36_1     | Data type inheritance are not transformed         | _same as R34_                                |
+| R36_2     |                                                   | _same as R33_2_                              |
+| R37_1     | corner case                                       | _all features chosen_                        |
+| R37_2     |                                                   | _no features chosen_                         |
 
 [1] K.D. Scheidemann, Optimizing the selection of representative configurations in
 verification of evolving product lines of distributed embedded systems, in:
