@@ -76,9 +76,9 @@ An algorithm goes through a list of the requirements and constructs complete con
 | R30_2     |                                                   | Compartment_Types & <br>!(Compartment_Inheritance) |
 | R31       | Fulfillments of compartment to its self are transformed | Compartments & Compartment_Types & Playable_By_Defining_Compartment |
 | R32_1     | Fulfillments of compartment to its self are not transformed | !(Compartments) & <br>!(Compartment_Types) & <br>!(Playable_By_Defining_Compartment) |
-| R32_2     |                                                   | !(Compartments) & Compartment_Types & <br>!(Playable_By_Defining_Compartment) |
-| R32_3     |                                                   | Compartments & Compartment_Types & <br>!(Playable_By_Defining_Compartment) |
-| R33_1     | Data types are transformed                        | Data_Types & Data_Type_Inheritance           |
+| R32_2     |                                                   | !(Compartments) & <br>Compartment_Types & <br>!(Playable_By_Defining_Compartment) |
+| R32_3     |                                                   | Compartments & <br>Compartment_Types & <br>!(Playable_By_Defining_Compartment) |
+| R33_1     | Data types are transformed                        | Data_Types & <br>Data_Type_Inheritance           |
 | R33_2     |                                                   | Data_Types & !(Data_Type_Inheritance)        |
 | R34       | Data types are not transformed                    | !(Data_Types) & !(Data_Type_Inheritance)     |
 | R35       | Data type inheritance are transformed             | _same as R33_1_                              |
