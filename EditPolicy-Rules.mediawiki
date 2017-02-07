@@ -46,5 +46,5 @@ Options used for pallete-configuration:
 |-
 |        when the parent of a model is a compartmenttype or a rolegroup only roletype and rolegroup instances can be added ||  - || -
 |-
-|  when the parent of a model is a group or the model is the root model than only naturaltype, compartmenttype and group  instances can be added to the model ||  - || -
+|  when the parent of a model is a group or the model is the root model then only naturaltype, compartmenttype and group  instances can be added to the model ||  - || -
 |}
