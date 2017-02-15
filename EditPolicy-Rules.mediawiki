@@ -18,7 +18,7 @@ Options used for pallete-configuration:
 |-
 |   PLAYABLE_BY_DEFINING_COMPARTMENT || compartment darf zu sich selbst ein fulfillment machen || 1 || -
 |-
-|   CONTAINS_COMPARTMENTS || wenn man im step in view ist, dann dürfen compartments compartments spielen siehe ... || 2 || anders formuliert: wenn man nicht im stepIn ist, dann dürfen C nicht C spielen
+|   CONTAINS_COMPARTMENTS || wenn man im step in view ist, dann dürfen compartments compartments spielen siehe ... || 2 || anders formuliert: C darf C nur spielen, wenn in stepIn
 |-
 |   COMPARTMENT_STRUCTURE || wenn aktiviert, dann dürfen properties /operations darein gezogen werden || 3 || -
 |-
