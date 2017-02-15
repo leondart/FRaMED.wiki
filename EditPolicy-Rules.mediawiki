@@ -16,23 +16,21 @@ Options used for pallete-configuration:
 {|
 |  Configuration || Description || EditPolicy || Comment
 |-
-|   PLAYABLE_BY_DEFINING_COMPARTMENT || compartment darf zu sich selbst ein fulfillment machen || - || -
+|   PLAYABLE_BY_DEFINING_COMPARTMENT || compartment darf zu sich selbst ein fulfillment machen || 1 || -
 |-
-|   CONTAINS_COMPARTMENTS || wenn man im step in view ist, dann dürfen compartments compartments spielen siehe ... || - || -
+|   CONTAINS_COMPARTMENTS || wenn man im step in view ist, dann dürfen compartments compartments spielen siehe ... || 2 || -
 |-
-|   COMPARTMENT_STRUCTURE || wenn aktiviert, dann dürfen properties /operations darein gezogen werden || - || -
+|   COMPARTMENT_STRUCTURE || wenn aktiviert, dann dürfen properties /operations darein gezogen werden || 3 || -
 |-
-|   RELATIONSHIPS, INTRA_RELATIONSHIP_CONSTRAINTS || nur wenn aktiviert dürfen RELATIONSHIPS erzeugt werden || - || -
+|   RELATIONSHIPS, INTRA_RELATIONSHIP_CONSTRAINTS || nur wenn aktiviert dürfen RELATIONSHIPS erzeugt werden || 4 || -
 |-
-|   PLAYERS (NATURALS, ROLES, COMPARTMENTS, DATES) || (von wo aus darf fulfilment gezogen werden) -> (wenn roles aktiviert, dann Compartments dürfen compartments spielen) || - || -
+|   PLAYERS (NATURALS, ROLES, COMPARTMENTS, DATES) || (von wo aus darf fulfilment gezogen werden) -> (wenn roles aktiviert, dann Compartments dürfen compartments spielen) || 5 || -
 |-
-|   ROLE_INHERITANCE || man darf vererbungspfeile ziehen (nur relevant für step in) || - || -
+|   ROLE_INHERITANCE || man darf vererbungspfeile ziehen (nur relevant für step in) || 6 || -
 |-
-|   ROLE_PROPERTIES, ROLE_BEHAVIOR || attribute/methoden dürfen aus der Pallete dahin ziehen zum entsprechenden role-type || - || -
+|   ROLE_PROPERTIES, ROLE_BEHAVIOR || attribute/methoden dürfen aus der Pallete dahin ziehen zum entsprechenden role-type || 7 || -
 |-
-|   DATA_TYPE_INHERITANCE, COMPARTMENT_INHERITANCE || dürfen zum selben Typ inheritance anwenden || - || canExecute wird in ORMRelationCreateCommand nicht aufgerufen
-|-
-|   PLAYABLE || When FULFILLMENT is set, fulfillment can be created || FULFILLMENT ||  -
+|   DATA_TYPE_INHERITANCE, COMPARTMENT_INHERITANCE || dürfen zum selben Typ inheritance anwenden || 8 || canExecute wird in ORMRelationCreateCommand nicht aufgerufen
 |-
 |}
 
