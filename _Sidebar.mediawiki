@@ -6,7 +6,7 @@
 **[[Packages]]
 **[[Palette Entry Visibility]]
 **[[[KP FRaMED] Meeting Protocols|Team Meeting Protocols]]
-**[[Family of model transformations]]
+**[[Family of Model Transformations]]
 **[[Configuration Generation]]
 *[[users|For Users]]
 **[[Beginners Introduction]]
