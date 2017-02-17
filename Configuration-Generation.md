@@ -1,6 +1,7 @@
 This page explains how the configurations are generated to test the transformation depending on the framed features.
 This solution is a simplified method inspired by [1]. It uses requirements that can be seen in the table _Requirements_ below. The requirements are tied to a configuration of its dependant feature. Features on which the require dont depend are not shown in the table. 
 An algorithm goes through a list of the requirements and constructs complete configurations of requirements that dont contradict each other. This is done until every requirement is used once. The algorithm uses a set of a reduced number of features. This list can be seen in the table _Reduced feature list_. The value of the column _Index_ indicates the position of the feature in the string representation which is used in the source code.   
+Take note: The corresponding test cases are generated with a title which begins with "Generated test" and ends with the string representation of the used configuration. This is used to delete a specific generated test case file after the test case was executed. The structure of this title should not be changed without knowing its sideeffects. Also there shouldn't be any other test cases of which titles start with "Generated test" since the system tries to delete them in such a case.
 
 ##Reduced feature list
 |Index | Feature                               |
