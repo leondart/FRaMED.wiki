@@ -1,8 +1,6 @@
 This page explains how the configurations are generated to test the transformation depending on the framed features.
-This solution is a simplified method inspired by [1]. It uses requirements that can be seen in the table _Requirements_ below. The requirements are tied to a configuration of its dependant feature. Features on which the require dont depend are not shown in the table. You can find other concepts to test a feature dependant execution that was considered to be used here in [2] and [3]. 
-
-An algorithm goes through a list of the requirements and constructs complete configurations of requirements that dont contradict each other. This is done until every requirement is used once. The algorithm uses a set of a reduced number of features. This list can be seen in the table _Reduced feature list_. The value of the column _Index_ indicates the position of the feature in the string representation which is used in the source code.   
-
+This solution is a simplified method inspired by [1]. It uses requirements that can be seen in the table _Requirements_ below. The requirements are tied to a configuration of its dependant feature. Features on which the require dont depend are not shown in the table. You can find other concepts to test a feature dependant execution that was considered to be used here in [2] and [3].<br>
+An algorithm goes through a list of the requirements and constructs complete configurations of requirements that dont contradict each other. This is done until every requirement is used once. The algorithm uses a set of a reduced number of features. This list can be seen in the table _Reduced feature list_. The value of the column _Index_ indicates the position of the feature in the string representation which is used in the source code.<br>   
 Take note: The corresponding test cases are generated with a title which begins with "Generated test" and ends with the string representation of the used configuration. This is used to delete a specific generated test case file after the corresponding test case was executed. The structure of this titles should not be changed without knowing its side effects. Also there shouldn't be any other test cases of which titles start with "Generated test" since the algorithm tries to delete them in such a case. 
 
 
@@ -94,7 +92,7 @@ Take note: The corresponding test cases are generated with a title which begins 
 [1] K.D. Scheidemann, Optimizing the selection of representative configurations in
 verification of evolving product lines of distributed embedded systems, in:
 Proceedings of the 10th International Software Product Line Conference
-(SPLC’06), 2006, pp. 75–84.
+(SPLC’06), 2006, pp. 75–84.<br>
 [2] A. Ensan, E. Bagheri, M. Asadi, D. Gasevic, and Y. Biletskiy.Goal-oriented test 
 case selection and prioritization for productline feature models. In Conference Information 
 Technology:NewGenerations, 2011.
