@@ -95,5 +95,8 @@ Take note: The corresponding test cases are generated with a title which begins 
 verification of evolving product lines of distributed embedded systems, in:
 Proceedings of the 10th International Software Product Line Conference
 (SPLC’06), 2006, pp. 75–84.
+[2] A. Ensan, E. Bagheri, M. Asadi, D. Gasevic, and Y. Biletskiy.Goal-oriented test 
+case selection and prioritization for productline feature models. In Conference Information 
+Technology:NewGenerations, 2011.
 
 
