@@ -4,10 +4,10 @@ This page helps to keep everyone up to date according to the development process
 ##Assigned Tasks
 ###Kevin Kassin
 
-* [ ] Create Wikipage about requirements used to generate configurations
+* [X] Create Wikipage about requirements used to generate configurations
 * [X] Complete dokumentation in code
 * [X] Add corner cases and one additional requirement for relationships
-* [ ] Analyse 3 processes for the selection of test case configuration 
+* [X] Analyse 3 processes for the selection of test case configuration 
 
 #Do. January-12 2017
 ##Assigned Tasks
