@@ -19,23 +19,23 @@ Todo - müssen ausgeblendet werden:
 {|
 |  Configuration || Description || EditPolicy || Comment
 |-
-|   PLAYABLE_BY_DEFINING_COMPARTMENT || compartment darf zu sich selbst ein fulfillment machen || 1 || -
+|   PLAYABLE_BY_DEFINING_COMPARTMENT || compartment darf zu sich selbst ein fulfillment machen || p1 || -
 |-
-|   CONTAINS_COMPARTMENTS || wenn man im step in view ist, dann dürfen compartments hinzugefügt werden || 2 || -
+|   CONTAINS_COMPARTMENTS || wenn man im step in view ist, dann dürfen compartments hinzugefügt werden || p2 || -
 |-
-|   COMPARTMENT_PROPERTIES, COMPARTMENT_BEHAVIOR || wenn aktiviert, dann dürfen properties /operations darein gezogen werden || 3 || -
+|   COMPARTMENT_PROPERTIES, COMPARTMENT_BEHAVIOR || wenn aktiviert, dann dürfen properties /operations darein gezogen werden || p3 || -
 |-
-|   RELATIONSHIPS || nur wenn aktiviert dürfen RELATIONSHIPS erzeugt werden || 4 || -
+|   RELATIONSHIPS || nur wenn aktiviert dürfen RELATIONSHIPS erzeugt werden || p4 || -
 |-
-|   PLAYERS (NATURALS, ROLES, COMPARTMENTS, DATES) || wenn nicht aktiviert, darf {N,R,C,D}-TYPE nicht source der Fulfillment sein || 5 || -
+|   PLAYERS (NATURALS, ROLES, COMPARTMENTS, DATES) || wenn nicht aktiviert, darf {N,R,C,D}-TYPE nicht source der Fulfillment sein || p5 || -
 |-
-|   INTER_RELATIONSHIP_CONSTRAINTS || wenn nicht aktiviert, darf relationship-{implication, exclusion} nicht gezogen werden || 5 || -
+|   INTER_RELATIONSHIP_CONSTRAINTS || wenn nicht aktiviert, darf relationship-{implication, exclusion} nicht gezogen werden || p6 || -
 |-
-|   ROLE_INHERITANCE || wenn deaktiviert, darf man keine vererbungspfeile zwischen ROLE_TYPES ziehen (nur relevant für step in) || 6 || -
+|   ROLE_INHERITANCE || wenn deaktiviert, darf man keine vererbungspfeile zwischen ROLE_TYPES ziehen (nur relevant für step in) || p7 || -
 |-
-|   ROLE_PROPERTIES, ROLE_BEHAVIOR || wenn deaktiviert, dann darf man keine Properties/behaviours auf ROLE_TYPES ziehen || 7 || -
+|   ROLE_PROPERTIES, ROLE_BEHAVIOR || wenn deaktiviert, dann darf man keine Properties/behaviours auf ROLE_TYPES ziehen || p8 || -
 |-
-|   DATA_TYPE_INHERITANCE, COMPARTMENT_INHERITANCE || dürfen zum selben Typ inheritance anwenden (erst source prüfen, dass nicht unnötig ein pfeil erzeugt werden kann) || 8 || canExecute wird in ORMRelationCreateCommand nicht aufgerufen
+|   DATA_TYPE_INHERITANCE, COMPARTMENT_INHERITANCE || dürfen zum selben Typ inheritance anwenden (erst source prüfen, dass nicht unnötig ein pfeil erzeugt werden kann) || p9 || canExecute wird in ORMRelationCreateCommand nicht aufgerufen
 |-
 |}
 
