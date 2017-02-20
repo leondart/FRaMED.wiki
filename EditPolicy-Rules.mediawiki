@@ -41,13 +41,21 @@ Todo - müssen ausgeblendet werden:
 
 === general rules ===
 {|
-|  Description || EditPolicy || Code
+|  Description || Code || EditPolicy
 |-
-|   When COMPARTMENT is not set, only RoleModel can be added  || - ||  -
+|   Group may not be Target or Source of Fulfillment Relation  || r1 ||  -
 |-
-|   If Compartment c1 contains Compartment c2 then all roles in c1 can play other roles ||  - || -
+|   Targettype of Fulfillment is Compartment || r2 || -
 |-
-|        when the parent of a model is a compartmenttype or a rolegroup only roletype and rolegroup instances can be added ||  - || -
+| No Rules can be added in StepOut || r3 || -
 |-
-|  when the parent of a model is a group or the model is the root model then only naturaltype, compartmenttype and group  instances can be added to the model ||  - || -
+| If COMPARTMENT not set, then only one Role can be added. || r4 || -
+|-
+| Inheritance is acyclic || r5 || -
+|-
+| Inheritance is irreflexiv || r6 || -
+|-
+| Source and Target have same type in Inheritance-Relation || r7 || -
+|-
+| For Relationship-Relation Source and Target must be Role-Type || r8 || -
 |}
