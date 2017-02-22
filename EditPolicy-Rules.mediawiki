@@ -39,9 +39,9 @@ Todo - müssen ausgeblendet werden:
 
 === general rules ===
 {|
-|  Description || Code || EditPolicy
+|  Description || EditPolicy || checked
 |-
-|   Group may not be Target or Source of Fulfillment Relation  || r1 ||  -
+|   Group may not be Target or Source of Fulfillment Relation  || r1 ||  yes
 |-
 |   Targettype of Fulfillment is Compartment || r2 || -
 |-
