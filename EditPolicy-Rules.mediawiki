@@ -23,9 +23,9 @@ Todo - müssen ausgeblendet werden:
 |-
 |   CONTAINS_COMPARTMENTS || wenn man im step in view ist, dann dürfen compartments hinzugefügt werden || p2 || if(!CONTAINS_COMPARTMENTS) {!(StepIn && type==COMPARTMENT)}
 |-
-|   COMPARTMENT_PROPERTIES, COMPARTMENT_BEHAVIOR || wenn aktiviert, dann dürfen properties /operations darein gezogen werden || p3{props, behavior} || if(!COMPARTMENT_{PROPERTIES, BEHAVIOR}) {!(type==Compartment && is_{prop, behavior})}
+|   COMPARTMENT_PROPERTIES, COMPARTMENT_BEHAVIOR || wenn aktiviert, dann dürfen properties /operations darein gezogen werden || p3_{props, behavior} || if(!COMPARTMENT_{PROPERTIES, BEHAVIOR}) {!(type==Compartment && is_{prop, behavior})}
 |-
-|   ROLE_PROPERTIES, ROLE_BEHAVIOR || wenn deaktiviert, dann darf man keine Properties/behaviours auf ROLE_TYPES ziehen || p4{props, behavior} || if(!ROLE_{PROPERTIES, BEHAVIOR}) {!(type==ROLE && is_{prop, behavior})}
+|   ROLE_PROPERTIES, ROLE_BEHAVIOR || wenn deaktiviert, dann darf man keine Properties/behaviours auf ROLE_TYPES ziehen || p4_{props, behavior} || if(!ROLE_{PROPERTIES, BEHAVIOR}) {!(type==ROLE && is_{prop, behavior})}
 |-
 |   RELATIONSHIPS || nur wenn aktiviert dürfen RELATIONSHIPS erzeugt werden || p5 || if(!RELATIONSHIPS) {!(type==RELATIONSHIP)}
 |-
@@ -33,7 +33,7 @@ Todo - müssen ausgeblendet werden:
 |-
 |   INTER_RELATIONSHIP_CONSTRAINTS || wenn nicht aktiviert, darf relationship-{implication, exclusion} nicht gezogen werden || p7 || if(!INTER_RELATIONSHIP_CONSTRAINTS) {!(type==implication || type==exclusion)}
 |-
-|   ROLE_INHERITANCE, DATA_TYPE_INHERITANCE, COMPARTMENT_INHERITANCE || dürfen zum selben Typ inheritance anwenden (erst source prüfen, dass nicht unnötig ein pfeil erzeugt werden kann) || p9_{DATA, COMPARTMENT} || if(!{DATA_TYPE, COMPARTMENT, ROLE}_INHERITANCE) {!(Inheritance && Source == {DATA_TYPE, COMPARTMENT, ROLE})}
+|   ROLE_INHERITANCE, DATA_TYPE_INHERITANCE, COMPARTMENT_INHERITANCE || dürfen zum selben Typ inheritance anwenden (erst source prüfen, dass nicht unnötig ein pfeil erzeugt werden kann) || p8_{DATA, COMPARTMENT} || if(!{DATA_TYPE, COMPARTMENT, ROLE}_INHERITANCE) {!(Inheritance && Source == {DATA_TYPE, COMPARTMENT, ROLE})}
 |-
 |}
 
