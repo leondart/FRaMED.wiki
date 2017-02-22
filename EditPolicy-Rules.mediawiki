@@ -41,19 +41,19 @@ Todo - müssen ausgeblendet werden:
 {|
 |  Description || EditPolicy || checked
 |-
-|   Group may not be Target or Source of Fulfillment Relation  || r1 ||  yes
+|   Group may not be Target or Source of Fulfillment Relation  || r1 ||  hardcoded in editor2 (no command called)
 |-
-|   Targettype of Fulfillment is Compartment || r2 || -
+|   Targettype of Fulfillment is Compartment || r2 || check
 |-
-| No Rules can be added in StepOut || r3 || -
+| No Roles can be added in StepOut || r3 || not testable with pallette entries
 |-
-| If COMPARTMENT not set, then only one Role can be added. || r4 || -
+| If COMPARTMENT not set, then only one Role can be added. || r4 || TODO
 |-
-| Inheritance is acyclic || r5 || -
+| Inheritance is acyclic || r5 || TODO
 |-
-| Inheritance is irreflexiv || r6 || -
+| Inheritance is irreflexiv || r6 || TODO
 |-
-| Source and Target have same type in Inheritance-Relation || r7 || -
+| Source and Target have same type in Inheritance-Relation || r7 || TODO
 |-
-| For Relationship-Relation Source and Target must be Role-Type || r8 || -
+| For Relationship-Relation Source and Target must be Role-Type || r8 || check
 |}
