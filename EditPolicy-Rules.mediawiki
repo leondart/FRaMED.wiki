@@ -17,7 +17,7 @@ Todo - müssen ausgeblendet werden:
       OCCURRENCE_CONSTRAINTS, RELATIONSHIP_CARDINALITY, INTRA_RELATIONSHIP_CONSTRAINTS
 
 {|
-|  Configuration || Description || EditPolicy || Comment
+|  Configuration || Description || EditPolicy || CODE
 |-
 |   PLAYABLE_BY_DEFINING_COMPARTMENT || compartment darf zu sich selbst ein fulfillment machen || p1 || if(!PLAYABLE_BY_DEFINING_COMPARTMENT) {!(Fulfillment && Target==Source==Compartment)}
 |-
@@ -31,7 +31,7 @@ Todo - müssen ausgeblendet werden:
 |-
 |   PLAYERS (NATURALS, ROLES, COMPARTMENTS, DATES) || wenn nicht aktiviert, darf {N,R,C,D}-TYPE nicht source der Fulfillment sein || p6 || if(!(PLAYERS && NATURALS)) {!(type=Fulfillment && source == Naturals)}
 |-
-|   INTER_RELATIONSHIP_CONSTRAINTS || wenn nicht aktiviert, darf relationship-{implication, exclusion} nicht gezogen werden || p7 || if(!INTER_RELATIONSHIP_CONSTRAINTS) {!(type==implication || type==exclusion)}
+|   INTER_RELATIONSHIP_CONSTRAINTS || wenn nicht aktiviert, darf relationship-{implication, exclusion} nicht gezogen werden || p7 || if(!INTER_RELATIONSHIP_CONSTRAINTS) {!(type==implication OR type==exclusion)}
 |-
 |   ROLE_INHERITANCE, DATA_TYPE_INHERITANCE, COMPARTMENT_INHERITANCE || dürfen zum selben Typ inheritance anwenden (erst source prüfen, dass nicht unnötig ein pfeil erzeugt werden kann) || p8_{DATA, COMPARTMENT} || if(!{DATA_TYPE, COMPARTMENT, ROLE}_INHERITANCE) {!(Inheritance && Source == {DATA_TYPE, COMPARTMENT, ROLE})}
 |-
