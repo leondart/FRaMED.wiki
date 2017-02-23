@@ -47,7 +47,7 @@ Todo - müssen ausgeblendet werden:
 |-
 | No Roles can be added in StepOut || r3 || not testable with pallette entries
 |-
-| If COMPARTMENT not set, then only one Role can be added. || r4 || TODO
+| If COMPARTMENT not set, then only one Role can be added. || r4 || check
 |-
 | Inheritance is acyclic || r5 || check
 |-
