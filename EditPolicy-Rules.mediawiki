@@ -53,7 +53,7 @@ Todo - müssen ausgeblendet werden:
 |-
 | Inheritance is irreflexiv || r6 || same as r5 
 |-
-| Source and Target have same type in Inheritance-Relation || r7 || TODO
+| Source and Target have same type in Inheritance-Relation || r7 || check
 |-
 | For Relationship-Relation Source and Target must be Role-Type || r8 || check
 |}
