@@ -3,7 +3,7 @@ A summary of all rules used in FRaMED for EditPolicies
 === Configuration based rules ===
 
 EditPolicy-Model
-
+https://raw.githubusercontent.com/leondart/FRaMED/develop_branch/ORM/org.framed.orm.editPolicy.model/model/model%20class%20diagram.png
 
 Options used for pallete-configuration:
       ROLE_CONSTRAINTS, ROLE_IMPLICATION, ROLE_PROHIBITION, ROLE_EQUIVALENCE, GROUP_CONSTRAINTS,
