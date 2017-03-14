@@ -5,7 +5,7 @@ The following features are mandatory and not checked by code: _Role_Types_, _Pla
 The features _Dependent_, _On_Compartments_ and _On_Relationships_ are not shown in the table. _On_Compartments_ equals _Compartment_Types_. _On_Relationships equals _Relationships_. _Dependent_ has no effect to the transformations. However it is choosen if one of the features _On_Compartments_ and _On_Relationships_ is choosen.
 
 |Transformationrule| Feature          | Transformation                                                            |
-|:----------------:|:----------------:|:-------------------------------------------------------------------------:|:----:|
+|:----------------:|:----------------:|:-------------------------------------------------------------------------:|
 | CompartmentType        |                                | Standart: Transform _Compartment Type_ with same name, attributes and operations. Invoke transformations for its child elements. |
 |                        | !Compartment_Types/ !Compartment_Structure | Deviation: Do not transform atrributes and operations. | 
 |                        | !Compartment_Properties        | Deviation: Do not transform attributes. |  
