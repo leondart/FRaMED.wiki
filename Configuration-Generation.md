@@ -4,7 +4,7 @@ An algorithm goes through a list of the requirements and constructs complete con
 
 
 ##Reduced feature list
-|Index | Feature                               |
+|Index | Feature                               
 |:----:|:-------------------------------------:|
 |    0 | Role_Properties/ Role_Behavior        |
 |    1 | Role_Inheritance                      |
