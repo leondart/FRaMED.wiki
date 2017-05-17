@@ -9,27 +9,27 @@ Options used for pallete-configuration:
       ROLE_CONSTRAINTS, ROLE_IMPLICATION, ROLE_PROHIBITION, ROLE_EQUIVALENCE, GROUP_CONSTRAINTS,
       RELATIONSHIP_CONSTRAINTS,
 
-Todo - müssen ausgeblendet werden:
+Todo - needs to be hidden:
       OCCURRENCE_CONSTRAINTS, RELATIONSHIP_CARDINALITY, INTRA_RELATIONSHIP_CONSTRAINTS
 
 {|
 |  Configuration || Description || EditPolicy || CODE || 
 |-
-|   PLAYABLE_BY_DEFINING_COMPARTMENT || compartment darf zu sich selbst ein fulfillment machen || p1 || if(!PLAYABLE_BY_DEFINING_COMPARTMENT) {!(Fulfillment && Target==Source==Compartment)} || checked
+|   PLAYABLE_BY_DEFINING_COMPARTMENT || compartment may create a fulfillment itself || p1 || if(!PLAYABLE_BY_DEFINING_COMPARTMENT) {!(Fulfillment && Target==Source==Compartment)} || checked
 |-
-|   CONTAINS_COMPARTMENTS || wenn man im step in view ist, dann dürfen compartments hinzugefügt werden || p2 || if(!CONTAINS_COMPARTMENTS) {!(StepIn && type==COMPARTMENT)} || bereits über pallete abgedeckt
+|   CONTAINS_COMPARTMENTS || in step in, compartments may be addedd || p2 || if(!CONTAINS_COMPARTMENTS) {!(StepIn && type==COMPARTMENT)} || done via pallette
 |-
-|   COMPARTMENT_PROPERTIES, COMPARTMENT_BEHAVIOR || wenn aktiviert, dann dürfen properties /operations darein gezogen werden || p3_{props, behavior} || if(!COMPARTMENT_{PROPERTIES, BEHAVIOR}) {!(type==Compartment && is_{prop, behavior})} || check
+|   COMPARTMENT_PROPERTIES, COMPARTMENT_BEHAVIOR || if not active, no properties/operations can be added || p3_{props, behavior} || if(!COMPARTMENT_{PROPERTIES, BEHAVIOR}) {!(type==Compartment && is_{prop, behavior})} || check
 |-
-|   ROLE_PROPERTIES, ROLE_BEHAVIOR || wenn deaktiviert, dann darf man keine Properties/behaviours auf ROLE_TYPES ziehen || p4_{props, behavior} || if(!ROLE_{PROPERTIES, BEHAVIOR}) {!(type==ROLE && is_{prop, behavior})} || bereits über palette abgedeckt (aber checked)
+|   ROLE_PROPERTIES, ROLE_BEHAVIOR || if not active, no properties/operations can be added to ROLE_TYPES || p4_{props, behavior} || if(!ROLE_{PROPERTIES, BEHAVIOR}) {!(type==ROLE && is_{prop, behavior})} || done via pallette (and edit Policy)
 |-
-|   RELATIONSHIPS || nur wenn aktiviert dürfen RELATIONSHIPS erzeugt werden || p5 || if(!RELATIONSHIPS) {!(type==RELATIONSHIP)} || check
+|   RELATIONSHIPS || if not active, no RELATIONSHIPS can be created || p5 || if(!RELATIONSHIPS) {!(type==RELATIONSHIP)} || check
 |-
-|   PLAYERS (NATURALS, ROLES, COMPARTMENTS, DATES) || wenn nicht aktiviert, darf {N,R,C,D}-TYPE nicht source der Fulfillment sein || p6_{n,r,c,d} || if(!(PLAYERS && NATURALS)) {!(type=Fulfillment && source == Naturals)} || checked
+|   PLAYERS (NATURALS, ROLES, COMPARTMENTS, DATES) || if not active, {N,R,C,D}-TYPE may not be source of Fulfillment || p6_{n,r,c,d} || if(!(PLAYERS && NATURALS)) {!(type=Fulfillment && source == Naturals)} || checked
 |-
-|   INTER_RELATIONSHIP_CONSTRAINTS || wenn nicht aktiviert, darf relationship-{implication, exclusion} nicht gezogen werden || p7 || if(!INTER_RELATIONSHIP_CONSTRAINTS) {!(type==implication OR type==exclusion)} || bereits über palette abgedeckt
+|   INTER_RELATIONSHIP_CONSTRAINTS || if not active, relationship-{implication, exclusion} may not be created || p7 || if(!INTER_RELATIONSHIP_CONSTRAINTS) {!(type==implication OR type==exclusion)} || done via pallette
 |-
-|   ROLE_INHERITANCE, DATA_TYPE_INHERITANCE, COMPARTMENT_INHERITANCE || dürfen zum selben Typ inheritance anwenden (erst source prüfen, dass nicht unnötig ein pfeil erzeugt werden kann) || p8_{DATA, COMPARTMENT} || if(!{DATA_TYPE, COMPARTMENT, ROLE}_INHERITANCE) {!(Inheritance && Source == {DATA_TYPE, COMPARTMENT, ROLE})} || checked
+|   ROLE_INHERITANCE, DATA_TYPE_INHERITANCE, COMPARTMENT_INHERITANCE || if not active, types may not created inheritance || p8_{DATA, COMPARTMENT} || if(!{DATA_TYPE, COMPARTMENT, ROLE}_INHERITANCE) {!(Inheritance && Source == {DATA_TYPE, COMPARTMENT, ROLE})} || checked
 |-
 |}
 
