@@ -17,7 +17,7 @@ Todo - needs to be hidden:
 |-
 |   PLAYABLE_BY_DEFINING_COMPARTMENT || compartment may create a fulfillment itself || p1 || if(!PLAYABLE_BY_DEFINING_COMPARTMENT) {!(Fulfillment && Target==Source==Compartment)} || checked
 |-
-|   CONTAINS_COMPARTMENTS || in step in, compartments may be addedd || p2 || if(!CONTAINS_COMPARTMENTS) {!(StepIn && type==COMPARTMENT)} || done via pallette
+|   CONTAINS_COMPARTMENTS || in step in, compartments may be added || p2 || if(!CONTAINS_COMPARTMENTS) {!(StepIn && type==COMPARTMENT)} || done via pallette
 |-
 |   COMPARTMENT_PROPERTIES, COMPARTMENT_BEHAVIOR || if not active, no properties/operations can be added || p3_{props, behavior} || if(!COMPARTMENT_{PROPERTIES, BEHAVIOR}) {!(type==Compartment && is_{prop, behavior})} || check
 |-
