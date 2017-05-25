@@ -155,7 +155,7 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
           a segment (second segment) containing zero or more <code>NamedElement</code>s as operations,
         </li>
         <li>
-          a <code>NameElement</code> (description) for the occurence constraints of the role. 
+          a <code>NamedElement</code> (description) for the occurence constraints of the role. 
         </li>
       </ul>
     </td>
@@ -174,6 +174,9 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
       A <code>Shape</code> with type <code>ROLE_GROUP</code>, which contains
       <ul>
         <li> a <code>NamedElement</code> for the group's name which can contain a cardinality specification for the role group,</li>
+        <li>
+          a <code>NameElement</code> (description) for the occurence constraints of the role group. 
+        </li>
         <li>a reference to a child model, which contains roles.</li>
       </ul>
     </td>
