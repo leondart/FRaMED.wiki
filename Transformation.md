@@ -152,7 +152,10 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
           a segment (first segment) containing zero or more <code>NamedElement</code>s as attributes,
         </li>
         <li> 
-          a segment (second segment) containing zero or more <code>NamedElement</code>s as operations.
+          a segment (second segment) containing zero or more <code>NamedElement</code>s as operations,
+        </li>
+        <li>
+          a <code>NameElement</code> (description) for the occurence constraints of the role. 
         </li>
       </ul>
     </td>
