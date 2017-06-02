@@ -48,7 +48,7 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
     <td>
     	A <code>Shape</code> with type <code>NATURAL_TYPE</code>, which contains
     	<ul>
-      	<li> a <code>NamedElement</code> for the type's name,</li>
+      	<li> an <code>EString</code> for the type's name,</li>
       	<li> a segment (first segment) containing zero or more <code>NamedElement</code>s as attributes,</li>
       	<li> a segment (second segment) containing zero or more <code>NamedElement</code>s as operations.</li>
     	</ul>
@@ -67,7 +67,7 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
     <td>
     	A <code>Shape</code> with type <code>COMPARTMENT_TYPE</code>, which contains
     	<ul>
-      	<li> a <code>NamedElement</code> for the type's name,</li>
+      	<li> an <code>EString</code> for the type's name,</li>
       	<li> a segment (first segment) containing zero or more <code>NamedElement</code>s as attributes,</li>
       	<li> a segment (second segment) containing zero or more <code>NamedElement</code>s as operations,</li>
       	<li> a reference to a child model. The child model can contain parts with roles, relationships, and constraints.</li>
@@ -88,7 +88,7 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
     	A <code>Shape</code> with type <code>DATA_TYPE</code>, which contains
     	<ul>
       	<li> 
-          a <code>NamedElement</code> for the type's name,
+          an <code>EString</code> for the type's name,
         </li>
       	<li> 
           a segment (first segment) containing zero or more <code>NamedElement</code>s as attributes,
@@ -119,7 +119,7 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
     <td>
       A <code>Shape</code> with type <code>GROUP</code>, which contains
       <ul>
-        <li> a <code>NamedElement</code> for the group's name,</li>
+        <li> an <code>EString</code> for the group's name,</li>
         <li>a reference to a child model, which can contain arbitrary model elements.</li>
       </ul>
     </td>
@@ -146,7 +146,7 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
       A <code>Shape</code> with type <code>ROLE_TYPE</code>, which contains
       <ul>
         <li>
-          a <code>NamedElement</code> for the type's name,
+          an <code>EString</code> for the type's name,
         </li>
         <li> 
           a segment (first segment) containing zero or more <code>NamedElement</code>s as attributes,
@@ -173,7 +173,7 @@ Additional white spaces are ignored. `<name>` and `<type>` both stand for valid 
     <td>
       A <code>Shape</code> with type <code>ROLE_GROUP</code>, which contains
       <ul>
-        <li> a <code>NamedElement</code> for the group's name which can contain a cardinality specification for the role group,</li>
+        <li> an <code>EString</code> for the group's name which can contain a cardinality specification for the role group,</li>
         <li>
           a <code>NameElement</code> (description) for the occurence constraints of the role group. 
         </li>
