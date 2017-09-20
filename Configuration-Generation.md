@@ -87,8 +87,10 @@ An algorithm goes through a list of the requirements and constructs complete con
 | R35       | Data type inheritance are transformed             | _same as R33_1_                              |
 | R36_1     | Data type inheritance are not transformed         | _same as R34_                                |
 | R36_2     |                                                   | _same as R33_2_                              |
-| R37_1     | corner case                                       | _all features chosen_                        |
-| R37_2     |                                                   | _no features chosen_                         |
+| R37_1     | Roles can fulfill roles and Compartment Types can contain Compartment Types | Roles/ Contains_Compartments |                                        
+| R37_2     | Roles can not fulfill roles and Compartment Types can not contains Compartment Types | !(Roles/ Contains_Compartments |
+| R38_1     | corner case                                       | _all features chosen_                        |
+| R38_2     |                                                   | _no features chosen_                         |
 
 [1] K.D. Scheidemann, Optimizing the selection of representative configurations in
 verification of evolving product lines of distributed embedded systems, in:
