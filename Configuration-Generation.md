@@ -26,6 +26,7 @@ An algorithm goes through a list of the requirements and constructs complete con
 |   16 | Playable_By_Defining_Compartment      |
 |   17 | Data_Types                            |
 |   18 | Data_Type_Inheritance                 |
+|   19 | Roles/ Contains_Compartments          |
 
 ##Requirements
 
