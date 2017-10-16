@@ -15,7 +15,7 @@ Here, each step of the installation process is presented.
     * Afterwards, generate all classes via the context menu of the *src-gen/crom_l1_composed.genmodel* 
 8. Open the Update Manage "Help" -> "Eclipse Marketplace"
     * Install the "Epsilon" Tool (Version 1.2)
-9. Close the org.framed.ui.test project (to remove errors)
+9. Close the **org.framed.ui.test** and **org.framed.testsuite** project (to remove errors)
 10. If you need FRaMED's code generation
     * Then Install "Xtext" and "Xtend" via the marketplace
     * Otherwise close the org.crom.toformal project
