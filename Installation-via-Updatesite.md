@@ -1,6 +1,6 @@
 [[HOME]] > [[USERS]] > [[INSTALLATION VIA UPDATESITE]]
 
-Here, a simple installation process is presented.
+Here, a simple installation process is presented. **This description is currently out of date**
 
 ## Installation
 
@@ -9,7 +9,7 @@ Here, a simple installation process is presented.
     * Install the "Epsilon" Tool (Version 1.2)
 3. Open the Installation Manager "Help" -> "Install New Software..."
     * Click on "Add" to add the FRaMED updatesite
-    * Add "FRaMED" as Name and "https://wwwdb.inf.tu-dresden.de/rosiproject/framed/update/" as Location
+    * Add "FRaMED" as Name and "..." as Location
     * Click "Ok" to continue
 4. Click on "Role Modeling" to install "FRaMED" and the "Code Generator"
 5. Continue with "Next>" and follow through the installation process
